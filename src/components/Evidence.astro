@@ -1,0 +1,13 @@
+---
+/** Labels evidence that is not from controlled human trials. */
+interface Props { kind: "preclinical" | "anecdotal" | "observational" | "case-report" | "uncontrolled" | "survey" }
+const LABEL = {
+  preclinical: "Preclinical: animal or cell study",
+  anecdotal: "Anecdotal",
+  observational: "Observational study",
+  "case-report": "Case report",
+  uncontrolled: "Uncontrolled study",
+  survey: "Self-report survey",
+} as const;
+---
+<span class="evidence-type">{LABEL[Astro.props.kind]}</span>

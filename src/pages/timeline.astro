@@ -1,0 +1,117 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { allRefs } from "../lib/cites";
+import { authorYear } from "../lib/refs";
+import { longDate } from "../lib/site";
+
+const refs = await allRefs();
+const events = (await getCollection("timeline")).map((e) => e.data).sort((a, b) => a.date.localeCompare(b.date));
+const SUB_LABEL: Record<string, string> = { psilocybin: "Psilocybin", lsd: "LSD", dmt: "DMT" };
+const CAT_LABEL: Record<string, string> = { scientific: "Scientific", legal: "Legal", cultural: "Cultural", spiritual: "Spiritual" };
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const show = (e: (typeof events)[number]) => {
+  if (e.dateLabel) return e.dateLabel;
+  const [y, m, d] = e.date.split("-");
+  return d ? `${+d} ${MONTHS[+m - 1]} ${y}` : m ? `${MONTHS[+m - 1]} ${y}` : y;
+};
+const decades = [...new Set(events.map((e) => `${e.date.slice(0, 3)}0s`))];
+const lastVerified = "2026-12-17";
+---
+<Base title="Timeline" description="Scientific, legal and cultural events in the history of psilocybin, LSD and DMT.">
+  <div class="max-w-[68ch]">
+    <h1 class="text-4xl font-bold tracking-tight">Timeline</h1>
+    <p class="mt-4 text-lg">{events.length} scientific, legal, cultural and spiritual events, oldest first. Each links to its sources.</p>
+    <p class="mt-3 text-sm text-muted">Last verified <time datetime={lastVerified}>{longDate(lastVerified)}</time>. Several early dates come from secondary reviews; the sources say which.</p>
+  </div>
+
+  <fieldset id="tl-filters" class="mt-6 flex flex-wrap gap-x-6 gap-y-3 rounded-xl border border-border bg-surface p-4" hidden>
+    <legend class="sr-only">Filter events</legend>
+    <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Category">
+      <span class="text-sm font-bold mr-1">Show</span>
+      {Object.entries(CAT_LABEL).map(([v, l]) => (
+        <label class="tl-check"><input type="checkbox" name="cat" value={v} checked /> {l}</label>
+      ))}
+    </div>
+    <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Substance">
+      <span class="text-sm font-bold mr-1">Substance</span>
+      {Object.entries(SUB_LABEL).map(([v, l]) => (
+        <label class={`tl-check accent-${v}`}><input type="checkbox" name="sub" value={v} checked /> {l}</label>
+      ))}
+    </div>
+    <p id="tl-count" class="text-sm text-muted self-center" aria-live="polite"></p>
+  </fieldset>
+
+  <nav aria-label="Jump to decade" class="mt-4 flex flex-wrap gap-2 text-sm">
+    {decades.map((d) => <a href={`#d-${d}`} class="decade-link">{d}</a>)}
+  </nav>
+
+  <ol class="tl mt-8">
+    {events.map((e, i) => {
+      const dec = `${e.date.slice(0, 3)}0s`;
+      const first = i === 0 || `${events[i - 1].date.slice(0, 3)}0s` !== dec;
+      return (
+        <>
+        {first && <li class="tl-decade" id={`d-${dec}`}><h2>{dec}</h2></li>}
+        <li class={`tl-item tl-${e.category}`} id={e.id} data-cat={e.category} data-sub={e.substances.join(" ")}>
+          <div class="tl-date"><time datetime={e.date}>{show(e)}</time></div>
+          <div class="tl-body">
+            <p class="flex flex-wrap items-center gap-2 text-xs">
+              <span class={`tl-cat tl-cat-${e.category}`}>{CAT_LABEL[e.category]}</span>
+              {e.substances.map((s) => <span class={`chip accent-${s}`}>{SUB_LABEL[s]}</span>)}
+            </p>
+            <h3 class="mt-1 text-lg font-bold">{e.title}</h3>
+            <p class="mt-1">{e.summary}</p>
+            <p class="mt-1 text-sm text-muted">Sources: {e.referenceIds.map((id, j) => {
+              const r = refs.get(id)!;
+              return <>{j > 0 && "; "}<a href={`/references/#r-${id}`}>{authorYear(r)}</a></>;
+            })}</p>
+          </div>
+        </li>
+        </>
+      );
+    })}
+  </ol>
+  <p id="tl-none" class="mt-4" hidden>No events match these filters.</p>
+</Base>
+
+<style>
+  .tl { list-style: none; padding: 0; margin-left: 0; max-width: 54rem; border-left: 2px solid var(--c-border-strong); }
+  .tl-item { position: relative; display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: 0 0 1.6rem 1.2rem; }
+  .tl-item::before { content: ""; position: absolute; left: -7px; top: 0.35rem; width: 12px; height: 12px; border-radius: 50%; background: var(--c-bg); border: 2px solid var(--c-text); }
+  .tl-legal::before { border-radius: 2px; }
+  .tl-cultural::before { border-style: dashed; }
+  .tl-spiritual::before { border-style: double; border-width: 3px; }
+  .tl-date { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .tl-decade { padding: 0 0 1rem 1.2rem; scroll-margin-top: var(--header-h); }
+  .tl-decade h2 { font-size: 1.5rem; font-weight: 700; }
+  .tl-cat { font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; padding: 0.05rem 0.45rem; border-radius: 4px; border: 1px solid var(--c-border-strong); }
+  .tl-check { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 44px; padding: 0 0.6rem; border: 1px solid var(--c-border); border-radius: 8px; font-size: 0.9rem; cursor: pointer; }
+  .tl-check input { width: 1.1rem; height: 1.1rem; accent-color: var(--accent, var(--c-text)); }
+  .decade-link { display: inline-flex; align-items: center; min-height: 36px; padding: 0 0.7rem; border: 1px solid var(--c-border-strong); border-radius: 999px; font-weight: 700; color: var(--c-text); text-decoration: none; }
+  .decade-link:hover { background: var(--c-raised); }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media (max-width: 640px) { .tl-item { grid-template-columns: 1fr; gap: 0.2rem; } }
+</style>
+
+<script>
+  const box = document.getElementById("tl-filters") as HTMLFieldSetElement;
+  const items = [...document.querySelectorAll<HTMLLIElement>(".tl-item")];
+  const count = document.getElementById("tl-count")!;
+  const none = document.getElementById("tl-none")!;
+  box.hidden = false;
+  const checked = (name: string) => [...box.querySelectorAll<HTMLInputElement>(`input[name=${name}]:checked`)].map((i) => i.value);
+  function apply() {
+    const cats = checked("cat"), subs = checked("sub");
+    let n = 0;
+    for (const li of items) {
+      const ok = cats.includes(li.dataset.cat!) && li.dataset.sub!.split(" ").some((s) => subs.includes(s));
+      li.hidden = !ok;
+      if (ok) n++;
+    }
+    count.textContent = `${n} of ${items.length} events`;
+    none.hidden = n > 0;
+  }
+  box.addEventListener("change", apply);
+  apply();
+</script>

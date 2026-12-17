@@ -1,0 +1,194 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { authorYear, shortRef } from "../lib/refs";
+import { allRefs } from "../lib/cites";
+import { longDate } from "../lib/site";
+
+const refs = await allRefs();
+const studies = (await getCollection("studies")).map((e) => e.data).sort((a, b) => b.year - a.year || b.n - a.n);
+const SUB_LABEL: Record<string, string> = { psilocybin: "Psilocybin", lsd: "LSD", dmt: "DMT", ayahuasca: "Ayahuasca" };
+const TYPE_LABEL: Record<string, string> = {
+  rct: "RCT", "non-randomised-trial": "Non-randomised trial", "open-label": "Open-label trial",
+  observational: "Observational", "meta-analysis": "Meta-analysis", "systematic-review": "Systematic review",
+};
+const DIR_LABEL: Record<string, string> = { positive: "Positive", null: "Null", negative: "Negative", mixed: "Mixed" };
+const conditions = [...new Set(studies.map((s) => s.condition))].sort();
+const types = [...new Set(studies.map((s) => s.studyType))];
+const years = studies.map((s) => s.year);
+const counts = Object.fromEntries(Object.keys(DIR_LABEL).map((k) => [k, studies.filter((s) => s.resultDirection === k).length]));
+const registryUrl = (id: string) => (id.startsWith("NCT") ? `https://clinicaltrials.gov/study/${id}` : undefined);
+const lastVerified = "2026-12-17";
+---
+<Base title="Studies" description="Searchable, sortable table of clinical studies of psilocybin, LSD, DMT and ayahuasca.">
+  <div class="max-w-[68ch]">
+    <h1 class="text-4xl font-bold tracking-tight">Studies</h1>
+    <p class="mt-4 text-lg">{studies.length} clinical trials and meta-analyses cited on this site, with their design, size, comparator, result and weaknesses.</p>
+    <p class="mt-3">Results: {counts.positive} positive, {counts.null} null, {counts.negative} negative, {counts.mixed} mixed on their primary outcome. A "positive" result means the primary outcome favoured the psychedelic. It does not mean the trial was free of bias: read the limitations column.</p>
+    <p class="mt-3 text-sm text-muted">Last verified <time datetime={lastVerified}>{longDate(lastVerified)}</time>. Funding marked "Not checked" was not confirmed from the paper; see <a href="/methods/">Methods</a>.</p>
+  </div>
+
+  <form id="study-filters" class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 rounded-xl border border-border bg-surface p-4" hidden aria-label="Filter studies">
+    <label class="grid gap-1 text-sm font-bold sm:col-span-2">Search
+      <input name="q" type="search" placeholder="Condition, outcome, funder, registration..." class="field" />
+    </label>
+    <label class="grid gap-1 text-sm font-bold">Substance
+      <select name="substance" class="field"><option value="">All</option>{Object.entries(SUB_LABEL).map(([v, l]) => <option value={v}>{l}</option>)}</select>
+    </label>
+    <label class="grid gap-1 text-sm font-bold">Condition
+      <select name="condition" class="field"><option value="">All</option>{conditions.map((c) => <option value={c}>{c}</option>)}</select>
+    </label>
+    <label class="grid gap-1 text-sm font-bold">Study type
+      <select name="type" class="field"><option value="">All</option>{types.map((t) => <option value={t}>{TYPE_LABEL[t]}</option>)}</select>
+    </label>
+    <label class="grid gap-1 text-sm font-bold">Result
+      <select name="dir" class="field"><option value="">All</option>{Object.entries(DIR_LABEL).map(([v, l]) => <option value={v}>{l}</option>)}</select>
+    </label>
+    <fieldset class="grid gap-1 text-sm">
+      <legend class="font-bold">Year</legend>
+      <div class="flex items-center gap-2">
+        <input name="ymin" type="number" inputmode="numeric" min={Math.min(...years)} max={Math.max(...years)} placeholder={String(Math.min(...years))} class="field !w-24" aria-label="From year" />
+        <span aria-hidden="true">to</span>
+        <input name="ymax" type="number" inputmode="numeric" min={Math.min(...years)} max={Math.max(...years)} placeholder={String(Math.max(...years))} class="field !w-24" aria-label="To year" />
+      </div>
+    </fieldset>
+    <label class="grid gap-1 text-sm font-bold">Minimum sample size (n)
+      <input name="nmin" type="number" inputmode="numeric" min="0" placeholder="0" class="field" />
+    </label>
+    <div class="flex items-end gap-3 sm:col-span-2 lg:col-span-4">
+      <button type="reset" class="btn">Clear filters</button>
+      <p id="study-count" class="text-sm text-muted" aria-live="polite"></p>
+    </div>
+  </form>
+
+  <div class="table-wrap mt-6" tabindex="0" role="region" aria-labelledby="studies-caption">
+    <table class="studies-table" id="studies-table">
+      <caption id="studies-caption" class="sr-only">Clinical studies. Column headers with buttons can be sorted.</caption>
+      <thead>
+        <tr>
+          <th scope="col" aria-sort="none"><button type="button" data-sort="study">Study</button></th>
+          <th scope="col">Substance</th>
+          <th scope="col" aria-sort="none"><button type="button" data-sort="condition">Condition</button></th>
+          <th scope="col" aria-sort="none"><button type="button" data-sort="type">Type</button></th>
+          <th scope="col" aria-sort="descending"><button type="button" data-sort="year">Year</button></th>
+          <th scope="col" aria-sort="none"><button type="button" data-sort="n">n</button></th>
+          <th scope="col">Design</th>
+          <th scope="col">Comparator</th>
+          <th scope="col">Primary outcome</th>
+          <th scope="col" aria-sort="none"><button type="button" data-sort="dir">Result</button></th>
+          <th scope="col">Limitations</th>
+          <th scope="col">Funding</th>
+          <th scope="col">Links</th>
+        </tr>
+      </thead>
+      <tbody>
+        {studies.map((s) => {
+          const r = refs.get(s.referenceId)!;
+          const reg = s.registration && registryUrl(s.registration);
+          const text = [s.condition, s.design, s.comparator, s.primaryOutcome, s.result, s.funding, s.registration, shortRef(r), ...s.limitations, ...s.substances].join(" ").toLowerCase();
+          return (
+            <tr data-substances={s.substances.join(" ")} data-condition={s.condition} data-type={s.studyType} data-dir={s.resultDirection}
+                data-year={s.year} data-n={s.n} data-study={authorYear(r)} data-text={text}>
+              <th scope="row"><a href={`/references/#r-${r.id}`} title={shortRef(r)}>{authorYear(r)}</a>{s.phase && <span class="block text-xs text-muted font-normal">Phase {s.phase}</span>}</th>
+              <td>{s.substances.map((x) => <span class={`chip accent-${x === "ayahuasca" ? "dmt" : x} mr-1 mb-1`}>{SUB_LABEL[x]}</span>)}</td>
+              <td>{s.condition}</td>
+              <td>{TYPE_LABEL[s.studyType]}</td>
+              <td>{s.year}</td>
+              <td class="tabular-nums">{s.n.toLocaleString("en-GB")}{["meta-analysis", "systematic-review"].includes(s.studyType) && <span class="block text-xs text-muted">pooled</span>}</td>
+              <td>{s.design}<span class="block text-xs text-muted mt-1">Blinding: {s.blinding}</span></td>
+              <td>{s.comparator}</td>
+              <td>{s.primaryOutcome}<span class="block text-xs text-muted mt-1">Follow-up: {s.followUp}</span></td>
+              <td><span class={`result result-${s.resultDirection}`}>{DIR_LABEL[s.resultDirection]}</span><span class="block mt-1">{s.result}</span></td>
+              <td><ul class="list-disc pl-4 space-y-1">{s.limitations.map((l) => <li>{l}</li>)}</ul></td>
+              <td>{s.funding}</td>
+              <td class="whitespace-nowrap">
+                <a href={r.url}>{r.pmid ? "PubMed" : "Source"}</a>
+                {reg && <><br /><a href={reg}>{s.registration}</a></>}
+                {!reg && s.registration && <><br /><span class="text-muted">{s.registration}</span></>}
+              </td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+  <p id="no-results" class="mt-4" hidden>No studies match these filters.</p>
+  <p class="mt-4 text-sm text-muted max-w-[68ch]">Study types follow each paper's own description; crossover trials are listed as RCTs. Pooled n for meta-analyses counts participants in the trials analysed. Healthy-volunteer pharmacology studies are cited on the substance pages but not listed here.</p>
+</Base>
+
+<style>
+  .studies-table { min-width: 1800px; font-size: 0.9rem; border-collapse: collapse; }
+  .studies-table th, .studies-table td { vertical-align: top; text-align: left; padding: 0.6rem 0.7rem; border-bottom: 1px solid var(--c-border); }
+  .studies-table thead th { position: sticky; top: 0; background: var(--c-raised); font-size: 0.82rem; white-space: nowrap; }
+  .studies-table thead button { font: inherit; font-weight: 700; color: var(--c-text); background: none; border: 0; padding: 0.2rem 0; cursor: pointer; display: inline-flex; gap: 0.3rem; align-items: center; min-height: 32px; }
+  .studies-table thead button::after { content: "↕"; color: var(--c-muted); font-size: 0.8em; }
+  .studies-table thead th[aria-sort="ascending"] button::after { content: "↑"; color: var(--c-text); }
+  .studies-table thead th[aria-sort="descending"] button::after { content: "↓"; color: var(--c-text); }
+  .studies-table tbody th { font-weight: 700; min-width: 9rem; }
+  .studies-table td:nth-child(7), .studies-table td:nth-child(9), .studies-table td:nth-child(10), .studies-table td:nth-child(11) { min-width: 14rem; }
+  .studies-table tbody tr:hover { background: var(--c-inset); }
+  #study-filters > * { min-width: 0; }
+  .field { width: 100%; max-width: 100%; min-width: 0; min-height: 44px; padding: 0.4rem 0.6rem; border: 1px solid var(--c-control); border-radius: 6px; background: var(--c-bg); color: var(--c-text); font-weight: 400; font-size: 0.95rem; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+
+<script>
+  const form = document.getElementById("study-filters") as HTMLFormElement;
+  const table = document.getElementById("studies-table") as HTMLTableElement;
+  const body = table.tBodies[0];
+  const rows = [...body.rows];
+  const count = document.getElementById("study-count")!;
+  const none = document.getElementById("no-results")!;
+  form.hidden = false;
+
+  // Restore filters from the URL so a filtered view can be bookmarked.
+  const params = new URLSearchParams(location.search);
+  for (const [k, v] of params) { const el = form.elements.namedItem(k) as HTMLInputElement | null; if (el) el.value = v; }
+
+  function apply() {
+    const f = new FormData(form);
+    const g = (k: string) => String(f.get(k) ?? "").trim();
+    const q = g("q").toLowerCase(), sub = g("substance"), cond = g("condition"), type = g("type"), dir = g("dir");
+    const ymin = Number(g("ymin")) || -Infinity, ymax = Number(g("ymax")) || Infinity, nmin = Number(g("nmin")) || 0;
+    let shown = 0;
+    for (const r of rows) {
+      const d = r.dataset;
+      const ok = (!q || d.text!.includes(q)) && (!sub || d.substances!.split(" ").includes(sub)) && (!cond || d.condition === cond)
+        && (!type || d.type === type) && (!dir || d.dir === dir) && Number(d.year) >= ymin && Number(d.year) <= ymax && Number(d.n) >= nmin;
+      r.hidden = !ok;
+      if (ok) shown++;
+    }
+    count.textContent = `Showing ${shown} of ${rows.length} studies`;
+    none.hidden = shown > 0;
+    const p = new URLSearchParams();
+    for (const [k, v] of f) if (String(v).trim()) p.set(k, String(v).trim());
+    history.replaceState(null, "", p.toString() ? `?${p}` : location.pathname);
+  }
+  form.addEventListener("input", apply);
+  form.addEventListener("submit", (e) => { e.preventDefault(); apply(); });
+  form.addEventListener("reset", () => setTimeout(apply));
+  apply();
+
+  const DIR_ORDER: Record<string, number> = { positive: 0, mixed: 1, null: 2, negative: 3 };
+  table.querySelectorAll<HTMLButtonElement>("thead button[data-sort]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const th = btn.closest("th")!;
+      const key = btn.dataset.sort!;
+      const dir = th.getAttribute("aria-sort") === "ascending" ? "descending" : "ascending";
+      table.querySelectorAll("thead th[aria-sort]").forEach((h) => h.setAttribute("aria-sort", "none"));
+      th.setAttribute("aria-sort", dir);
+      const val = (r: HTMLTableRowElement) => {
+        const d = r.dataset;
+        if (key === "year" || key === "n") return Number(d[key]);
+        if (key === "dir") return DIR_ORDER[d.dir!];
+        return (d[key] ?? "").toLowerCase();
+      };
+      const sorted = [...rows].sort((a, b) => {
+        const x = val(a), y = val(b);
+        const c = typeof x === "number" && typeof y === "number" ? x - y : String(x).localeCompare(String(y), "en-GB");
+        return dir === "ascending" ? c : -c;
+      });
+      body.append(...sorted);
+    });
+  });
+</script>

@@ -1,0 +1,33 @@
+---
+/** Sticky contents list. On wide screens it sits beside the text; on narrow ones it is a collapsible menu. */
+interface Props { headings: { depth: number; slug: string; text: string }[] }
+const items = Astro.props.headings.filter((h) => h.depth === 2 || h.depth === 3);
+---
+<nav class="toc" aria-label="On this page">
+  <details class="more lg:hidden mb-6" id="toc-mobile">
+    <summary>On this page</summary>
+    <div class="more-body !pl-2">
+      <ul>{items.filter((h) => h.depth === 2).map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+    </div>
+  </details>
+  <div class="hidden lg:block sticky top-[calc(var(--header-h)+0.5rem)] max-h-[calc(100vh-var(--header-h)-1.5rem)] overflow-y-auto pr-2">
+    <p class="text-sm font-bold mb-2">On this page</p>
+    <ul>{items.map((h) => <li class={h.depth === 3 ? "toc-sub" : ""}><a href={`#${h.slug}`} data-toc-link>{h.text}</a></li>)}</ul>
+  </div>
+</nav>
+<script>
+  // Highlight the section in view. Purely an aid: links work without it.
+  const links = [...document.querySelectorAll<HTMLAnchorElement>("[data-toc-link]")];
+  const targets = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter(Boolean) as HTMLElement[];
+  const set = (id: string) => links.forEach((a) => a.setAttribute("aria-current", String(a.hash === "#" + encodeURIComponent(id) || a.hash === "#" + id)));
+  if (targets.length && "IntersectionObserver" in window) {
+    const seen = new Map<string, boolean>();
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => seen.set(e.target.id, e.isIntersecting));
+      const first = targets.find((t) => seen.get(t.id));
+      if (first) set(first.id);
+    }, { rootMargin: "-80px 0px -65% 0px" });
+    targets.forEach((t) => io.observe(t));
+  }
+  document.querySelectorAll("#toc-mobile a").forEach((a) => a.addEventListener("click", () => document.getElementById("toc-mobile")?.removeAttribute("open")));
+</script>

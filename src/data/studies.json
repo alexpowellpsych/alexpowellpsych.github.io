@@ -1,0 +1,935 @@
+[
+ {
+  "id": "s-carhart-harris-2021",
+  "referenceId": "carhart-harris-2021-escitalopram",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Major depressive disorder",
+  "studyType": "rct",
+  "phase": "2",
+  "year": 2021,
+  "n": 59,
+  "design": "Double-blind RCT; two dosing sessions with psychological support",
+  "comparator": "Psilocybin 1 mg ×2 plus 6 weeks of escitalopram",
+  "blinding": "Double-blind",
+  "primaryOutcome": "QIDS-SR-16 change at 6 weeks",
+  "result": "−8.0 vs −6.0; difference 2.0 (95% CI −5.0 to 0.9), P = 0.17",
+  "resultDirection": "null",
+  "followUp": "6 weeks",
+  "limitations": [
+   "Secondary outcomes favoured psilocybin but were not corrected for multiple comparisons",
+   "59 participants"
+  ],
+  "funding": "Alexander Mosley Charitable Trust; Imperial Centre for Psychedelic Research",
+  "registration": "NCT03429075"
+ },
+ {
+  "id": "s-goodwin-2022",
+  "referenceId": "goodwin-2022-trd",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Treatment-resistant depression",
+  "studyType": "rct",
+  "phase": "2b",
+  "year": 2022,
+  "n": 233,
+  "design": "Double-blind RCT; single dose (25, 10 or 1 mg) with psychological support",
+  "comparator": "Psilocybin 1 mg",
+  "blinding": "Double-blind",
+  "primaryOutcome": "MADRS change at week 3",
+  "result": "25 mg vs 1 mg −6.6 (95% CI −10.2 to −2.9), P < 0.001; 10 mg did not differ from 1 mg",
+  "resultDirection": "positive",
+  "followUp": "12 weeks",
+  "limitations": [
+   "Sustained response at 12 weeks did not support the primary result",
+   "Suicidal ideation, behaviour or self-injury occurred in all dose groups",
+   "Funded by the drug's developer"
+  ],
+  "funding": "COMPASS Pathfinder",
+  "registration": "NCT03775200"
+ },
+ {
+  "id": "s-davis-2021",
+  "referenceId": "davis-2021-mdd",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Major depressive disorder",
+  "studyType": "rct",
+  "year": 2021,
+  "n": 27,
+  "design": "Randomised trial; two sessions with supportive psychotherapy",
+  "comparator": "Delayed treatment (waiting list)",
+  "blinding": "No placebo; waiting-list control",
+  "primaryOutcome": "GRID-HAMD at weeks 5 and 8",
+  "result": "Lower than delayed-treatment group; Cohen d 2.5 and 2.6",
+  "resultDirection": "positive",
+  "followUp": "8 weeks",
+  "limitations": [
+   "Waiting-list control: participants knew whether treatment was delayed",
+   "27 randomised, 24 completed"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-raison-2023",
+  "referenceId": "raison-2023-mdd",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Major depressive disorder",
+  "studyType": "rct",
+  "phase": "2",
+  "year": 2023,
+  "n": 104,
+  "design": "Double-blind RCT at 11 US sites; single 25 mg dose with psychological support",
+  "comparator": "Niacin 100 mg (active placebo)",
+  "blinding": "Double-blind, active placebo",
+  "primaryOutcome": "MADRS change at day 43",
+  "result": "Difference −12.3 (95% CI −17.5 to −7.2)",
+  "resultDirection": "positive",
+  "followUp": "6 weeks",
+  "limitations": [
+   "Sustained remission did not differ between groups",
+   "Sponsor designed the study, interpreted the data and wrote the manuscript"
+  ],
+  "funding": "Usona Institute (sponsor)"
+ },
+ {
+  "id": "s-von-rotz-2023",
+  "referenceId": "von-rotz-2023-mdd",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Major depressive disorder",
+  "studyType": "rct",
+  "year": 2023,
+  "n": 52,
+  "design": "Double-blind RCT, Zurich; single dose (0.215 mg/kg) with psychological support",
+  "comparator": "Placebo",
+  "blinding": "Double-blind",
+  "primaryOutcome": "MADRS change at 14 days",
+  "result": "Larger reduction with psilocybin; Cohen d 0.97, P = 0.0011",
+  "resultDirection": "positive",
+  "followUp": "2 weeks",
+  "limitations": [
+   "Two-week primary endpoint",
+   "Single centre"
+  ],
+  "funding": "Swiss National Science Foundation, crowdfunding, Swiss Neuromatrix Foundation, Heffter Research Institute",
+  "registration": "NCT03715127"
+ },
+ {
+  "id": "s-mertens-2026",
+  "referenceId": "mertens-2026-episode",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Treatment-resistant depression",
+  "studyType": "rct",
+  "phase": "2b",
+  "year": 2026,
+  "n": 144,
+  "design": "Triple-blind RCT at 2 German university hospitals (EPISODE)",
+  "comparator": "Psilocybin 5 mg; nicotinamide (active placebo)",
+  "blinding": "Triple-blind (participant, investigator, rater)",
+  "primaryOutcome": "HAMD-17 response at week 6",
+  "result": "17.0% (25 mg) vs 12.5% (5 mg) vs 10.6% (placebo); OR 1.73 (95% CI 0.53 to 6.23), P = 0.19",
+  "resultDirection": "null",
+  "followUp": "6 weeks; naturalistic to 12 months",
+  "limitations": [
+   "Primary outcome not met",
+   "Low response rates in every arm",
+   "Suicidal ideation on dosing days 4% vs 1–2%"
+  ],
+  "funding": "Investigator-initiated; sponsored by the Central Institute of Mental Health, Mannheim",
+  "registration": "NCT04670081"
+ },
+ {
+  "id": "s-griffiths-2016",
+  "referenceId": "griffiths-2016-cancer",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Anxiety and depression with life-threatening illness",
+  "studyType": "rct",
+  "year": 2016,
+  "n": 51,
+  "design": "Double-blind crossover RCT; sessions 5 weeks apart",
+  "comparator": "Very low dose psilocybin (1 or 3 mg/70 kg)",
+  "blinding": "Double-blind",
+  "primaryOutcome": "Clinician- and self-rated depression and anxiety",
+  "result": "Large decreases with high dose; about 80% had sustained clinically significant decreases at 6 months",
+  "resultDirection": "positive",
+  "followUp": "6 months",
+  "limitations": [
+   "Crossover design: everyone received the high dose, so long-term follow-up is uncontrolled"
+  ],
+  "funding": "Not checked",
+  "registration": "NCT00465595"
+ },
+ {
+  "id": "s-ross-2016",
+  "referenceId": "ross-2016-cancer",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Anxiety and depression with life-threatening illness",
+  "studyType": "rct",
+  "year": 2016,
+  "n": 29,
+  "design": "Double-blind crossover RCT; single dose (0.3 mg/kg) with psychotherapy",
+  "comparator": "Niacin (active placebo)",
+  "blinding": "Double-blind, active placebo",
+  "primaryOutcome": "Anxiety and depression before crossover (7 weeks)",
+  "result": "Improved anxiety and depression before crossover; 60–80% sustained reductions at 6.5 months",
+  "resultDirection": "positive",
+  "followUp": "6.5 months",
+  "limitations": [
+   "Crossover limits long-term comparison",
+   "29 participants"
+  ],
+  "funding": "Not checked",
+  "registration": "NCT00957359"
+ },
+ {
+  "id": "s-bogenschutz-2022",
+  "referenceId": "bogenschutz-2022-aud",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Alcohol use disorder",
+  "studyType": "rct",
+  "year": 2022,
+  "n": 95,
+  "design": "Double-blind RCT at 2 US centres; 2 sessions with 12 weeks of psychotherapy",
+  "comparator": "Diphenhydramine (active placebo)",
+  "blinding": "Double-blind, active placebo",
+  "primaryOutcome": "Percentage heavy drinking days over 32 weeks",
+  "result": "9.7% vs 23.6%; difference 13.9% (95% CI 3.0 to 24.7), P = 0.01",
+  "resultDirection": "positive",
+  "followUp": "32 weeks",
+  "limitations": [
+   "Excluded people with major psychiatric disorders and hallucinogen use"
+  ],
+  "funding": "Not checked",
+  "registration": "NCT02061293"
+ },
+ {
+  "id": "s-rieser-2025",
+  "referenceId": "rieser-2025-aud-relapse",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Alcohol use disorder",
+  "studyType": "rct",
+  "year": 2025,
+  "n": 37,
+  "design": "Single-centre double-blind RCT after withdrawal treatment; single 25 mg dose",
+  "comparator": "Mannitol placebo",
+  "blinding": "Double-blind",
+  "primaryOutcome": "Abstinence duration",
+  "result": "No significant difference in abstinence (p = 0.55) or alcohol use (p = 0.51)",
+  "resultDirection": "null",
+  "followUp": "6 months",
+  "limitations": [
+   "37 participants analysed"
+  ],
+  "funding": "Not checked",
+  "registration": "NCT04141501"
+ },
+ {
+  "id": "s-luquiens-2026",
+  "referenceId": "luquiens-2026-aud-depression",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Alcohol use disorder with depressive symptoms",
+  "studyType": "rct",
+  "year": 2026,
+  "n": 30,
+  "design": "Feasibility double-blind RCT, France; 2 sessions",
+  "comparator": "Psilocybin 1 mg ×2",
+  "blinding": "Double-blind (failed)",
+  "primaryOutcome": "Feasibility",
+  "result": "Feasible; exploratory abstinence at 12 weeks 55% vs 11% (p = 0.043)",
+  "resultDirection": "positive",
+  "followUp": "12 weeks",
+  "limitations": [
+   "93% of patients and 87% of investigators guessed allocation",
+   "4 of 10 controls refused their second session",
+   "Efficacy outcomes exploratory"
+  ],
+  "funding": "IReSP (Institut pour la Recherche en Santé Publique)"
+ },
+ {
+  "id": "s-johnson-2014",
+  "referenceId": "johnson-2014-tobacco",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Tobacco smoking",
+  "studyType": "open-label",
+  "year": 2014,
+  "n": 15,
+  "design": "Open-label pilot within a 15-week cessation programme",
+  "comparator": "None",
+  "blinding": "Open-label",
+  "primaryOutcome": "Biologically confirmed 7-day abstinence at 6 months",
+  "result": "12 of 15 (80%) abstinent",
+  "resultDirection": "positive",
+  "followUp": "6 months",
+  "limitations": [
+   "No control group; authors state it cannot show efficacy",
+   "15 participants"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-johnson-2026",
+  "referenceId": "johnson-2026-tobacco-rct",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Tobacco smoking",
+  "studyType": "rct",
+  "year": 2026,
+  "n": 82,
+  "design": "Pilot open-label RCT; one 30 mg/70 kg dose with 13 weeks of CBT",
+  "comparator": "Nicotine patch with the same CBT",
+  "blinding": "Open-label (participants and investigators aware)",
+  "primaryOutcome": "Biochemically verified prolonged abstinence at 6 months",
+  "result": "40.5% vs 10.0%; OR 6.12 (95% CI 1.99 to 23.26)",
+  "resultDirection": "positive",
+  "followUp": "6 months",
+  "limitations": [
+   "Not blinded",
+   "Pilot trial at one centre"
+  ],
+  "funding": "Not checked",
+  "registration": "NCT01943994"
+ },
+ {
+  "id": "s-moreno-2026",
+  "referenceId": "moreno-2026-ocd",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Obsessive-compulsive disorder",
+  "studyType": "rct",
+  "phase": "1",
+  "year": 2026,
+  "n": 15,
+  "design": "Randomised trial; 4 weekly sessions, then 4 single-blind high-dose sessions",
+  "comparator": "Low-dose psilocybin; lorazepam (active placebo)",
+  "blinding": "Blinded randomised phase, then single-blind",
+  "primaryOutcome": "Safety and Y-BOCS response",
+  "result": "No serious adverse events; 73% responders and 40% remission at 8 weeks",
+  "resultDirection": "positive",
+  "followUp": "6 months",
+  "limitations": [
+   "5 participants per arm",
+   "Effects diminished by 6 months"
+  ],
+  "funding": "Not checked",
+  "registration": "NCT03300947"
+ },
+ {
+  "id": "s-erdogan-2026",
+  "referenceId": "erdogan-2026-ocd-meta",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Obsessive-compulsive disorder",
+  "studyType": "meta-analysis",
+  "year": 2026,
+  "n": 71,
+  "design": "Systematic review and meta-analysis of 4 studies",
+  "comparator": "Varied",
+  "blinding": "Varied",
+  "primaryOutcome": "Y-BOCS change",
+  "result": "Two RCTs pooled: MD 10.23 favouring psilocybin, not significant after Hartung-Knapp correction (p = 0.143)",
+  "resultDirection": "null",
+  "followUp": "Limited long-term data",
+  "limitations": [
+   "71 participants in total",
+   "One serious adverse event (suicidal ideation)"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-douglass-2026",
+  "referenceId": "douglass-2026-anorexia",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Anorexia nervosa",
+  "studyType": "non-randomised-trial",
+  "year": 2026,
+  "n": 21,
+  "design": "Single-blind within-person pilot; 1 mg then 25 mg then 25 mg",
+  "comparator": "None (within-person)",
+  "blinding": "Single-blind",
+  "primaryOutcome": "Eating Disorder Examination",
+  "result": "Improved from baseline (d = 0.98 at 6 months), with large variation",
+  "resultDirection": "positive",
+  "followUp": "12 months",
+  "limitations": [
+   "No control group",
+   "Two serious adverse events (suicide attempts) in one participant"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-peck-2023",
+  "referenceId": "peck-2023-anorexia",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Anorexia nervosa",
+  "studyType": "open-label",
+  "phase": "1",
+  "year": 2023,
+  "n": 10,
+  "design": "Open-label feasibility; single 25 mg dose",
+  "comparator": "None",
+  "blinding": "Open-label",
+  "primaryOutcome": "Safety and feasibility",
+  "result": "No clinically significant ECG, vital-sign or suicidality changes; 2 had asymptomatic hypoglycaemia",
+  "resultDirection": "positive",
+  "followUp": "Not checked",
+  "limitations": [
+   "Not designed to test efficacy",
+   "10 participants"
+  ],
+  "funding": "COMPASS Pathfinder named in full text; role not checked",
+  "registration": "NCT04661514"
+ },
+ {
+  "id": "s-schindler-2026",
+  "referenceId": "schindler-2026-migraine",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Migraine",
+  "studyType": "rct",
+  "year": 2026,
+  "n": 18,
+  "design": "Exploratory double-blind RCT; 0, 1 or 2 doses of 10 mg",
+  "comparator": "Diphenhydramine",
+  "blinding": "Double-blind",
+  "primaryOutcome": "Change in migraine days per week",
+  "result": "No significant difference (p = 0.102); about 50% reductions in all groups",
+  "resultDirection": "null",
+  "followUp": "8 weeks",
+  "limitations": [
+   "18 participants",
+   "Diphenhydramine partly mimicked acute effects"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-schindler-2022",
+  "referenceId": "schindler-2022-cluster",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Cluster headache",
+  "studyType": "rct",
+  "year": 2022,
+  "n": 16,
+  "design": "Exploratory double-blind RCT; pulse of 3 doses",
+  "comparator": "Placebo",
+  "blinding": "Double-blind",
+  "primaryOutcome": "Change in attack frequency",
+  "result": "Not significant (p = 0.251); d = 0.69",
+  "resultDirection": "null",
+  "followUp": "Not checked",
+  "limitations": [
+   "14 analysed",
+   "Authors state efficacy outcomes were negative, partly due to small sample"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-aaronson-2024",
+  "referenceId": "aaronson-2024-bipolar2",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Bipolar II depression",
+  "studyType": "open-label",
+  "year": 2024,
+  "n": 15,
+  "design": "Open-label, non-randomised; single 25 mg dose with psychotherapy",
+  "comparator": "None",
+  "blinding": "Open-label",
+  "primaryOutcome": "MADRS change at week 3",
+  "result": "−24.0; 12 of 15 met response and remission; no significant change in mania ratings",
+  "resultDirection": "positive",
+  "followUp": "Not checked",
+  "limitations": [
+   "No control group",
+   "Psychotropics stopped beforehand"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-schipper-2024",
+  "referenceId": "schipper-2024-cochrane",
+  "substances": [
+   "psilocybin",
+   "lsd"
+  ],
+  "condition": "Anxiety and depression with life-threatening illness",
+  "studyType": "systematic-review",
+  "year": 2024,
+  "n": 149,
+  "design": "Cochrane systematic review of 6 RCTs",
+  "comparator": "Active placebo",
+  "blinding": "Varied; unblinding risk of bias",
+  "primaryOutcome": "Anxiety, depression, existential distress",
+  "result": "May reduce anxiety (STAI-T MD −8.41) and depression (SMD −0.43); low-certainty evidence",
+  "resultDirection": "positive",
+  "followUp": "1–12 weeks",
+  "limitations": [
+   "Low-certainty evidence",
+   "Funders of included trials promote psychedelic therapy"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-metaxa-2024",
+  "referenceId": "metaxa-2024-meta",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Depression",
+  "studyType": "meta-analysis",
+  "year": 2024,
+  "n": 436,
+  "design": "Systematic review and meta-analysis of RCTs",
+  "comparator": "Placebo or non-psychoactive comparator",
+  "blinding": "Varied",
+  "primaryOutcome": "Change in depression scores",
+  "result": "Hedges g 0.66 (0.46 to 0.86) as published; later corrected",
+  "resultDirection": "positive",
+  "followUp": "Varied",
+  "limitations": [
+   "All studies at moderate risk of bias",
+   "Larger effects with self-report scales and prior psychedelic use",
+   "Correction published in 2025"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-williams-2026",
+  "referenceId": "williams-2026-unblinding",
+  "substances": [
+   "psilocybin",
+   "lsd",
+   "ayahuasca"
+  ],
+  "condition": "Depression",
+  "studyType": "meta-analysis",
+  "year": 2026,
+  "n": 249,
+  "design": "Meta-analysis comparing psychedelic therapy trials with open-label antidepressant trials",
+  "comparator": "Open-label antidepressants (16 trials, 7,921 patients)",
+  "blinding": "Compared effectively open-label designs",
+  "primaryOutcome": "HAM-D17 change",
+  "result": "No difference: 0.3 points favouring open-label antidepressants (95% CI −1.39 to 1.98)",
+  "resultDirection": "null",
+  "followUp": "Varied",
+  "limitations": [
+   "Indirect comparison across trials"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-hieronymus-2025",
+  "referenceId": "hieronymus-2025-control-arms",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Depression",
+  "studyType": "meta-analysis",
+  "year": 2025,
+  "n": 373,
+  "design": "Meta-analysis of 17 double-blind trials (4 psilocybin, 2 esketamine, 11 SSRI)",
+  "comparator": "Control arms of SSRI and esketamine trials",
+  "blinding": "Compared control-arm responses",
+  "primaryOutcome": "Within-group change in active and control arms",
+  "result": "Active arms improved similarly; psilocybin control arms improved far less (0.50 vs 1.00 and 1.12)",
+  "resultDirection": "negative",
+  "followUp": "Varied",
+  "limitations": [
+   "Indirect comparison across trials"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-robison-2025",
+  "referenceId": "robison-2025-mm120-gad",
+  "substances": [
+   "lsd"
+  ],
+  "condition": "Generalised anxiety disorder",
+  "studyType": "rct",
+  "phase": "2b",
+  "year": 2025,
+  "n": 198,
+  "design": "Double-blind RCT at 22 US sites; single dose of 25, 50, 100 or 200 µg",
+  "comparator": "Placebo",
+  "blinding": "Double-blind; independent blinded central raters",
+  "primaryOutcome": "Dose-response for HAM-A change at week 4",
+  "result": "100 µg −5.0 (95% CI −9.6 to −0.4) and 200 µg −6.0 (−9.8 to −2.0) vs placebo; 25 and 50 µg not significant",
+  "resultDirection": "positive",
+  "followUp": "4 weeks (primary end point)",
+  "limitations": [
+   "Visual effects in 92.5–100% at effective doses vs 10.3% on placebo",
+   "Funder involved in design, analysis and the decision to publish"
+  ],
+  "funding": "MindMed (sponsor)",
+  "registration": "NCT05407064"
+ },
+ {
+  "id": "s-holze-2023",
+  "referenceId": "holze-2023-lsd-anxiety",
+  "substances": [
+   "lsd"
+  ],
+  "condition": "Anxiety with or without life-threatening illness",
+  "studyType": "rct",
+  "phase": "2",
+  "year": 2023,
+  "n": 42,
+  "design": "Two-centre double-blind crossover RCT; two 200 µg sessions per period",
+  "comparator": "Placebo",
+  "blinding": "Double-blind",
+  "primaryOutcome": "STAI-Global at 16 weeks",
+  "result": "Difference −16.2 (95% CI −27.8 to −4.5), d = −1.18",
+  "resultDirection": "positive",
+  "followUp": "16 weeks",
+  "limitations": [
+   "Carry-over effects: main analysis uses first period only",
+   "One serious adverse event (acute transient anxiety)"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-gasser-2014",
+  "referenceId": "gasser-2014-lsd-anxiety",
+  "substances": [
+   "lsd"
+  ],
+  "condition": "Anxiety with life-threatening illness",
+  "studyType": "rct",
+  "phase": "2",
+  "year": 2014,
+  "n": 12,
+  "design": "Double-blind pilot RCT; two sessions within psychotherapy",
+  "comparator": "LSD 20 µg (active placebo)",
+  "blinding": "Double-blind, active placebo",
+  "primaryOutcome": "STAI at 2 months",
+  "result": "State anxiety reduced (p = 0.021, effect size 1.2); sustained to 12 months",
+  "resultDirection": "positive",
+  "followUp": "12 months",
+  "limitations": [
+   "12 participants",
+   "Control group crossed over after unblinding"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-muller-2025",
+  "referenceId": "muller-2025-lsd-mdd",
+  "substances": [
+   "lsd"
+  ],
+  "condition": "Major depressive disorder",
+  "studyType": "rct",
+  "year": 2025,
+  "n": 61,
+  "design": "Double-blind RCT; two sessions (100 + 200 µg) with supportive psychotherapy",
+  "comparator": "LSD 25 + 25 µg (low dose)",
+  "blinding": "Double-blind",
+  "primaryOutcome": "IDS-SR and IDS-C change 2 weeks after second session",
+  "result": "IDS-SR −7.9 (95% CI −16.0 to 0.3, p = 0.059); IDS-C significant but not after adjusting for baseline",
+  "resultDirection": "mixed",
+  "followUp": "12 weeks",
+  "limitations": [
+   "Exploratory",
+   "Self-rated primary outcome not significant"
+  ],
+  "funding": "Gertrud Thalmann Fund for depression research",
+  "registration": "NCT03866252"
+ },
+ {
+  "id": "s-chiorean-2026",
+  "referenceId": "chiorean-2026-lsd-depression-meta",
+  "substances": [
+   "lsd"
+  ],
+  "condition": "Depression",
+  "studyType": "meta-analysis",
+  "year": 2026,
+  "n": 227,
+  "design": "Systematic review and meta-analysis of 5 RCTs",
+  "comparator": "Varied",
+  "blinding": "Varied",
+  "primaryOutcome": "Change in depression symptoms",
+  "result": "SMD −0.69 (95% CI −0.96 to −0.42)",
+  "resultDirection": "positive",
+  "followUp": "Varied",
+  "limitations": [
+   "Small total sample",
+   "Serious adverse events included 3 hospitalisations"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-krebs-2012",
+  "referenceId": "krebs-2012-lsd-alcohol",
+  "substances": [
+   "lsd"
+  ],
+  "condition": "Alcohol use disorder",
+  "studyType": "meta-analysis",
+  "year": 2012,
+  "n": 536,
+  "design": "Meta-analysis of 6 RCTs",
+  "comparator": "Varied control conditions",
+  "blinding": "Varied",
+  "primaryOutcome": "Alcohol misuse",
+  "result": "OR 1.96 (95% CI 1.36 to 2.84), I² = 0%",
+  "resultDirection": "positive",
+  "followUp": "Varied",
+  "limitations": [
+   "Trials from the 1960s and 1970s"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-fernandes-2025",
+  "referenceId": "fernandes-2025-lsd-sr",
+  "substances": [
+   "lsd"
+  ],
+  "condition": "Substance use, anxiety and depression",
+  "studyType": "meta-analysis",
+  "year": 2025,
+  "n": 682,
+  "design": "Systematic review and meta-analysis of 11 double-blind RCTs",
+  "comparator": "Varied",
+  "blinding": "Double-blind trials only",
+  "primaryOutcome": "Efficacy and safety by disorder",
+  "result": "Small effect for substance use disorders (SMD 0.19, 0.06 to 0.32)",
+  "resultDirection": "mixed",
+  "followUp": "Varied",
+  "limitations": [
+   "Most trials from the 1960s–70s",
+   "45% did not report adverse events"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-nct05200936",
+  "referenceId": "nct05200936",
+  "substances": [
+   "lsd"
+  ],
+  "condition": "ADHD",
+  "studyType": "rct",
+  "phase": "2",
+  "year": 2022,
+  "n": 53,
+  "design": "Triple-masked RCT; 20 µg twice weekly for 6 weeks (microdosing)",
+  "comparator": "Placebo",
+  "blinding": "Triple-masked",
+  "primaryOutcome": "AISRS change at 6 weeks",
+  "result": "37.4 to 29.6 vs 37.3 to 29.0; one-sided p = 0.71",
+  "resultDirection": "null",
+  "followUp": "6 weeks",
+  "limitations": [
+   "Results posted on registry, not peer-reviewed"
+  ],
+  "funding": "Definium Therapeutics (registry sponsor)",
+  "registration": "NCT05200936"
+ },
+ {
+  "id": "s-daldegan-2026",
+  "referenceId": "daldegan-2026-lsd-microdose-open",
+  "substances": [
+   "lsd"
+  ],
+  "condition": "Major depressive disorder",
+  "studyType": "open-label",
+  "phase": "2a",
+  "year": 2026,
+  "n": 19,
+  "design": "Open-label; 16 microdoses (6–20 µg) over 8 weeks",
+  "comparator": "None",
+  "blinding": "Open-label",
+  "primaryOutcome": "Feasibility and tolerability",
+  "result": "No serious adverse events; MADRS fell 59.5%",
+  "resultDirection": "positive",
+  "followUp": "6 months",
+  "limitations": [
+   "No control group",
+   "19 participants"
+  ],
+  "funding": "Not checked",
+  "registration": "ACTRN12623000486628"
+ },
+ {
+  "id": "s-erritzoe-2026",
+  "referenceId": "erritzoe-2026-dmt-mdd",
+  "substances": [
+   "dmt"
+  ],
+  "condition": "Major depressive disorder",
+  "studyType": "rct",
+  "phase": "2a",
+  "year": 2026,
+  "n": 34,
+  "design": "Double-blind RCT; single 21.5 mg IV infusion with psychological support, then open-label phase",
+  "comparator": "Placebo",
+  "blinding": "Double-blind (integrity not assessed)",
+  "primaryOutcome": "MADRS change at 2 weeks",
+  "result": "−7.35 (95% CI −13.62 to −1.08), p = 0.023",
+  "resultDirection": "positive",
+  "followUp": "2 weeks controlled; 3 months open-label",
+  "limitations": [
+   "Blinding and expectancy not measured",
+   "Sponsor designed and oversaw the trial and did post hoc analyses"
+  ],
+  "funding": "Small Pharma, now Cybin UK (sponsor)",
+  "registration": "NCT04673383"
+ },
+ {
+  "id": "s-falchi-2025",
+  "referenceId": "falchi-2025-vaporised-dmt-trd",
+  "substances": [
+   "dmt"
+  ],
+  "condition": "Treatment-resistant depression",
+  "studyType": "open-label",
+  "phase": "2a",
+  "year": 2025,
+  "n": 14,
+  "design": "Open-label fixed-order dose escalation; inhaled 15 then 60 mg",
+  "comparator": "None",
+  "blinding": "Open-label",
+  "primaryOutcome": "MADRS change at day 7",
+  "result": "−21.1 points; response 86%, remission 57%",
+  "resultDirection": "positive",
+  "followUp": "3 months",
+  "limitations": [
+   "No control group",
+   "Fixed dose order"
+  ],
+  "funding": "Not checked",
+  "registration": "NCT06094907"
+ },
+ {
+  "id": "s-palhano-fontes-2019",
+  "referenceId": "palhano-fontes-2019-ayahuasca-trd",
+  "substances": [
+   "ayahuasca",
+   "dmt"
+  ],
+  "condition": "Treatment-resistant depression",
+  "studyType": "rct",
+  "year": 2019,
+  "n": 29,
+  "design": "Double-blind parallel RCT, Brazil; single dose",
+  "comparator": "Placebo",
+  "blinding": "Double-blind; psychiatrists' blinding not assessed",
+  "primaryOutcome": "MADRS at days 1, 2 and 7",
+  "result": "Lower with ayahuasca at all time points; day 7 response 64% vs 27%; remission 36% vs 7% (p = 0.054)",
+  "resultDirection": "positive",
+  "followUp": "7 days",
+  "limitations": [
+   "29 participants",
+   "7-day follow-up",
+   "57% vomited on ayahuasca vs 0% on placebo"
+  ],
+  "funding": "Not checked",
+  "registration": "NCT02914769"
+ },
+ {
+  "id": "s-griffiths-2006",
+  "referenceId": "griffiths-2006-mystical",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Spiritual and mystical outcomes (healthy volunteers)",
+  "studyType": "rct",
+  "year": 2006,
+  "n": 36,
+  "design": "Double-blind crossover; hallucinogen-naive adults active in religious or spiritual practice",
+  "comparator": "Methylphenidate (active comparator)",
+  "blinding": "Double-blind; 6 extra volunteers used to obscure the design",
+  "primaryOutcome": "Mystical experience and persisting effects questionnaires; community observer ratings",
+  "result": "Psilocybin increased mystical experience scores; at 2 months rated as personally meaningful and spiritually significant",
+  "resultDirection": "positive",
+  "followUp": "2 months (14-month follow-up published 2008)",
+  "limitations": [
+   "Self-rated outcomes",
+   "Religiously active volunteers only",
+   "Strong psilocybin effects make blinding hard to keep"
+  ],
+  "funding": "Not checked"
+ },
+ {
+  "id": "s-griffiths-2018",
+  "referenceId": "griffiths-2018-meditation",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Spiritual and mystical outcomes (healthy volunteers)",
+  "studyType": "rct",
+  "year": 2018,
+  "n": 75,
+  "design": "Three-arm randomised trial within a meditation and spiritual practice programme",
+  "comparator": "Very low-dose psilocybin (1 mg/70 kg) with standard support",
+  "blinding": "Double-blind for dose",
+  "primaryOutcome": "Persisting effects and trait measures at 6 months",
+  "result": "High-dose groups showed large increases in closeness, gratitude, life meaning, forgiveness and religious faith and coping",
+  "resultDirection": "positive",
+  "followUp": "6 months",
+  "limitations": [
+   "Healthy, motivated volunteers",
+   "Mostly self-rated outcomes"
+  ],
+  "funding": "Not checked",
+  "registration": "NCT00802282"
+ },
+ {
+  "id": "s-griffiths-2025",
+  "referenceId": "griffiths-2025-clergy",
+  "substances": [
+   "psilocybin"
+  ],
+  "condition": "Spiritual and mystical outcomes (healthy volunteers)",
+  "studyType": "rct",
+  "year": 2025,
+  "n": 29,
+  "design": "Randomised waitlist-controlled trial in psychedelic-naive clergy; two psilocybin sessions",
+  "comparator": "Waitlist (delayed psilocybin)",
+  "blinding": "Open (waitlist control)",
+  "primaryOutcome": "Self-rated religious and non-religious attitudes and behaviour at 6 months",
+  "result": "Greater positive changes in religious practice, attitudes and effectiveness as a religious leader than waitlist",
+  "resultDirection": "positive",
+  "followUp": "16 months after second session (uncontrolled)",
+  "limitations": [
+   "Waitlist control, no placebo",
+   "Small, homogeneous sample",
+   "Some outcome measures not validated"
+  ],
+  "funding": "Not checked"
+ }
+]

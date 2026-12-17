@@ -1,0 +1,98 @@
+---
+import Base from "../layouts/Base.astro";
+import Cite from "../components/Cite.astro";
+import Claim from "../components/Claim.astro";
+import Term from "../components/Term.astro";
+import Callout from "../components/Callout.astro";
+import RefList from "../components/RefList.astro";
+import { citeOrder } from "../lib/refs";
+import { setCiteOrder } from "../lib/cites";
+import { longDate } from "../lib/site";
+import source from "./law-ethics.astro?raw";
+
+setCiteOrder(Astro.locals, citeOrder(source));
+const lastVerified = "2026-12-17";
+---
+<Base title="Law and ethics" description="UK scheduling of psilocybin, LSD and DMT, research licensing, other countries, and ethical issues in psychedelic research.">
+  <article class="prose">
+    <h1 class="text-4xl font-bold tracking-tight">Law and ethics</h1>
+    <p class="mt-4 text-lg">How UK law treats psilocybin, LSD and DMT, what researchers need, how some other countries differ, and the ethical questions raised by psychedelic research.</p>
+    <p class="mt-3 text-sm text-muted">Last verified <time datetime={lastVerified}>{longDate(lastVerified)}</time>. This page summarises the law for education. It is not legal advice.</p>
+
+    <h2 id="uk-classification" class="mt-10 text-2xl font-bold">UK: classification and penalties</h2>
+
+    <Claim level="established">
+      <p>The Misuse of Drugs Act 1971 lists psilocin, lysergide (LSD) and N,N-dimethyltryptamine (DMT) as <Term id="class-a" /> drugs. Its Class A list also covers esters of listed substances (psilocybin is an ester of psilocin) and "any preparation or other product containing" them.<Cite id="uk-mda-1971-sch2" /></p>
+    </Claim>
+
+    <Claim level="established">
+      <p>The Drugs Act 2005 added "fungus (of any kind) which contains psilocin or an ester of psilocin" to Class A from 18 July 2005.<Cite id="uk-mda-1971-sch2" /> FRANK explains that this covers fresh and prepared (for example dried) magic mushrooms.<Cite id="frank-magic-mushrooms" /></p>
+    </Claim>
+
+    <Claim level="established">
+      <p>For Class A drugs, FRANK gives the maximum penalties as up to 7 years in prison, an unlimited fine or both for possession, and up to life for supply, including to friends.<Cite id="frank-magic-mushrooms, frank-lsd" /></p>
+    </Claim>
+
+    <h2 id="uk-research" class="mt-10 text-2xl font-bold">UK: doing research</h2>
+
+    <Claim level="established">
+      <p>All three drugs are in Schedule 1 of the Misuse of Drugs Regulations 2001.<Cite id="uk-mdr-2001-sch1" /> To produce, possess or supply a Schedule 1 drug, including for research, an organisation needs a Home Office licence.<Cite id="homeoffice-domestic-licences" /> See <Term id="schedule-1" />.</p>
+    </Claim>
+
+    <Claim level="established">
+      <p>In December 2023, the Advisory Council on the Misuse of Drugs (ACMD) reported that Schedule 1 licensing creates barriers to research. These included licence costs, criminal record checks, storage requirements and the need for a licence at each site. One researcher estimated about £3,000 for the application and inspection and £1,500 a year after that. The ACMD recommended exempting research at universities and hospitals, or clinical studies with ethics and medicines-regulator approval, from the Schedule 1 licence, and treating them like Schedule 2 drugs.<Cite id="acmd-2023-barriers" /></p>
+      <p>No government response to these recommendations was found on GOV.UK when this page was checked. This is listed as a gap in the project's GAPS.md file.</p>
+    </Claim>
+
+    <h2 id="other-countries" class="mt-10 text-2xl font-bold">Other countries</h2>
+
+    <Callout title="Coverage is partial" tone="info">
+      <p>Only countries with an official source that could be opened and checked are included. Australia's 2023 change for psilocybin and Canada's access routes could not be verified from official pages, so they are not covered here.</p>
+    </Callout>
+
+    <Claim level="established">
+      <p><strong>International.</strong> The 1971 UN Convention on Psychotropic Substances listed psilocybin, and most European countries aligned their laws with it. In the same year the US placed psilocybin in Schedule I of its Controlled Substances Act. The source for these dates is a secondary review.<Cite id="calin-2025-trials-eu-us" /></p>
+    </Claim>
+
+    <Claim level="established">
+      <p><strong>United States (federal).</strong> LSD was made illegal in the US in 1966.<Cite id="gasser-2014-lsd-anxiety" /> The Food and Drug Administration has issued final guidance for companies running clinical trials of psychedelic drugs. It finalised a draft from June 2023 and notes that these trials present unique design challenges.<Cite id="fda-psychedelic-guidance" /></p>
+    </Claim>
+
+    <Claim level="established">
+      <p><strong>Oregon, USA.</strong> A 2020 ballot measure directs the Oregon Health Authority to license and regulate the making, sale and purchase of psilocybin products and the provision of psilocybin services at licensed service centres with licensed facilitators.<Cite id="oregon-psilocybin-program" /> This is a state programme. Federal law placed psilocybin in Schedule I in 1971.<Cite id="calin-2025-trials-eu-us" /></p>
+    </Claim>
+
+    <Claim level="established">
+      <p><strong>Brazil.</strong> Ritual use of ayahuasca has been legal since 1987.<Cite id="palhano-fontes-2019-ayahuasca-trd" /></p>
+    </Claim>
+
+    <h2 id="ethics" class="mt-10 text-2xl font-bold">Ethics</h2>
+
+    <Claim level="established">
+      <p>A 2025 scoping review grouped the ethical issues in psychedelic-assisted treatment into seven themes: safety and well-being, the therapeutic relationship, informed consent, equity and access, research ethics, special contexts, and wider social and cultural effects.<Cite id="caporuscio-2025-ethics-scoping" /></p>
+    </Claim>
+
+    <h3 class="mt-6 text-xl font-bold">Consent and vulnerability</h3>
+    <Claim level="emerging">
+      <p>People under the influence of a psychedelic have reduced capacity to consent and are more suggestible. In interviews, 16 trial researchers said consent to physical touch should be agreed before dosing and managed throughout. They called for clear rules on what to do when participants change their preferences during a session, and on not expanding consent after the drug is given.<Cite id="mcherron-2025-touch" /></p>
+    </Claim>
+    <Claim level="emerging">
+      <p>A review of consent forms from 28 US psilocybin trials found they stressed mental and physical health risks. Issues that ethicists have raised for psychedelics, such as the difficulty of describing the experience in advance and the use of touch, appeared less often.<Cite id="cheung-2025-consent-documents" /></p>
+    </Claim>
+
+    <h3 class="mt-6 text-xl font-bold">Honest reporting</h3>
+    <Claim level="established">
+      <p>Ethical research includes reporting what trials cannot show. Most psychedelic trials do not check whether blinding worked.<Cite id="orsini-2026-blinding" /> Several large trials were designed, analysed or written up with the developer's involvement.<Cite id="raison-2023-mdd, robison-2025-mm120-gad, erritzoe-2026-dmt-mdd" /> The Cochrane review noted that the funders of its included trials promote psychedelic therapy.<Cite id="schipper-2024-cochrane" /></p>
+    </Claim>
+
+    <h3 class="mt-6 text-xl font-bold">Indigenous knowledge</h3>
+    <Claim level="speculative">
+      <p>A 2026 commentary argues that Indigenous peoples who have used ayahuasca, psilocybin mushrooms and other plant medicines for generations have often been sidelined by research and commercialisation. It calls for their free, prior and informed consent, fair sharing of benefits, and Indigenous leadership in research.<Cite id="magar-2026-indigenous" /> This is an argued position rather than an empirical finding.</p>
+    </Claim>
+
+    <section class="mt-12" aria-labelledby="references">
+      <h2 id="references" class="text-2xl font-bold">References</h2>
+      <RefList ids={Astro.locals.citeOrder as string[]} />
+    </section>
+  </article>
+</Base>

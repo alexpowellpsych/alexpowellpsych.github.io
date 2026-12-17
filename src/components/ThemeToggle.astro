@@ -1,0 +1,29 @@
+---
+/** Auto / Light / Dark. Hidden until JS runs; with JS off the site follows the OS setting. */
+---
+<div class="theme-toggle hidden" role="group" aria-label="Colour theme">
+  {["auto", "light", "dark"].map((t) => (
+    <button type="button" data-theme-choice={t} aria-pressed="false" class="px-2.5 min-h-11 min-w-11 text-sm font-bold rounded-md text-muted hover:text-text hover:bg-raised aria-pressed:bg-raised aria-pressed:text-text">
+      {t === "auto" ? "Auto" : t === "light" ? "Light" : "Dark"}
+    </button>
+  ))}
+</div>
+<script>
+  const root = document.documentElement;
+  const groups = [...document.querySelectorAll<HTMLElement>(".theme-toggle")];
+  const buttons = groups.flatMap((g) => [...g.querySelectorAll<HTMLButtonElement>("[data-theme-choice]")]);
+  const apply = (t: string) => {
+    root.classList.remove("theme-light", "theme-dark");
+    if (t === "light" || t === "dark") root.classList.add(`theme-${t}`);
+    buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.themeChoice === t)));
+  };
+  buttons.forEach((b) => b.addEventListener("click", () => {
+    const t = b.dataset.themeChoice!;
+    try { t === "auto" ? localStorage.removeItem("theme") : localStorage.setItem("theme", t); } catch {}
+    apply(t);
+  }));
+  groups.forEach((g) => { g.classList.remove("hidden"); g.classList.add("flex"); });
+  let saved = "auto";
+  try { saved = localStorage.getItem("theme") ?? "auto"; } catch {}
+  apply(saved);
+</script>

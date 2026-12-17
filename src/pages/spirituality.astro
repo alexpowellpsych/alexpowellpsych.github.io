@@ -1,0 +1,177 @@
+---
+import Base from "../layouts/Base.astro";
+import Cite from "../components/Cite.astro";
+import Claim from "../components/Claim.astro";
+import Term from "../components/Term.astro";
+import Callout from "../components/Callout.astro";
+import Limits from "../components/Limits.astro";
+import More from "../components/More.astro";
+import Evidence from "../components/Evidence.astro";
+import Toc from "../components/Toc.astro";
+import RefList from "../components/RefList.astro";
+import { citeOrder } from "../lib/refs";
+import { setCiteOrder } from "../lib/cites";
+import { longDate } from "../lib/site";
+import source from "./spirituality.astro?raw";
+
+setCiteOrder(Astro.locals, citeOrder(source));
+const lastVerified = "2026-12-17";
+const headings = [
+  ["scope", "What this page covers"],
+  ["measuring", "How researchers measure it"],
+  ["good-friday", "The Good Friday experiment"],
+  ["controlled", "Modern controlled studies"],
+  ["therapy", "Does the experience drive the benefit?"],
+  ["beliefs", "Changes in belief and outlook"],
+  ["dmt-entities", "DMT: entities and near-death experiences"],
+  ["ayahuasca", "Ayahuasca and religious use"],
+  ["brain", "The brain and the loss of self"],
+  ["difficult", "Difficult experiences"],
+  ["critiques", "Critiques of the mystical framework"],
+  ["limits", "Limits of this evidence"],
+  ["open-questions", "Open questions"],
+  ["references", "References"],
+].map(([slug, text]) => ({ depth: 2, slug, text }));
+---
+<Base title="Spirituality" description="Research on mystical, spiritual and religious experiences with psilocybin, LSD and DMT, how they are measured, and the critiques.">
+  <div class="grid gap-x-10 lg:grid-cols-[15rem_minmax(0,1fr)]">
+    <header class="min-w-0 lg:col-start-2">
+      <h1 class="text-4xl font-bold tracking-tight">Spirituality and mystical experience</h1>
+      <p class="mt-4 text-lg">What research has found about the spiritual and religious side of psychedelic experiences: how it is measured, what changes afterwards, and why some researchers think the framework itself is a problem.</p>
+      <p class="mt-3 text-sm text-muted">Last verified <time datetime={lastVerified}>{longDate(lastVerified)}</time>. Educational only. Not medical or spiritual advice.</p>
+    </header>
+    <aside class="lg:row-start-1 lg:row-span-2 min-w-0"><Toc headings={headings} /></aside>
+
+    <article class="prose min-w-0 lg:col-start-2">
+
+    <h2 id="scope" class="mt-10 text-2xl font-bold">What this page covers</h2>
+    <Callout title="Experiences, not claims about reality" tone="info">
+      <p>This research measures what people report and how they change afterwards. It cannot test whether what they met was God, another dimension or a product of the brain. When this page says someone had an "encounter" or a "mystical experience", it means they reported one.</p>
+    </Callout>
+    <p>More of this evidence comes from online surveys and small studies of healthy volunteers than in the clinical sections. Surveys rely on memory and on who chooses to answer, so many claims below are marked <strong>Emerging</strong> or <strong>Speculative</strong>.</p>
+
+    <h2 id="measuring" class="mt-10 text-2xl font-bold">How researchers measure it</h2>
+    <Claim level="established">
+      <p>The idea of a <Term id="mystical-type-experience" /> in psychedelic research comes from the philosopher W. T. Stace, who in 1960 described a "mystical consciousness" marked by unity, timelessness and spacelessness, a sense of objective reality, sacredness, peace, paradox and ineffability (being impossible to put into words). Early psychedelic researchers adopted his criteria as categories to measure.<Cite id="sanders-2021-mysticism" /></p>
+    </Claim>
+    <Claim level="established">
+      <p>The most used tool is the 30-item Mystical Experience Questionnaire (MEQ30). It was validated with pooled data from five psilocybin experiments (184 participants), and it includes a scoring rule for a "complete" mystical experience.<Cite id="barrett-2015-meq30" /> Higher MEQ30 scores predicted lasting changes in attitudes, behaviour and well-being, even after allowing for how strong the drug effects felt overall.<Cite id="barrett-2015-meq30" /></p>
+    </Claim>
+    <Claim level="established">
+      <p><Term id="ego-dissolution" /> is measured with the 8-item Ego-Dissolution Inventory. In an online study of 691 people describing 1,828 drug experiences, ego dissolution rose with dose for psychedelics but not for cocaine or alcohol, and it correlated strongly with the unity items of the mystical questionnaire.<Cite id="nour-2016-edi" /> <Evidence kind="survey" /></p>
+    </Claim>
+
+    <h2 id="good-friday" class="mt-10 text-2xl font-bold">The Good Friday experiment (1962)</h2>
+    <Claim level="established">
+      <p>In 1962 Walter Pahnke gave either 30 mg psilocybin or 200 mg nicotinic acid to 20 seminary students (10 each) in a private chapel during a Good Friday service. A 25-year follow-up by Rick Doblin reached 16 of the 20. Both at 6 months and at 25 years, the psilocybin group described lasting positive changes they attributed to the experience, and the control group did not.<Cite id="barrett-2018-mystical-review" /></p>
+    </Claim>
+    <Limits title="Why the Good Friday result is weak evidence">
+      <p>The participants were all seminary students, took the drug together and could influence each other, and were told that some would get psilocybin, which creates strong expectations. Half of the researchers present also took psilocybin.<Cite id="barrett-2018-mystical-review" /></p>
+    </Limits>
+
+    <h2 id="controlled" class="mt-10 text-2xl font-bold">Modern controlled studies</h2>
+    <Claim level="established">
+      <p><strong>Griffiths 2006, n = 36.</strong> A double-blind study at Johns Hopkins gave hallucinogen-naive adults who took part regularly in religious or spiritual activities psilocybin (30 mg/70 kg) and methylphenidate, a stimulant used as an <Term id="active-placebo" />, in different sessions. Psilocybin raised mystical experience scores and also caused anxiety in some. Two months later participants rated the experience as personally meaningful and spiritually significant, and community observers (friends and family) reported changes in their behaviour.<Cite id="griffiths-2006-mystical" /></p>
+      <p>At 14 months, 58% rated it among the five most personally meaningful experiences of their lives and 67% among the five most spiritually significant. The strength of the mystical experience on the day predicted these ratings.<Cite id="griffiths-2008-mystical-14mo" /></p>
+    </Claim>
+    <Claim level="established">
+      <p><strong>Psilocybin with meditation, n = 75.</strong> Healthy volunteers on a meditation and spiritual practice programme were randomised to a very low dose or to high doses with standard or extra support. At 6 months both high-dose groups showed large increases in interpersonal closeness, gratitude, sense of meaning, forgiveness and religious faith and coping, compared with the very-low-dose group. Mystical-type experience and how much people practised meditation predicted the lasting effects.<Cite id="griffiths-2018-meditation" /></p>
+    </Claim>
+    <Claim level="established">
+      <p><strong>Clergy, n = 29.</strong> Psychedelic-naive clergy from several world religions were randomised to psilocybin straight away or after a wait. At 6 months the psilocybin group reported greater positive changes in religious practice, attitudes and effectiveness as a religious leader. At 16 months, 96% rated a session among the five most spiritually significant experiences of their lives, but 46% also rated one among the five most psychologically challenging. The authors note a waitlist rather than a placebo control, a homogeneous sample and some unvalidated measures.<Cite id="griffiths-2025-clergy" /></p>
+    </Claim>
+    <Claim level="established">
+      <p><strong>LSD, n = 16.</strong> Twelve months after a single 200 µg dose in the laboratory, 10 of 14 healthy volunteers rated it among the ten most meaningful experiences of their lives and 5 among the five most spiritually meaningful. Personality did not change in any relevant way.<Cite id="schmid-2018-lsd-lasting" /></p>
+    </Claim>
+    <Claim level="emerging">
+      <p><strong>DMT vs LSD.</strong> Comparing two separate placebo-controlled studies, inhaled DMT and oral LSD produced similar intensity and mystical scores, but LSD produced more meaning, insight and joy. The authors call the comparison preliminary because it combines two different studies.<Cite id="wiessner-2026-dmt-vs-lsd" /></p>
+    </Claim>
+
+    <h2 id="therapy" class="mt-10 text-2xl font-bold">Does the experience drive the benefit?</h2>
+    <Claim level="emerging">
+      <p>A 2025 meta-analysis found that stronger mystical experiences went with greater clinical improvement (correlation r = 0.33). The link was stronger in mood disorders (0.41) than addictions (0.19), in clinical trials (0.50) than in naturalistic use (0.14), and in prospective (0.43) than retrospective studies (0.14).<Cite id="romeo-2025-intensity-meta" /> An earlier systematic review found an association in 10 of 12 studies, but noted small samples, little diversity, and that half the studies were <Term id="open-label" />.<Cite id="ko-2022-mystical-sr" /></p>
+    </Claim>
+    <Claim level="speculative">
+      <p>Whether the experience <em>causes</em> the benefit is disputed. Yaden and Griffiths argue that the subjective effects are necessary and account for most of the benefit.<Cite id="yaden-2021-subjective-necessary" /> Olson argues that the evidence is largely correlational and that the subjective effects may not be necessary for lasting changes in mood and behaviour.<Cite id="olson-2021-subjective-not-necessary" /></p>
+    </Claim>
+    <More summary="Why a correlation is hard to interpret here">
+      <p>Both the mystical score and the symptom score are usually rated by the same person, soon after a powerful experience. Someone who expected a breakthrough and had one may rate both more positively. This is the <Term id="expectancy-effect" />, and the same problem as <Term id="functional-unblinding" /> in the clinical trials.</p>
+    </More>
+    <Claim level="established">
+      <p>In patients with life-threatening cancer, 15 participants followed up 3.2 and 4.5 years after psilocybin-assisted therapy still showed reduced anxiety and depression. Between 71% and 100% attributed positive life changes to the experience and rated it among the most meaningful and spiritually significant of their lives. The authors note that the original crossover design limits conclusions about efficacy.<Cite id="agin-liebes-2020-followup" /></p>
+    </Claim>
+
+    <h2 id="beliefs" class="mt-10 text-2xl font-bold">Changes in belief and outlook</h2>
+    <Claim level="emerging">
+      <p><strong>Metaphysical beliefs.</strong> A prospective online survey asked people about their beliefs before and after attending a psychedelic ceremony (866 respondents). Afterwards they moved away from <Term id="physicalism" /> and towards <Term id="panpsychism" /> and fatalism, and most of these shifts lasted 6 months. In the psilocybin vs escitalopram depression trial, the shift away from hard physicalism appeared with psilocybin but not escitalopram.<Cite id="timmermann-2021-metaphysical" /> <Evidence kind="survey" /></p>
+      <p>The authors point out that ceremony attendees and trial staff may have held non-physicalist views that were passed on to participants. In other words, the setting, not the drug alone, may shape the belief.<Cite id="timmermann-2021-metaphysical" /></p>
+    </Claim>
+    <Claim level="emerging">
+      <p><strong>"God encounter" experiences.</strong> An online survey compared people's most memorable encounter with something they took to be God or ultimate reality: 809 without drugs and 1,184 with psilocybin, 1,251 with LSD, 435 with ayahuasca and 606 with DMT. The non-drug group most often called it "God"; the psychedelic groups most often called it "Ultimate Reality". The similarities between groups were stronger than the differences. More than two-thirds of those who were atheists beforehand no longer identified as atheists afterwards.<Cite id="griffiths-2019-god-encounter" /> <Evidence kind="survey" /></p>
+    </Claim>
+    <Claim level="emerging">
+      <p><strong>Personality and nature.</strong> Openness to experience increased after a high-dose psilocybin session, and stayed raised for more than a year in those who had a mystical experience.<Cite id="maclean-2011-openness" /> In a reanalysis of five datasets (3,817 people), past psilocybin use was the only psychedelic use that reliably predicted feeling connected to nature. The authors could not say whether this was due to the drug or to how and why people use it.<Cite id="forstmann-2023-nature" /> <Evidence kind="observational" /></p>
+    </Claim>
+
+    <h2 id="dmt-entities" class="mt-10 text-2xl font-bold">DMT: entities and near-death experiences</h2>
+    <Claim level="emerging">
+      <p>In a survey of 2,561 people describing their most memorable entity encounter on inhaled DMT, the entities were most often called a being, guide, spirit, alien or helper. 41% felt fear, but love, kindness and joy were the most prominent emotions. Most believed the entity was conscious, intelligent and benevolent and existed in a real but different dimension, and 69% said they received a message. More than half of those who were atheists beforehand no longer identified as atheists afterwards.<Cite id="davis-2020-dmt-entity" /> <Evidence kind="survey" /></p>
+    </Claim>
+    <Claim level="emerging">
+      <p>An analysis of 3,778 DMT reports posted on Reddit found entity encounters in 45.5%, including female figures, deities, aliens and mythological beings, along with "higher dimensions", rooms and tunnels.<Cite id="lawrence-2022-dmt-reddit" /> In a field study, 36 experienced users were interviewed straight after using DMT at home: 94% described meeting other beings and all described entering other worlds.<Cite id="michael-2021-dmt-field" /> <Evidence kind="anecdotal" /></p>
+    </Claim>
+    <Claim level="emerging">
+      <p>In a placebo-controlled study of 13 healthy volunteers, intravenous DMT raised scores on a <Term id="near-death-experience" /> scale, and the features overlapped with those of people who had had real near-death experiences.<Cite id="timmermann-2018-dmt-nde" /> A survey of 31 people who had had both found overlap in mystical-like features; near-death experiences involved more sense of leaving the body, and psychedelic ones more visual imagery.<Cite id="martial-2024-nde-psychedelic" /> <Evidence kind="survey" /></p>
+    </Claim>
+
+    <h2 id="ayahuasca" class="mt-10 text-2xl font-bold">Ayahuasca and religious use</h2>
+    <Claim level="established">
+      <p>Ayahuasca has long been used by Indigenous Amazonian groups. In Brazil it entered religious use in the 1930s, and its ritual use has been legal there since 1987.<Cite id="palhano-fontes-2019-ayahuasca-trd, dos-santos-2024-ayahuasca-review" /> In the survey of God encounters, the ayahuasca group tended to report the highest rates of positive features and lasting effects of the four psychedelic groups.<Cite id="griffiths-2019-god-encounter" /></p>
+    </Claim>
+    <Claim level="emerging">
+      <p>In a survey of 415 ayahuasca users who reported meeting an entity, atheism and agnosticism fell and religious belief rose afterwards, more so in men.<Cite id="xin-2026-ayahuasca-entity" /> <Evidence kind="survey" /></p>
+    </Claim>
+
+    <h2 id="brain" class="mt-10 text-2xl font-bold">The brain and the loss of self</h2>
+    <Claim level="emerging">
+      <p>In an <Term id="fmri" /> study of LSD, connectivity between normally separate brain networks increased, especially in high-level association areas and the thalamus. The size of this increase correlated with how much ego dissolution people reported.<Cite id="tagliazucchi-2016-lsd-ego" /> This is a correlation from one study. It describes brain activity that goes with the experience; it does not explain the experience. See the substance pages for more brain imaging.</p>
+    </Claim>
+
+    <h2 id="difficult" class="mt-10 text-2xl font-bold">Difficult experiences</h2>
+    <Claim level="emerging">
+      <p>Spiritual experiences are not always pleasant. In a survey of 1,993 people about their most difficult psilocybin mushroom experience, 39% rated it among the five most challenging of their lives, 11% put themselves or others at risk of harm, 2.7% got medical help, and 7.6% later sought treatment for lasting psychological symptoms. 84% still said they had benefited.<Cite id="carbonaro-2016-challenging" /> <Evidence kind="survey" /> Among the clergy, 46% rated a session among the five most psychologically challenging experiences of their lives.<Cite id="griffiths-2025-clergy" /> See the <a href="/safety/">Safety</a> page.</p>
+    </Claim>
+
+    <h2 id="critiques" class="mt-10 text-2xl font-bold">Critiques of the mystical framework</h2>
+    <Claim level="speculative">
+      <p>Sanders and Zijlmans argue that psychedelic science should move past the mystical framework. Their points: giving people a mystical questionnaire invites them to interpret their experience in mystical terms, which may bias the data; the word "mystical" is easily read as endorsing the supernatural; retreat businesses use the research to promote mystical experiences more strongly than the science supports; and this can create unrealistic expectations.<Cite id="sanders-2021-mysticism" /></p>
+      <p>In reply, Jylkkä argues that mystical experiences feel real to the person and can give meaningful insights, and that whether they are true is a philosophical question, not a scientific one.<Cite id="jylkka-2021-reply" /></p>
+    </Claim>
+    <p>For the ethics of consent, touch and Indigenous knowledge in this research, see <a href="/law-ethics/">Law and ethics</a>.</p>
+
+    <h2 id="limits" class="mt-10 text-2xl font-bold">Limits of this evidence</h2>
+    <Limits>
+      <ul class="list-disc pl-5 space-y-1">
+        <li><strong>Self-selection and memory.</strong> Online surveys recruit people who had a memorable experience and want to describe it. In the survey used to develop the MEQ30, the experiences had happened on average eight years earlier.<Cite id="barrett-2015-meq30" /></li>
+        <li><strong>Expectancy.</strong> Volunteers for spiritual studies, ceremonies and retreats often expect a spiritual experience, and the questionnaires use spiritual language.<Cite id="sanders-2021-mysticism, timmermann-2021-metaphysical" /></li>
+        <li><strong>Small, similar samples.</strong> The controlled studies here had 13 to 75 participants, often religiously active or meditating volunteers.<Cite id="timmermann-2018-dmt-nde, griffiths-2018-meditation, griffiths-2006-mystical, ko-2022-mystical-sr" /></li>
+        <li><strong>Self-rated outcomes.</strong> Meaning and spiritual significance can only be self-reported. Ratings by friends and family add an outside view but are not a direct measure.</li>
+        <li><strong>One research group.</strong> Several of the controlled studies come from the Johns Hopkins group, so independent replication matters.</li>
+      </ul>
+    </Limits>
+
+    <h2 id="open-questions" class="mt-10 text-2xl font-bold">Open questions</h2>
+    <ol class="list-decimal pl-5 space-y-2">
+      <li><strong>Cause or correlate?</strong> Does the mystical experience produce the clinical benefit, or do both reflect something else, such as dose or expectation?</li>
+      <li><strong>Drug or setting?</strong> How much of the belief change comes from the drug, and how much from ceremonies, guides and the culture around them?</li>
+      <li><strong>Better measures.</strong> Can questionnaires be written that capture these experiences without assuming a religious framework?</li>
+      <li><strong>Who benefits and who is harmed?</strong> Who has a difficult experience rather than a meaningful one, and can it be predicted?</li>
+    </ol>
+
+    <section class="mt-12" aria-labelledby="references">
+      <h2 id="references" class="text-2xl font-bold">References</h2>
+      <RefList ids={Astro.locals.citeOrder as string[]} />
+    </section>
+    </article>
+  </div>
+</Base>

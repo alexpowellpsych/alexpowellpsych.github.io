@@ -1,0 +1,74 @@
+---
+import Base from "../layouts/Base.astro";
+import { getCollection } from "astro:content";
+import { longDate } from "../lib/site";
+
+const refs = (await getCollection("references")).map((r) => r.data);
+const latest = refs.map((r) => r.verified.date).sort().at(-1)!;
+const counts = {
+  pubmed: refs.filter((r) => r.verified.method === "pubmed-abstract").length,
+  pmc: refs.filter((r) => r.verified.method === "pmc-fulltext").length,
+  registry: refs.filter((r) => r.verified.method === "registry").length,
+  official: refs.filter((r) => r.verified.method === "official-page").length,
+};
+---
+<Base title="Methods" description="How sources were chosen and checked, and what the evidence badges mean.">
+  <article class="prose">
+    <h1 class="text-4xl font-bold tracking-tight">Methods</h1>
+    <p class="text-lg">How the sources on this site were chosen and checked, and what the evidence badges mean.</p>
+    <p class="text-sm text-muted">Last verified <time datetime={latest}>{longDate(latest)}</time>.</p>
+
+    <h2 id="evidence-levels">Evidence badges</h2>
+    <p>Claims on substance pages carry one of three badges. Each badge has a different shape as well as a different label, so it does not rely on colour.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Evidence badge criteria">
+      <table>
+        <thead><tr><th scope="col">Badge</th><th scope="col">Used when</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><span class="level level-established">Established</span></td>
+            <td>Supported by a systematic review or meta-analysis rating the evidence moderate certainty or higher, by several consistent controlled human studies, or by well-replicated human pharmacology. Also used for statements of law or regulation taken directly from the official text, and for factual descriptions of what a study did or found (the study's own result, not whether it generalises).</td>
+          </tr>
+          <tr>
+            <td><span class="level level-emerging">Emerging</span></td>
+            <td>At least one randomised controlled trial or a systematic review supports it, but the evidence has clear weaknesses: small samples, short follow-up, likely unblinding, low-certainty ratings, or trials that disagree. Treatment claims for psilocybin, LSD and DMT are almost all in this group.</td>
+          </tr>
+          <tr>
+            <td><span class="level level-speculative">Speculative</span></td>
+            <td>Based on animal or cell studies, mechanistic reasoning, uncontrolled or observational human data, anecdotal reports, or trials that did not meet their primary outcome.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Evidence that does not come from controlled human trials is also labelled where it appears, for example <span class="evidence-type">Preclinical: animal or cell study</span> or <span class="evidence-type">Anecdotal</span>.</p>
+    <p>Negative and null results are written with the same weight as positive ones. Where a trial missed its primary outcome, the page says so in the first sentence about that trial.</p>
+
+    <h2 id="sources">Where sources come from</h2>
+    <ul>
+      <li><strong>Research:</strong> PubMed and PubMed Central, including Cochrane reviews indexed there. Systematic reviews, meta-analyses and randomised trials are preferred.</li>
+      <li><strong>Trial registries:</strong> ClinicalTrials.gov and ISRCTN, for registered designs, outcomes and status.</li>
+      <li><strong>Law and regulation:</strong> legislation.gov.uk, GOV.UK (Home Office, ACMD), MHRA, NICE, the FDA, the EMA and other countries' regulators.</li>
+      <li><strong>Support services:</strong> NHS and other official UK services.</li>
+    </ul>
+    <p>Company press releases, news articles and websites selling products are not used as sources.</p>
+
+    <h2 id="verification">How each source was checked</h2>
+    <ol>
+      <li>Reference details (authors, title, journal, year, volume, pages, DOI, PMID) are copied automatically from PubMed by a script. None are typed by hand.</li>
+      <li>The abstract, or the full text in PubMed Central where needed, is read before a claim is written. A note of exactly what the source supports is stored with each reference.</li>
+      <li>If a source cannot be opened, or does not clearly support a claim, the claim is left out and listed in <code>GAPS.md</code>.</li>
+      <li>Every build re-fetches every PMID from PubMed and stops if a title, year or DOI no longer matches.</li>
+      <li>Every build stops if any page cites a reference that does not exist, or contains a badged claim without a citation.</li>
+    </ol>
+    <p>Of the {refs.length} references so far, {counts.pubmed} were checked against the PubMed abstract, {counts.pmc} against full text in PubMed Central, {counts.registry} against a trial registry, and {counts.official} against an official web page.</p>
+
+    <h2 id="limits">Limits of this site</h2>
+    <ul>
+      <li>Checking against abstracts can miss problems reported only in the full paper, such as protocol changes or selective reporting.</li>
+      <li>The field moves fast. Each page shows the date its sources were last checked; anything newer is not covered.</li>
+      <li>This is a personal study reference, not a systematic review. Studies were selected to cover each topic fairly, including null and negative results, but the search was not exhaustive.</li>
+    </ul>
+
+    <h2 id="scope">Scope</h2>
+    <p>Educational only. The site does not cover making, extracting, growing, buying or using these drugs, and gives no recreational dosing information. Doses appear only as part of a trial's design, because trial results cannot be understood without them. It is not medical advice.</p>
+  </article>
+</Base>

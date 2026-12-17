@@ -1,0 +1,9 @@
+---
+/** Highlighted box for the weaknesses of a body of evidence. */
+interface Props { title?: string }
+const { title = "Limits of this evidence" } = Astro.props;
+---
+<aside class="callout callout-limits" aria-label={title}>
+  <p class="callout-title">{title}</p>
+  <slot />
+</aside>

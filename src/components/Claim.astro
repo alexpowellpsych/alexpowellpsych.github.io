@@ -1,0 +1,10 @@
+---
+/** A claim with a visible evidence level. Criteria for each level are on /methods/. */
+interface Props { level: "established" | "emerging" | "speculative" }
+const { level } = Astro.props;
+const label = { established: "Established", emerging: "Emerging", speculative: "Speculative" }[level];
+---
+<div class={`claim claim-${level}`}>
+  <a class={`level level-${level}`} href="/methods/#evidence-levels" title="What this label means">{label}<span class="sr-only"> evidence: see criteria</span></a>
+  <div><slot /></div>
+</div>

@@ -1,0 +1,22 @@
+---
+/** Numbered Vancouver reference list for one page, in order of first citation. */
+import { allRefs } from "../lib/cites";
+import { DESIGN_LABEL, vancouver } from "../lib/refs";
+
+interface Props { ids: string[] }
+const refs = await allRefs();
+const items = Astro.props.ids.map((id) => ({ id, r: refs.get(id)! }));
+---
+<ol class="ref-list">
+  {items.map(({ id, r }) => (
+    <li id={`ref-${id}`}>
+      {vancouver(r)}{" "}
+      <span class="ref-links">
+        <span class="text-muted">{DESIGN_LABEL[r.evidenceDesign]}</span>
+        <a href={r.url}>{r.pmid ? "PubMed" : r.registryId ? "Registry entry" : "Source"}<span class="sr-only"> for reference {id}</span></a>
+        {r.pmcid && <a href={`https://pmc.ncbi.nlm.nih.gov/articles/${r.pmcid}/`}>Free full text (PMC)</a>}
+        {r.doi && <a href={`https://doi.org/${r.doi}`}>DOI</a>}
+      </span>
+    </li>
+  ))}
+</ol>

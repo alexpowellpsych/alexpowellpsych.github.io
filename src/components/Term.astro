@@ -1,0 +1,15 @@
+---
+/** Glossary term with a definition popover: <Term id="prodrug">prodrug</Term>.
+ * Click, tap, Enter or Space toggles it; hover shows it on devices with a mouse; Esc closes it. */
+import { getEntry } from "astro:content";
+import { nextId } from "../lib/cites";
+
+interface Props { id: string }
+const entry = await getEntry("glossary", Astro.props.id);
+if (!entry) throw new Error(`<Term id="${Astro.props.id}"> is not in src/data/glossary.json`);
+const pid = nextId(Astro.locals, "term");
+const { term, definition } = entry.data;
+// Default text when no slot is given: "Prodrug" -> "prodrug", but keep "GRADE", "MADRS", "5-HT2B receptor", "Y-BOCS".
+const inline = /^[0-9]/.test(term) || /^[A-Z][A-Z0-9-]/.test(term) ? term : term[0].toLowerCase() + term.slice(1);
+---
+<button type="button" class="term" popovertarget={pid} data-term aria-describedby={pid}><slot>{inline}</slot></button><span popover id={pid} class="term-pop" data-pagefind-ignore><strong>{term}</strong>{definition} <a href={`/glossary/#${entry.id}`}>Glossary entry</a></span>

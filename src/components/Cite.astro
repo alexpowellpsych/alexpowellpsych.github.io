@@ -1,0 +1,18 @@
+---
+/** Inline numbered citation: <Cite id="ref-a" /> or <Cite id="ref-a, ref-b" />.
+ * Numbers follow first appearance on the page; each links to the page's reference list. */
+import { allRefs, citeNumber } from "../lib/cites";
+import { shortRef } from "../lib/refs";
+
+interface Props { id: string }
+const ids = Astro.props.id.split(",").map((s) => s.trim()).filter(Boolean);
+const refs = await allRefs();
+const items = ids.map((id) => {
+  const r = refs.get(id);
+  if (!r) throw new Error(`<Cite id="${id}"> has no matching reference in src/data/references.json`);
+  return { id, n: citeNumber(Astro.locals, id), short: shortRef(r) };
+}).sort((a, b) => a.n - b.n);
+---
+<span class="cite">{items.map((c, i) => (
+  <>{i > 0 && ","}<a href={`#ref-${c.id}`} data-short={c.short} aria-label={`Reference ${c.n}: ${c.short}`}>{c.n}</a></>
+))}</span>

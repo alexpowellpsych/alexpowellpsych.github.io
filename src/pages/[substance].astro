@@ -1,0 +1,50 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../layouts/Base.astro";
+import Toc from "../components/Toc.astro";
+import RefList from "../components/RefList.astro";
+import Cite from "../components/Cite.astro";
+import Claim from "../components/Claim.astro";
+import Evidence from "../components/Evidence.astro";
+import Term from "../components/Term.astro";
+import Limits from "../components/Limits.astro";
+import Callout from "../components/Callout.astro";
+import More from "../components/More.astro";
+import { citeOrder } from "../lib/refs";
+import { setCiteOrder } from "../lib/cites";
+import { longDate } from "../lib/site";
+
+export async function getStaticPaths() {
+  const entries = await getCollection("substances");
+  return entries.map((entry) => ({ params: { substance: entry.data.substance }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const d = entry.data;
+const order = citeOrder(entry.body ?? "");
+setCiteOrder(Astro.locals, order);
+const { Content, headings } = await render(entry);
+const tocHeadings = [...headings, { depth: 2, slug: "references", text: "References" }];
+---
+<Base title={d.name} description={d.summary} accent={`accent-${d.substance}`}>
+  <div class="grid gap-x-10 lg:grid-cols-[15rem_minmax(0,1fr)]">
+    <header class="lg:col-start-2 mb-8 max-w-[68ch] min-w-0">
+      <p class="chip mb-3">Substance</p>
+      <h1 class="text-4xl sm:text-5xl font-bold tracking-tight text-accent-text">{d.name}</h1>
+      {d.otherNames.length > 0 && <p class="mt-2 text-muted">Also known as {d.otherNames.join(", ")}</p>}
+      <p class="mt-4 text-lg">{d.summary}</p>
+      <dl class="mt-5 grid sm:grid-cols-2 gap-3 text-sm">
+        <div class="rounded-lg border border-border bg-surface p-3"><dt class="text-muted">UK legal status</dt><dd class="font-bold mt-0.5">{d.ukStatus}</dd></div>
+        <div class="rounded-lg border border-border bg-surface p-3"><dt class="text-muted">Last verified</dt><dd class="font-bold mt-0.5"><time datetime={d.lastVerified}>{longDate(d.lastVerified)}</time></dd></div>
+      </dl>
+      <p class="mt-4 text-sm text-muted">Badges show how strong the evidence is: <a class="level level-established" href="/methods/#evidence-levels">Established</a> <a class="level level-emerging" href="/methods/#evidence-levels">Emerging</a> <a class="level level-speculative" href="/methods/#evidence-levels">Speculative</a>. Dotted words open a definition.</p>
+    </header>
+    <aside class="lg:row-start-1 lg:row-span-3 min-w-0"><Toc headings={tocHeadings} /></aside>
+    <article class="prose lg:col-start-2 min-w-0">
+      <Content components={{ Cite, Claim, Evidence, Term, Limits, Callout, More }} />
+      <h2 id="references">References</h2>
+      <p class="text-sm text-muted">Numbered in order of first citation on this page. All references, with copy buttons, are on the <a href="/references/">references page</a>.</p>
+      <RefList ids={order} />
+    </article>
+  </div>
+</Base>

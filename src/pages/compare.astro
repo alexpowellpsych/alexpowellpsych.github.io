@@ -1,0 +1,160 @@
+---
+import Base from "../layouts/Base.astro";
+import Cite from "../components/Cite.astro";
+import Term from "../components/Term.astro";
+import Callout from "../components/Callout.astro";
+import RefList from "../components/RefList.astro";
+import { citeOrder } from "../lib/refs";
+import { setCiteOrder } from "../lib/cites";
+import { longDate } from "../lib/site";
+import source from "./compare.astro?raw";
+
+setCiteOrder(Astro.locals, citeOrder(source));
+const lastVerified = "2026-12-17";
+---
+<Base title="Compare" description="Psilocybin, LSD and DMT side by side: pharmacology, effects, evidence, risks and UK law.">
+  <div class="max-w-[68ch]">
+    <h1 class="text-4xl font-bold tracking-tight">Compare</h1>
+    <p class="mt-4 text-lg">Psilocybin, LSD and DMT side by side. Every cell is cited. Numbers come from specific studies with specific doses, so read them as examples, not fixed properties of each drug.</p>
+    <p class="mt-3 text-sm text-muted">Last verified <time datetime={lastVerified}>{longDate(lastVerified)}</time>.</p>
+  </div>
+
+  <Callout title="Comparing across trials" tone="info">
+    <p>Figures in the same row often come from different studies, populations and doses. Only one study here compared two of the drugs directly: psilocybin against LSD in healthy volunteers.<Cite id="holze-2022-lsd-vs-psilocybin" /> Treat other side-by-side differences as rough.</p>
+  </Callout>
+
+  <div class="table-wrap mt-6" tabindex="0" role="region" aria-labelledby="cmp-caption">
+    <table class="cmp">
+      <caption id="cmp-caption" class="sr-only">Psilocybin, LSD and DMT compared</caption>
+      <thead>
+        <tr>
+          <th scope="col"><span class="sr-only">Property</span></th>
+          <th scope="col" class="accent-psilocybin"><a href="/psilocybin/">Psilocybin</a></th>
+          <th scope="col" class="accent-lsd"><a href="/lsd/">LSD</a></th>
+          <th scope="col" class="accent-dmt"><a href="/dmt/">DMT and ayahuasca</a></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="rowgroup" colspan="4" class="group">Chemistry and pharmacology</th></tr>
+        <tr>
+          <th scope="row">Chemical class</th>
+          <td>Tryptamine. A <Term id="prodrug" /> converted to psilocin in the body.<Cite id="dinis-oliveira-2017-metabolism, otto-2025-psilocin-pk" /></td>
+          <td>Semi-synthetic <Term id="ergoline" />.<Cite id="wacker-2017-lsd-structure" /></td>
+          <td>Tryptamine, structurally similar to serotonin.<Cite id="egger-2024-dmt-maoi" /></td>
+        </tr>
+        <tr>
+          <th scope="row">Origin</th>
+          <td>Isolated from <i>Psilocybe mexicana</i> mushrooms in 1958.<Cite id="skalski-2026-history" /></td>
+          <td>First made by Albert Hofmann at Sandoz in 1938.<Cite id="gasser-2014-lsd-anxiety" /></td>
+          <td>Found in plants such as <i>Psychotria viridis</i>, used in ayahuasca.<Cite id="dos-santos-2024-ayahuasca-review" /> Rat brain makes it.<Cite id="dean-2019-endogenous-dmt" /></td>
+        </tr>
+        <tr>
+          <th scope="row">Route in research</th>
+          <td>By mouth.<Cite id="otto-2025-psilocin-pk" /></td>
+          <td>By mouth.<Cite id="holze-2024-lsd-pk" /></td>
+          <td>Intravenous or inhaled. By mouth only with an MAO inhibitor (ayahuasca).<Cite id="strassman-1994-dmt-i, falchi-2025-vaporised-dmt-trd, egger-2024-dmt-maoi" /></td>
+        </tr>
+        <tr>
+          <th scope="row">Peak effect</th>
+          <td>About 2.3 h (30 mg).<Cite id="holze-2022-lsd-vs-psilocybin" /></td>
+          <td>Peak blood level about 1.7 h.<Cite id="holze-2024-lsd-pk" /></td>
+          <td>IV: 90–120 seconds.<Cite id="strassman-1994-dmt-ii" /> Ayahuasca: 1.5–2 h.<Cite id="riba-2003-ayahuasca-pk" /></td>
+        </tr>
+        <tr>
+          <th scope="row">Duration of effects</th>
+          <td>About 6.5 h (30 mg).<Cite id="holze-2022-lsd-vs-psilocybin" /></td>
+          <td>About 9–11 h (85–170 µg).<Cite id="holze-2024-lsd-pk" /></td>
+          <td>IV: mostly gone by 30 min.<Cite id="strassman-1994-dmt-ii" /> Inhaled: 10–20 min.<Cite id="falchi-2025-vaporised-dmt-trd" /></td>
+        </tr>
+        <tr>
+          <th scope="row">Elimination <Term id="half-life" /></th>
+          <td>Psilocin 1.2–4.7 h across studies.<Cite id="otto-2025-psilocin-pk" /></td>
+          <td>About 3.7–4.0 h.<Cite id="holze-2024-lsd-pk" /></td>
+          <td>IV: 4.8–19 min.<Cite id="vanderheijden-2025-dmt-pk-sr" /></td>
+        </tr>
+        <tr>
+          <th scope="row">Main metabolism</th>
+          <td>Glucuronidation and conversion to 4-HIAA. MAO-A, CYP2D6 and CYP3A4 involved in laboratory studies.<Cite id="thomann-2024-psilocin-metabolism" /></td>
+          <td>Extensive. CYP2D6 genotype changes exposure by about 75%.<Cite id="holze-2024-lsd-pk, vizeli-2021-cyp2d6" /></td>
+          <td>Rapidly broken down by <Term id="monoamine-oxidase">MAO-A</Term> to indole-3-acetic acid.<Cite id="vanderheijden-2025-dmt-pk-sr, egger-2024-dmt-maoi" /></td>
+        </tr>
+        <tr>
+          <th scope="row">Key receptor</th>
+          <td><Term id="5-ht2a-receptor">5-HT2A</Term>; ketanserin blocks the effects.<Cite id="kometer-2013-ketanserin, madsen-2019-occupancy" /></td>
+          <td>5-HT2A; ketanserin blocks or reverses the effects.<Cite id="holze-2021-lsd-dose-response, becker-2023-ketanserin-rescue" /></td>
+          <td>5-HT2A (with 5-HT1A and 5-HT2C); ketanserin reduces ayahuasca's effects.<Cite id="egger-2024-dmt-maoi, valle-2016-ayahuasca-ketanserin" /></td>
+        </tr>
+
+        <tr><th scope="rowgroup" colspan="4" class="group">Physiological and adverse effects</th></tr>
+        <tr>
+          <th scope="row">Cardiovascular</th>
+          <td>Raised blood pressure more than LSD in a direct comparison.<Cite id="holze-2022-lsd-vs-psilocybin" /></td>
+          <td>Raised heart rate more than psilocybin.<Cite id="holze-2022-lsd-vs-psilocybin" /></td>
+          <td>IV: systolic pressure up to 25.7% higher, settling quickly.<Cite id="swieczkowski-2025-dmt-safety-sr" /></td>
+        </tr>
+        <tr>
+          <th scope="row">Common adverse events in patient trials</th>
+          <td>Headache, nausea, dizziness.<Cite id="goodwin-2022-trd" /></td>
+          <td>Visual changes, nausea, headache.<Cite id="robison-2025-mm120-gad" /></td>
+          <td>DMT: infusion-site pain, nausea, transient anxiety.<Cite id="erritzoe-2026-dmt-mdd" /> Ayahuasca: vomiting in 57%.<Cite id="palhano-fontes-2019-ayahuasca-trd" /></td>
+        </tr>
+        <tr>
+          <th scope="row">Theoretical heart-valve risk</th>
+          <td colspan="3">All three are partial agonists at the <Term id="5-ht2b-receptor" />. The valve risk with repeated use has not been properly studied.<Cite id="tagen-2023-valve" /></td>
+        </tr>
+
+        <tr><th scope="rowgroup" colspan="4" class="group">Clinical evidence</th></tr>
+        <tr>
+          <th scope="row">Largest randomised trial</th>
+          <td>233 people, treatment-resistant depression. 25 mg beat 1 mg at 3 weeks.<Cite id="goodwin-2022-trd" /></td>
+          <td>198 people, generalised anxiety. 100 and 200 µg beat placebo at 4 weeks.<Cite id="robison-2025-mm120-gad" /></td>
+          <td>DMT: 34 people, major depression.<Cite id="erritzoe-2026-dmt-mdd" /> Ayahuasca: 29 people, treatment-resistant depression.<Cite id="palhano-fontes-2019-ayahuasca-trd" /></td>
+        </tr>
+        <tr>
+          <th scope="row">Notable null results</th>
+          <td>Against escitalopram; EPISODE phase 2b; alcohol relapse; migraine; cluster headache; microdosing.<Cite id="carhart-harris-2021-escitalopram, mertens-2026-episode, rieser-2025-aud-relapse, schindler-2026-migraine, schindler-2022-cluster, prochazkova-2026-microdosing" /></td>
+          <td>Depression trial missed its self-rated primary outcome; ADHD microdosing trial null.<Cite id="muller-2025-lsd-mdd, nct05200936" /></td>
+          <td>No null randomised trial found, but there are very few trials of any kind.<Cite id="swieczkowski-2025-dmt-safety-sr" /></td>
+        </tr>
+        <tr>
+          <th scope="row">Phase 3 status</th>
+          <td>Three trials finished enrolment; no results posted.<Cite id="nct05624268, nct05711940, nct06308653" /></td>
+          <td>Three trials finished enrolment; no results posted.<Cite id="nct06741228, nct06809595, nct06941844" /></td>
+          <td>None found on ClinicalTrials.gov.<Cite id="ctgov-search-dmt-phase3" /></td>
+        </tr>
+        <tr>
+          <th scope="row"><Term id="functional-unblinding">Blinding</Term></th>
+          <td colspan="3">Psilocybin, LSD and ayahuasca studies often report over 90% correct guesses. Only 29.5% of psychedelic trials checked.<Cite id="orsini-2026-blinding" /> The DMT depression trial did not check.<Cite id="erritzoe-2026-dmt-mdd" /></td>
+        </tr>
+
+        <tr><th scope="rowgroup" colspan="4" class="group">Interactions and law</th></tr>
+        <tr>
+          <th scope="row">SSRIs</th>
+          <td>Escitalopram reduced bad effects, not positive mood; psilocin levels unchanged.<Cite id="becker-2022-escitalopram" /></td>
+          <td>Paroxetine reduced bad effects and raised LSD levels 1.4–1.5 times.<Cite id="becker-2025-paroxetine-lsd" /></td>
+          <td>Ayahuasca contains MAO inhibitors: theoretical serotonin syndrome risk, rarely seen in practice.<Cite id="egger-2024-dmt-maoi" /></td>
+        </tr>
+        <tr>
+          <th scope="row">UK status</th>
+          <td colspan="3">All Class A under the Misuse of Drugs Act 1971 and Schedule 1 under the Misuse of Drugs Regulations 2001. Research needs a Home Office licence.<Cite id="uk-mda-1971-sch2, uk-mdr-2001-sch1, homeoffice-domestic-licences" /> See <a href="/law-ethics/">Law and ethics</a>.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <section class="mt-12 max-w-[68ch]" aria-labelledby="references">
+    <h2 id="references" class="text-2xl font-bold">References</h2>
+    <RefList ids={Astro.locals.citeOrder as string[]} />
+  </section>
+</Base>
+
+<style>
+  .cmp { min-width: 880px; border-collapse: collapse; font-size: 0.92rem; }
+  .cmp th, .cmp td { text-align: left; vertical-align: top; padding: 0.65rem 0.8rem; border-bottom: 1px solid var(--c-border); }
+  .cmp thead th { background: var(--c-raised); font-size: 1rem; border-top: 4px solid var(--accent, var(--c-border)); }
+  .cmp thead th a { color: var(--accent-text, var(--c-text)); font-weight: 700; }
+  .cmp tbody th[scope="row"] { width: 13rem; font-weight: 700; background: var(--c-surface); position: sticky; left: 0; z-index: 1; }
+  .cmp td { width: 29%; }
+  .cmp .group { background: var(--c-inset); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--c-muted); }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>

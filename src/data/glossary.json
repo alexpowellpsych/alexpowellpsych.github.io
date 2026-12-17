@@ -1,0 +1,623 @@
+[
+  {
+    "id": "agonist",
+    "term": "Agonist",
+    "aliases": [
+      "partial agonist",
+      "full agonist"
+    ],
+    "definition": "A drug that binds a receptor and activates it. A partial agonist activates the receptor but cannot produce the maximal response even when every receptor is occupied.",
+    "referenceIds": []
+  },
+  {
+    "id": "antagonist",
+    "term": "Antagonist",
+    "aliases": [],
+    "definition": "A drug that binds a receptor without activating it, blocking the receptor from agonists. Ketanserin, a 5-HT2A antagonist, is used in research to test whether an effect depends on that receptor.",
+    "referenceIds": [
+      "kometer-2013-ketanserin"
+    ]
+  },
+  {
+    "id": "5-ht2a-receptor",
+    "term": "5-HT2A receptor",
+    "aliases": [
+      "serotonin 2A receptor",
+      "5-HT2AR"
+    ],
+    "definition": "A serotonin receptor subtype. Classic psychedelics act as agonists at it, especially on layer V pyramidal neurons in the cortex, and blocking it prevents their main subjective effects.",
+    "referenceIds": [
+      "nichols-2016-psychedelics",
+      "kometer-2013-ketanserin"
+    ]
+  },
+  {
+    "id": "5-ht2b-receptor",
+    "term": "5-HT2B receptor",
+    "aliases": [],
+    "definition": "A serotonin receptor subtype. Long-term activation of 5-HT2B receptors by some drugs has been linked to heart valve disease, which is why psychedelics' activity at this receptor is studied.",
+    "referenceIds": [
+      "tagen-2023-valve"
+    ]
+  },
+  {
+    "id": "prodrug",
+    "term": "Prodrug",
+    "aliases": [],
+    "definition": "An inactive or weakly active compound that the body converts into the active drug. Psilocybin is a prodrug: it is converted to psilocin, which produces the effects.",
+    "referenceIds": [
+      "dinis-oliveira-2017-metabolism"
+    ]
+  },
+  {
+    "id": "pharmacokinetics",
+    "term": "Pharmacokinetics",
+    "aliases": [
+      "PK"
+    ],
+    "definition": "What the body does to a drug: absorption, distribution, metabolism and elimination. Often summarised as half-life, peak concentration and volume of distribution.",
+    "referenceIds": []
+  },
+  {
+    "id": "pharmacodynamics",
+    "term": "Pharmacodynamics",
+    "aliases": [
+      "PD"
+    ],
+    "definition": "What a drug does to the body: which receptors it acts on and the effects that follow, including how effect size changes with dose or concentration.",
+    "referenceIds": []
+  },
+  {
+    "id": "half-life",
+    "term": "Elimination half-life",
+    "aliases": [
+      "half-life",
+      "t1/2"
+    ],
+    "definition": "The time taken for the plasma concentration of a drug to fall by half once absorption is complete. About four to five half-lives are needed to clear most of a single dose.",
+    "referenceIds": []
+  },
+  {
+    "id": "volume-of-distribution",
+    "term": "Volume of distribution",
+    "aliases": [
+      "Vd"
+    ],
+    "definition": "A calculated volume that relates the amount of drug in the body to its plasma concentration. Values much larger than the body's total water volume mean the drug moves extensively into tissues.",
+    "referenceIds": []
+  },
+  {
+    "id": "bioavailability",
+    "term": "Bioavailability",
+    "aliases": [],
+    "definition": "The fraction of a dose that reaches the systemic circulation unchanged. For oral drugs it is reduced by incomplete absorption and by first-pass metabolism in the gut wall and liver.",
+    "referenceIds": []
+  },
+  {
+    "id": "glucuronidation",
+    "term": "Glucuronidation",
+    "aliases": [
+      "glucuronide"
+    ],
+    "definition": "A phase II metabolic reaction that attaches glucuronic acid to a molecule, making it more water-soluble so the kidneys can excrete it. Psilocin is excreted mainly as psilocin-O-glucuronide.",
+    "referenceIds": [
+      "dinis-oliveira-2017-metabolism"
+    ]
+  },
+  {
+    "id": "receptor-occupancy",
+    "term": "Receptor occupancy",
+    "aliases": [],
+    "definition": "The percentage of a receptor population bound by a drug at a given time, usually measured in living people with PET imaging.",
+    "referenceIds": [
+      "madsen-2019-occupancy"
+    ]
+  },
+  {
+    "id": "pet",
+    "term": "Positron emission tomography",
+    "aliases": [
+      "PET"
+    ],
+    "definition": "An imaging method that detects a radioactive tracer in the body. With a tracer that binds a receptor, PET can show how much of that receptor a drug occupies.",
+    "referenceIds": []
+  },
+  {
+    "id": "fmri",
+    "term": "Functional MRI",
+    "aliases": [
+      "fMRI",
+      "BOLD"
+    ],
+    "definition": "MRI that tracks changes in blood oxygenation (the BOLD signal) as an indirect marker of local brain activity. It measures blood flow responses, not neurons firing directly.",
+    "referenceIds": []
+  },
+  {
+    "id": "default-mode-network",
+    "term": "Default mode network",
+    "aliases": [
+      "DMN"
+    ],
+    "definition": "A set of linked brain regions, including medial prefrontal and posterior cingulate cortex, that is most active during rest, mind-wandering and thinking about oneself.",
+    "referenceIds": []
+  },
+  {
+    "id": "functional-connectivity",
+    "term": "Functional connectivity",
+    "aliases": [
+      "FC"
+    ],
+    "definition": "How closely activity in two brain regions rises and falls together over time. It is a statistical correlation and does not show a direct anatomical connection or the direction of influence.",
+    "referenceIds": []
+  },
+  {
+    "id": "network-modularity",
+    "term": "Network modularity",
+    "aliases": [
+      "modularity"
+    ],
+    "definition": "A measure of how strongly the brain divides into separate networks that mostly communicate internally. Lower modularity means the networks are more interconnected.",
+    "referenceIds": [
+      "daws-2022-integration"
+    ]
+  },
+  {
+    "id": "dendritic-spine",
+    "term": "Dendritic spine",
+    "aliases": [
+      "spines"
+    ],
+    "definition": "A small protrusion on a neuron's dendrite that receives most excitatory synapses. Changes in spine number and size are used as a marker of structural plasticity, mostly in animal studies.",
+    "referenceIds": [
+      "shao-2021-spines"
+    ]
+  },
+  {
+    "id": "trkb",
+    "term": "TrkB",
+    "aliases": [
+      "BDNF",
+      "tropomyosin receptor kinase B"
+    ],
+    "definition": "The main receptor for brain-derived neurotrophic factor (BDNF), a protein that supports neuron survival and synaptic plasticity.",
+    "referenceIds": [
+      "moliner-2023-trkb"
+    ]
+  },
+  {
+    "id": "neuroplasticity",
+    "term": "Neuroplasticity",
+    "aliases": [
+      "plasticity"
+    ],
+    "definition": "The brain's ability to change its structure and function, for example by forming or strengthening synapses. Claims that psychedelics 'boost plasticity' rest mainly on animal and cell studies.",
+    "referenceIds": []
+  },
+  {
+    "id": "rct",
+    "term": "Randomised controlled trial",
+    "aliases": [
+      "RCT"
+    ],
+    "definition": "A study that assigns participants at random to a treatment or a comparison group, so that differences in outcome can be attributed to the treatment rather than to who chose it.",
+    "referenceIds": []
+  },
+  {
+    "id": "double-blind",
+    "term": "Double-blind",
+    "aliases": [
+      "blinding",
+      "triple-blind"
+    ],
+    "definition": "Neither participants nor the researchers assessing them know who received which treatment. Triple-blind adds the people analysing the data.",
+    "referenceIds": []
+  },
+  {
+    "id": "active-placebo",
+    "term": "Active placebo",
+    "aliases": [],
+    "definition": "A comparator drug that produces noticeable effects (for example niacin, which causes flushing, or diphenhydramine, which causes drowsiness) so that participants find it harder to tell whether they received the real treatment.",
+    "referenceIds": []
+  },
+  {
+    "id": "crossover-design",
+    "term": "Crossover design",
+    "aliases": [
+      "crossover"
+    ],
+    "definition": "A trial in which each participant receives both the treatment and the comparator in turn. It needs fewer people, but if the first treatment has lasting effects it can distort comparisons after the switch.",
+    "referenceIds": []
+  },
+  {
+    "id": "waiting-list-control",
+    "term": "Waiting-list control",
+    "aliases": [],
+    "definition": "A comparison group that receives the treatment later. Because they know they are waiting, it does not control for expectation or for the attention given to the treated group.",
+    "referenceIds": []
+  },
+  {
+    "id": "open-label",
+    "term": "Open-label",
+    "aliases": [
+      "uncontrolled"
+    ],
+    "definition": "A study in which everyone knows what treatment is being given. Without a blinded comparison group, improvement cannot be separated from expectation, natural recovery or regression to the mean.",
+    "referenceIds": []
+  },
+  {
+    "id": "functional-unblinding",
+    "term": "Functional unblinding",
+    "aliases": [
+      "unblinding",
+      "blinding integrity"
+    ],
+    "definition": "When participants or raters work out which treatment was given from its effects, despite formal blinding. With psychedelics this is common because the acute effects are unmistakable.",
+    "referenceIds": [
+      "orsini-2026-blinding"
+    ]
+  },
+  {
+    "id": "expectancy-effect",
+    "term": "Expectancy effect",
+    "aliases": [
+      "expectancy",
+      "expectation bias"
+    ],
+    "definition": "Improvement (or worsening) caused by what a person believes a treatment will do. It is hard to control when a treatment's effects are obvious to the person receiving it.",
+    "referenceIds": [
+      "williams-2026-unblinding"
+    ]
+  },
+  {
+    "id": "selection-bias",
+    "term": "Selection bias",
+    "aliases": [],
+    "definition": "Distortion that arises when the people studied differ systematically from the people the results will be applied to, for example because of strict exclusion criteria.",
+    "referenceIds": [
+      "skalski-2026-history"
+    ]
+  },
+  {
+    "id": "regression-to-the-mean",
+    "term": "Regression to the mean",
+    "aliases": [],
+    "definition": "The tendency for extreme measurements to be followed by less extreme ones. People often enrol in trials when symptoms are at their worst, so some improvement is expected even without treatment.",
+    "referenceIds": []
+  },
+  {
+    "id": "primary-outcome",
+    "term": "Primary outcome",
+    "aliases": [
+      "primary end point",
+      "primary endpoint"
+    ],
+    "definition": "The single result a trial was designed and powered to test, named in advance. Secondary outcomes are supporting results and are more likely to give false positives, especially when many are tested.",
+    "referenceIds": []
+  },
+  {
+    "id": "multiple-comparisons",
+    "term": "Multiple comparisons",
+    "aliases": [
+      "multiplicity"
+    ],
+    "definition": "Running many statistical tests raises the chance that some will be 'significant' by luck. Corrections (such as Bonferroni) or a fixed testing order are used to limit this.",
+    "referenceIds": []
+  },
+  {
+    "id": "effect-size",
+    "term": "Effect size",
+    "aliases": [
+      "Cohen's d",
+      "Hedges' g",
+      "SMD",
+      "standardised mean difference"
+    ],
+    "definition": "A measure of how large a difference is, expressed in standard deviation units. As a rough guide, 0.2 is small, 0.5 medium and 0.8 large. Estimates from small samples are imprecise.",
+    "referenceIds": []
+  },
+  {
+    "id": "confidence-interval",
+    "term": "95% confidence interval",
+    "aliases": [
+      "CI",
+      "confidence interval"
+    ],
+    "definition": "The range of values compatible with the data, given the statistical model. If a 95% CI for a difference crosses zero (or 1 for a ratio), the result is not statistically significant at the 5% level.",
+    "referenceIds": []
+  },
+  {
+    "id": "odds-ratio",
+    "term": "Odds ratio",
+    "aliases": [
+      "OR"
+    ],
+    "definition": "The odds of an outcome in one group divided by the odds in another. An OR of 1 means no difference.",
+    "referenceIds": []
+  },
+  {
+    "id": "intention-to-treat",
+    "term": "Intention-to-treat analysis",
+    "aliases": [
+      "ITT"
+    ],
+    "definition": "Analysing everyone in the group they were randomised to, whether or not they completed treatment. It protects against bias from people dropping out.",
+    "referenceIds": []
+  },
+  {
+    "id": "systematic-review",
+    "term": "Systematic review",
+    "aliases": [],
+    "definition": "A review that searches for all studies on a question with a pre-set method, appraises their quality and summarises them. A meta-analysis is a statistical pooling of their results.",
+    "referenceIds": []
+  },
+  {
+    "id": "meta-analysis",
+    "term": "Meta-analysis",
+    "aliases": [],
+    "definition": "A statistical method that combines results from several studies into one estimate. It is only as reliable as the studies it pools and can be distorted by errors in extracting data.",
+    "referenceIds": []
+  },
+  {
+    "id": "grade",
+    "term": "GRADE",
+    "aliases": [
+      "certainty of evidence"
+    ],
+    "definition": "A system for rating how confident we can be in a body of evidence: high, moderate, low or very low. Ratings fall with risk of bias, imprecision, inconsistency, indirectness and publication bias.",
+    "referenceIds": [
+      "schipper-2024-cochrane"
+    ]
+  },
+  {
+    "id": "madrs",
+    "term": "MADRS",
+    "aliases": [
+      "Montgomery-Asberg Depression Rating Scale"
+    ],
+    "definition": "A clinician-rated depression scale scored 0 to 60; higher is worse. In trials, a fall of at least 50% is usually called a response, and a score of 10 or less remission.",
+    "referenceIds": [
+      "goodwin-2022-trd"
+    ]
+  },
+  {
+    "id": "ham-d",
+    "term": "HAM-D",
+    "aliases": [
+      "HAMD17",
+      "GRID-HAMD",
+      "Hamilton Depression Rating Scale"
+    ],
+    "definition": "A clinician-rated depression scale. The 17-item version (HAMD17) is the most common in trials; GRID-HAMD is a structured version of it.",
+    "referenceIds": []
+  },
+  {
+    "id": "qids-sr",
+    "term": "QIDS-SR-16",
+    "aliases": [
+      "Quick Inventory of Depressive Symptomatology"
+    ],
+    "definition": "A 16-item self-report depression scale scored 0 to 27; higher is worse.",
+    "referenceIds": [
+      "carhart-harris-2021-escitalopram"
+    ]
+  },
+  {
+    "id": "bdi",
+    "term": "Beck Depression Inventory",
+    "aliases": [
+      "BDI",
+      "BDI-II"
+    ],
+    "definition": "A self-report depression questionnaire scored 0 to 63; higher is worse.",
+    "referenceIds": [
+      "schipper-2024-cochrane"
+    ]
+  },
+  {
+    "id": "y-bocs",
+    "term": "Y-BOCS",
+    "aliases": [
+      "Yale-Brown Obsessive Compulsive Scale"
+    ],
+    "definition": "A clinician-rated scale for the severity of obsessive-compulsive disorder; higher is worse. A fall of at least 35% is often used to define response.",
+    "referenceIds": [
+      "moreno-2026-ocd"
+    ]
+  },
+  {
+    "id": "treatment-resistant-depression",
+    "term": "Treatment-resistant depression",
+    "aliases": [
+      "TRD"
+    ],
+    "definition": "Depression that has not improved enough with at least two adequate treatments in the current episode. Trials define it in slightly different ways.",
+    "referenceIds": [
+      "aaronson-2024-bipolar2"
+    ]
+  },
+  {
+    "id": "response-remission",
+    "term": "Response and remission",
+    "aliases": [
+      "response",
+      "remission"
+    ],
+    "definition": "In depression trials, response usually means at least a 50% fall in a rating-scale score; remission means the score falls below a set threshold, so few symptoms remain.",
+    "referenceIds": []
+  },
+  {
+    "id": "mystical-type-experience",
+    "term": "Mystical-type experience",
+    "aliases": [],
+    "definition": "A questionnaire-defined experience of unity, sacredness, deeply felt positive mood and ineffability. Several trials report that it predicts outcome, but it is rated by the same people who rate their symptoms, so the link is hard to interpret.",
+    "referenceIds": [
+      "griffiths-2016-cancer"
+    ]
+  },
+  {
+    "id": "ego-dissolution",
+    "term": "Ego dissolution",
+    "aliases": [],
+    "definition": "A reduced or lost sense of being a separate self, reported during strong psychedelic effects. It is measured with questionnaires.",
+    "referenceIds": [
+      "hirschfeld-2021-dose-response"
+    ]
+  },
+  {
+    "id": "hppd",
+    "term": "Hallucinogen persisting perception disorder",
+    "aliases": [
+      "HPPD",
+      "flashbacks"
+    ],
+    "definition": "Visual disturbances (such as trails, halos or geometric patterns) that recur or persist after a hallucinogen has worn off and cause distress or impairment. It is a DSM-5 diagnosis.",
+    "referenceIds": [
+      "martinotti-2018-hppd"
+    ]
+  },
+  {
+    "id": "serotonin-syndrome",
+    "term": "Serotonin syndrome",
+    "aliases": [
+      "serotonin toxicity"
+    ],
+    "definition": "A potentially dangerous excess of serotonergic activity, usually caused by combining drugs that raise serotonin. Severe cases are a medical emergency.",
+    "referenceIds": []
+  },
+  {
+    "id": "schedule-1",
+    "term": "Schedule 1 (UK)",
+    "aliases": [
+      "Schedule 1 controlled drug"
+    ],
+    "definition": "The most restrictive schedule of the Misuse of Drugs Regulations 2001. Production, possession or supply, including for research, needs a Home Office licence.",
+    "referenceIds": [
+      "uk-mdr-2001-sch1",
+      "homeoffice-domestic-licences"
+    ]
+  },
+  {
+    "id": "class-a",
+    "term": "Class A (UK)",
+    "aliases": [],
+    "definition": "Drugs listed in Part I of Schedule 2 to the Misuse of Drugs Act 1971. Psilocin, fungi containing psilocin or its esters, LSD and DMT are all Class A.",
+    "referenceIds": [
+      "uk-mda-1971-sch2"
+    ]
+  },
+  {
+    "id": "phase-trials",
+    "term": "Trial phases",
+    "aliases": [
+      "phase 1",
+      "phase 2",
+      "phase 3",
+      "phase 2b"
+    ],
+    "definition": "Phase 1 tests safety and dosing, usually in small groups; phase 2 tests whether a drug works and at what dose; phase 3 is the large confirmatory stage regulators rely on for approval.",
+    "referenceIds": []
+  },
+  {
+    "id": "set-and-setting",
+    "term": "Set and setting",
+    "aliases": [],
+    "definition": "Set is the person's mindset and expectations; setting is the physical and social environment. Both shape the psychedelic experience, which complicates separating drug effects from context.",
+    "referenceIds": []
+  },
+  {
+    "id": "ergoline",
+    "term": "Ergoline",
+    "aliases": [
+      "ergolines"
+    ],
+    "definition": "A family of compounds built on a four-ring scaffold that contains a tryptamine core. It includes LSD and drugs used for migraine and Parkinson's disease. Ergolines differ widely in their receptor effects.",
+    "referenceIds": [
+      "wacker-2017-lsd-structure"
+    ]
+  },
+  {
+    "id": "cytochrome-p450",
+    "term": "Cytochrome P450 (CYP) enzymes",
+    "aliases": [
+      "CYP",
+      "CYP2D6",
+      "CYP3A4",
+      "poor metaboliser"
+    ],
+    "definition": "Liver enzymes that metabolise many drugs. Genetic variants can leave a person with no working copy of an enzyme (a \"poor metaboliser\"), and other drugs can inhibit or induce them, changing blood levels.",
+    "referenceIds": [
+      "vizeli-2021-cyp2d6"
+    ]
+  },
+  {
+    "id": "monoamine-oxidase",
+    "term": "Monoamine oxidase (MAO)",
+    "aliases": [
+      "MAO-A",
+      "MAOI",
+      "MAO inhibitor"
+    ],
+    "definition": "An enzyme that breaks down monoamines such as serotonin and DMT. MAO-A in the gut and liver destroys swallowed DMT before it reaches the circulation. MAO inhibitors (MAOIs) block it.",
+    "referenceIds": [
+      "egger-2024-dmt-maoi"
+    ]
+  },
+  {
+    "id": "first-pass-metabolism",
+    "term": "First-pass metabolism",
+    "aliases": [
+      "first-pass effect"
+    ],
+    "definition": "Breakdown of a swallowed drug by the gut wall and liver before it reaches the general circulation. It lowers oral bioavailability.",
+    "referenceIds": []
+  },
+  {
+    "id": "beta-carboline",
+    "term": "β-carbolines",
+    "aliases": [
+      "harmala alkaloids",
+      "harmine",
+      "harmaline"
+    ],
+    "definition": "Alkaloids such as harmine, harmaline and tetrahydroharmine, found in the Banisteriopsis caapi vine used to make ayahuasca. They inhibit MAO-A, which lets oral DMT act.",
+    "referenceIds": [
+      "riba-2003-ayahuasca-pk"
+    ]
+  },
+  {
+    "id": "microdosing",
+    "term": "Microdosing",
+    "aliases": [
+      "microdose"
+    ],
+    "definition": "Taking repeated doses of a psychedelic too small to cause obvious perceptual effects, usually several times a week. Controlled evidence of benefit is limited.",
+    "referenceIds": [
+      "polito-2024-microdosing-placebo"
+    ]
+  },
+  {
+    "id": "physicalism",
+    "term": "Physicalism",
+    "aliases": [
+      "materialism"
+    ],
+    "definition": "The philosophical view that everything that exists, including the mind, is physical or depends entirely on physical processes.",
+    "referenceIds": []
+  },
+  {
+    "id": "panpsychism",
+    "term": "Panpsychism",
+    "aliases": [],
+    "definition": "The philosophical view that consciousness, in some basic form, is a feature of all matter rather than only of brains.",
+    "referenceIds": []
+  },
+  {
+    "id": "near-death-experience",
+    "term": "Near-death experience",
+    "aliases": [
+      "NDE"
+    ],
+    "definition": "Experiences reported by some people who come close to death, such as leaving the body, passing through a tunnel or meeting other beings. Researchers score them with questionnaires.",
+    "referenceIds": []
+  }
+]

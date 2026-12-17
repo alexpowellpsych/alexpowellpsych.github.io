@@ -1,0 +1,511 @@
+[
+  {
+    "id": "t-ayahuasca-brazil-1930s",
+    "date": "1930",
+    "dateLabel": "1930s",
+    "category": "cultural",
+    "substances": [
+      "dmt"
+    ],
+    "title": "Ayahuasca enters Brazilian religious practice",
+    "summary": "Ayahuasca, long used by Indigenous Amazonian groups, began to be used in religious settings in small Brazilian towns, reaching large cities in the 1980s.",
+    "referenceIds": [
+      "palhano-fontes-2019-ayahuasca-trd",
+      "dos-santos-2024-ayahuasca-review"
+    ]
+  },
+  {
+    "id": "t-lsd-synthesis-1938",
+    "date": "1938",
+    "category": "scientific",
+    "substances": [
+      "lsd"
+    ],
+    "title": "LSD first made",
+    "summary": "Albert Hofmann synthesised LSD at Sandoz laboratories in Basel.",
+    "referenceIds": [
+      "gasser-2014-lsd-anxiety",
+      "passie-2008-lsd-pharmacology"
+    ]
+  },
+  {
+    "id": "t-lsd-effects-1943",
+    "date": "1943",
+    "category": "scientific",
+    "substances": [
+      "lsd"
+    ],
+    "title": "LSD's psychoactive effects discovered",
+    "summary": "Sandoz later supplied LSD as Delysid, an investigational drug for psychiatric research.",
+    "referenceIds": [
+      "gasser-2014-lsd-anxiety",
+      "passie-2008-lsd-pharmacology"
+    ]
+  },
+  {
+    "id": "t-lsd-psychiatry-1950s",
+    "date": "1950",
+    "dateLabel": "1950s–1960s",
+    "category": "scientific",
+    "substances": [
+      "lsd"
+    ],
+    "title": "LSD in psychiatric research",
+    "summary": "LSD was used to model psychosis and in psycholytic and psychedelic therapy, mainly for alcoholism, neurosis and psychosomatic disorders. Nearly 10,000 papers were published.",
+    "referenceIds": [
+      "passie-2008-lsd-pharmacology",
+      "gasser-2014-lsd-anxiety"
+    ]
+  },
+  {
+    "id": "t-szara-dmt-1950s",
+    "date": "1955",
+    "dateLabel": "1950s",
+    "category": "scientific",
+    "substances": [
+      "dmt"
+    ],
+    "title": "First human studies of DMT",
+    "summary": "The Hungarian chemist and psychiatrist Stephen Szára studied DMT's psychological effects by injecting it into himself.",
+    "referenceIds": [
+      "egger-2024-dmt-maoi"
+    ]
+  },
+  {
+    "id": "t-wasson-life-1957",
+    "date": "1957",
+    "category": "cultural",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "Life magazine article on Mazatec mushroom ceremonies",
+    "summary": "R. Gordon Wasson's article about ceremonies with the healer María Sabina in Oaxaca brought psilocybin mushrooms to wide Western attention.",
+    "referenceIds": [
+      "skalski-2026-history"
+    ]
+  },
+  {
+    "id": "t-psilocybin-isolated-1958",
+    "date": "1958",
+    "category": "scientific",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "Psilocybin and psilocin isolated",
+    "summary": "Albert Hofmann isolated psilocybin and psilocin from Psilocybe mexicana.",
+    "referenceIds": [
+      "skalski-2026-history",
+      "calin-2025-trials-eu-us"
+    ]
+  },
+  {
+    "id": "t-psilocybin-research-1959",
+    "date": "1959",
+    "dateLabel": "1959–1965",
+    "category": "scientific",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "Early psilocybin research",
+    "summary": "Psilocybin was used in experimental psychiatric research, including Harvard's Psilocybin Project.",
+    "referenceIds": [
+      "calin-2025-trials-eu-us",
+      "skalski-2026-history"
+    ]
+  },
+  {
+    "id": "t-good-friday-1962",
+    "date": "1962",
+    "category": "spiritual",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "The Good Friday experiment",
+    "summary": "Walter Pahnke gave psilocybin or nicotinic acid to 20 seminary students during a Good Friday service in a chapel. Participants were told some would get psilocybin, which created strong expectancy effects.",
+    "referenceIds": [
+      "barrett-2018-mystical-review"
+    ]
+  },
+  {
+    "id": "t-nonmedical-lsd-1960s",
+    "date": "1965",
+    "dateLabel": "Mid-1960s",
+    "category": "cultural",
+    "substances": [
+      "lsd"
+    ],
+    "title": "Non-medical LSD use spreads",
+    "summary": "From the mid-1960s LSD became a widely used illegal drug.",
+    "referenceIds": [
+      "passie-2008-lsd-pharmacology"
+    ]
+  },
+  {
+    "id": "t-us-lsd-illegal-1966",
+    "date": "1966",
+    "category": "legal",
+    "substances": [
+      "lsd"
+    ],
+    "title": "LSD made illegal in the United States",
+    "summary": "LSD-assisted psychotherapy research rapidly came to a halt.",
+    "referenceIds": [
+      "gasser-2014-lsd-anxiety"
+    ]
+  },
+  {
+    "id": "t-un-convention-1971",
+    "date": "1971",
+    "category": "legal",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "US Controlled Substances Act and UN Convention",
+    "summary": "The US placed psilocybin in Schedule I and the UN Convention on Psychotropic Substances listed it; most European countries aligned their laws. Source is a secondary review.",
+    "referenceIds": [
+      "calin-2025-trials-eu-us"
+    ]
+  },
+  {
+    "id": "t-uk-mda-1971",
+    "date": "1971",
+    "category": "legal",
+    "substances": [
+      "psilocybin",
+      "lsd",
+      "dmt"
+    ],
+    "title": "UK Misuse of Drugs Act 1971",
+    "summary": "The Act's Class A list (Schedule 2, Part I) now includes psilocin and its esters, lysergide and N,N-dimethyltryptamine.",
+    "referenceIds": [
+      "uk-mda-1971-sch2"
+    ]
+  },
+  {
+    "id": "t-brazil-ayahuasca-1987",
+    "date": "1987",
+    "category": "legal",
+    "substances": [
+      "dmt"
+    ],
+    "title": "Ritual ayahuasca use legal in Brazil",
+    "summary": "Brazil has allowed ayahuasca for ritual use since 1987.",
+    "referenceIds": [
+      "palhano-fontes-2019-ayahuasca-trd"
+    ]
+  },
+  {
+    "id": "t-strassman-1994",
+    "date": "1994",
+    "category": "scientific",
+    "substances": [
+      "dmt"
+    ],
+    "title": "Modern dose-response studies of DMT",
+    "summary": "Double-blind, placebo-controlled studies of intravenous DMT measured its hormonal, cardiovascular and subjective effects and introduced the Hallucinogen Rating Scale.",
+    "referenceIds": [
+      "strassman-1994-dmt-i",
+      "strassman-1994-dmt-ii"
+    ]
+  },
+  {
+    "id": "t-uk-mdr-2001",
+    "date": "2001",
+    "category": "legal",
+    "substances": [
+      "psilocybin",
+      "lsd",
+      "dmt"
+    ],
+    "title": "Misuse of Drugs Regulations 2001",
+    "summary": "Its Schedule 1 lists psilocin, lysergide and DMT. Research with Schedule 1 drugs needs a Home Office licence.",
+    "referenceIds": [
+      "uk-mdr-2001-sch1",
+      "homeoffice-domestic-licences"
+    ]
+  },
+  {
+    "id": "t-ayahuasca-pharmacology-2003",
+    "date": "2003",
+    "category": "scientific",
+    "substances": [
+      "dmt"
+    ],
+    "title": "Ayahuasca's pharmacology characterised",
+    "summary": "A double-blind study showed that oral DMT in ayahuasca peaks at 1.5 hours, alongside the subjective effects, and that harmine acts mainly in the gut and liver.",
+    "referenceIds": [
+      "riba-2003-ayahuasca-pk"
+    ]
+  },
+  {
+    "id": "t-uk-fungus-2005",
+    "date": "2005-07-18",
+    "category": "legal",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "UK Drugs Act 2005 names magic mushrooms",
+    "summary": "\"Fungus (of any kind) which contains psilocin or an ester of psilocin\" was added to Class A.",
+    "referenceIds": [
+      "uk-mda-1971-sch2"
+    ]
+  },
+  {
+    "id": "t-griffiths-2006",
+    "date": "2006",
+    "category": "spiritual",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "First modern controlled study of mystical-type experience",
+    "summary": "A Johns Hopkins double-blind trial in 36 religiously active volunteers compared psilocybin with methylphenidate and measured mystical experience and its personal significance.",
+    "referenceIds": [
+      "griffiths-2006-mystical"
+    ]
+  },
+  {
+    "id": "t-krebs-2012",
+    "date": "2012",
+    "category": "scientific",
+    "substances": [
+      "lsd"
+    ],
+    "title": "Meta-analysis of 1960s LSD alcohol trials",
+    "summary": "Six randomised trials (536 people) showed less alcohol misuse after a single LSD dose.",
+    "referenceIds": [
+      "krebs-2012-lsd-alcohol"
+    ]
+  },
+  {
+    "id": "t-psilocybin-fmri-2012",
+    "date": "2012",
+    "category": "scientific",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "First fMRI study of psilocybin",
+    "summary": "Intravenous psilocybin decreased blood flow and BOLD signal in hub regions of the brain.",
+    "referenceIds": [
+      "carhart-harris-2012-fmri"
+    ]
+  },
+  {
+    "id": "t-gasser-2014",
+    "date": "2014",
+    "category": "scientific",
+    "substances": [
+      "lsd"
+    ],
+    "title": "First controlled LSD therapy trial in over 40 years",
+    "summary": "A 12-patient pilot trial in anxiety linked to life-threatening illness.",
+    "referenceIds": [
+      "gasser-2014-lsd-anxiety"
+    ]
+  },
+  {
+    "id": "t-cancer-trials-2016",
+    "date": "2016",
+    "category": "scientific",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "Psilocybin trials in cancer patients",
+    "summary": "Two crossover trials (51 and 29 patients) reported reduced depression and anxiety.",
+    "referenceIds": [
+      "griffiths-2016-cancer",
+      "ross-2016-cancer"
+    ]
+  },
+  {
+    "id": "t-lsd-imaging-2016",
+    "date": "2016",
+    "category": "scientific",
+    "substances": [
+      "lsd"
+    ],
+    "title": "First modern neuroimaging of LSD",
+    "summary": "fMRI, blood-flow imaging and MEG linked visual cortex changes to hallucinations.",
+    "referenceIds": [
+      "carhart-harris-2016-lsd-imaging"
+    ]
+  },
+  {
+    "id": "t-lsd-structure-2017",
+    "date": "2017",
+    "category": "scientific",
+    "substances": [
+      "lsd"
+    ],
+    "title": "Crystal structure of LSD bound to a serotonin receptor",
+    "summary": "The structure showed a receptor loop closing over LSD, which may explain its slow dissociation.",
+    "referenceIds": [
+      "wacker-2017-lsd-structure"
+    ]
+  },
+  {
+    "id": "t-ayahuasca-rct-2019",
+    "date": "2019",
+    "category": "scientific",
+    "substances": [
+      "dmt"
+    ],
+    "title": "First randomised trial of ayahuasca for depression",
+    "summary": "29 patients with treatment-resistant depression; scores fell more than with placebo over 7 days.",
+    "referenceIds": [
+      "palhano-fontes-2019-ayahuasca-trd"
+    ]
+  },
+  {
+    "id": "t-god-encounter-2019",
+    "date": "2019",
+    "category": "spiritual",
+    "substances": [
+      "psilocybin",
+      "lsd",
+      "dmt"
+    ],
+    "title": "Survey of 'God encounter' experiences",
+    "summary": "An online survey of over 4,000 people compared encounters reported with psilocybin, LSD, ayahuasca or DMT against those with no drug.",
+    "referenceIds": [
+      "griffiths-2019-god-encounter"
+    ]
+  },
+  {
+    "id": "t-escitalopram-2021",
+    "date": "2021",
+    "category": "scientific",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "Psilocybin vs escitalopram: primary outcome not met",
+    "summary": "The 59-person trial found no significant difference on its primary depression measure.",
+    "referenceIds": [
+      "carhart-harris-2021-escitalopram"
+    ]
+  },
+  {
+    "id": "t-metaphysical-2021",
+    "date": "2021",
+    "category": "spiritual",
+    "substances": [
+      "psilocybin",
+      "lsd",
+      "dmt"
+    ],
+    "title": "Study of metaphysical belief change",
+    "summary": "A prospective survey found shifts away from materialist views after psychedelic ceremonies, also seen in a psilocybin depression trial but not with escitalopram.",
+    "referenceIds": [
+      "timmermann-2021-metaphysical"
+    ]
+  },
+  {
+    "id": "t-comp001-2022",
+    "date": "2022",
+    "category": "scientific",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "Largest psilocybin trial to date",
+    "summary": "233 people with treatment-resistant depression: 25 mg beat 1 mg at 3 weeks, but sustained response at 12 weeks was not supported.",
+    "referenceIds": [
+      "goodwin-2022-trd"
+    ]
+  },
+  {
+    "id": "t-acmd-2023",
+    "date": "2023-12-22",
+    "category": "legal",
+    "substances": [
+      "psilocybin",
+      "lsd",
+      "dmt"
+    ],
+    "title": "ACMD report on barriers to Schedule 1 research",
+    "summary": "The Advisory Council on the Misuse of Drugs recommended exempting university and hospital research from the Schedule 1 domestic licence.",
+    "referenceIds": [
+      "acmd-2023-barriers"
+    ]
+  },
+  {
+    "id": "t-cochrane-2024",
+    "date": "2024",
+    "category": "scientific",
+    "substances": [
+      "psilocybin",
+      "lsd"
+    ],
+    "title": "Cochrane review in life-threatening illness",
+    "summary": "Six trials, 149 people: may reduce anxiety and depression, with low-certainty evidence.",
+    "referenceIds": [
+      "schipper-2024-cochrane"
+    ]
+  },
+  {
+    "id": "t-mm120-2025",
+    "date": "2025",
+    "category": "scientific",
+    "substances": [
+      "lsd"
+    ],
+    "title": "Phase 2b LSD trial in generalised anxiety",
+    "summary": "198 people: 100 and 200 µg reduced anxiety more than placebo at 4 weeks. Company-funded.",
+    "referenceIds": [
+      "robison-2025-mm120-gad"
+    ]
+  },
+  {
+    "id": "t-clergy-2025",
+    "date": "2025",
+    "category": "spiritual",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "Psilocybin trial in clergy",
+    "summary": "A small randomised waitlist-controlled trial gave psilocybin to clergy from several world religions and measured religious attitudes and practice.",
+    "referenceIds": [
+      "griffiths-2025-clergy"
+    ]
+  },
+  {
+    "id": "t-episode-2026",
+    "date": "2026",
+    "category": "scientific",
+    "substances": [
+      "psilocybin"
+    ],
+    "title": "EPISODE phase 2b trial misses primary outcome",
+    "summary": "144 people with treatment-resistant depression: 25 mg did not beat an active placebo at 6 weeks.",
+    "referenceIds": [
+      "mertens-2026-episode"
+    ]
+  },
+  {
+    "id": "t-dmt-mdd-2026",
+    "date": "2026",
+    "category": "scientific",
+    "substances": [
+      "dmt"
+    ],
+    "title": "First randomised trial of DMT for depression",
+    "summary": "34 people: one IV dose reduced depression more than placebo at 2 weeks. Blinding was not checked.",
+    "referenceIds": [
+      "erritzoe-2026-dmt-mdd"
+    ]
+  },
+  {
+    "id": "t-unblinding-2026",
+    "date": "2026",
+    "category": "scientific",
+    "substances": [
+      "psilocybin",
+      "lsd",
+      "dmt"
+    ],
+    "title": "Reviews highlight failed blinding",
+    "summary": "Psychedelic therapy was no more effective than open-label antidepressants, and few trials checked blinding.",
+    "referenceIds": [
+      "williams-2026-unblinding",
+      "orsini-2026-blinding"
+    ]
+  }
+]

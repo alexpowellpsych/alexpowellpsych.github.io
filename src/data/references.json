@@ -1,0 +1,4369 @@
+[
+  {
+    "id": "nichols-2016-psychedelics",
+    "kind": "article",
+    "authors": [
+      "Nichols DE"
+    ],
+    "title": "Psychedelics",
+    "journal": "Pharmacol Rev",
+    "year": 2016,
+    "volume": "68",
+    "issue": "2",
+    "pages": "264-355",
+    "pmid": "26841800",
+    "pmcid": "PMC4813425",
+    "doi": "10.1124/pr.115.011478",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26841800/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Abstract: consensus that psychedelics are agonists or partial agonists at 5-HT2A receptors, particularly on layer V cortical pyramidal cells; generally physiologically safe and not linked to dependence."
+    }
+  },
+  {
+    "id": "carhart-harris-2021-escitalopram",
+    "kind": "article",
+    "authors": [
+      "Carhart-Harris R",
+      "Giribaldi B",
+      "Watts R",
+      "Baker-Jones M",
+      "Murphy-Beiner A",
+      "Murphy R",
+      "Martell J",
+      "Blemings A",
+      "Erritzoe D",
+      "Nutt DJ"
+    ],
+    "title": "Trial of Psilocybin versus Escitalopram for Depression",
+    "journal": "N Engl J Med",
+    "year": 2021,
+    "volume": "384",
+    "issue": "15",
+    "pages": "1402-1411",
+    "pmid": "33852780",
+    "doi": "10.1056/NEJMoa2032994",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33852780/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Phase 2 double-blind RCT, n=59, 25 mg x2 vs 1 mg x2 + escitalopram, all with psychological support. Primary QIDS-SR-16 change at 6 wk: -8.0 vs -6.0, difference 2.0 (95% CI -5.0 to 0.9), P=0.17, not significant. Secondary outcomes favoured psilocybin but uncorrected for multiplicity. Funded by Alexander Mosley Charitable Trust and Imperial Centre for Psychedelic Research. NCT03429075."
+    }
+  },
+  {
+    "id": "goodwin-2022-trd",
+    "kind": "article",
+    "authors": [
+      "Goodwin GM",
+      "Aaronson ST",
+      "Alvarez O",
+      "Arden PC",
+      "Baker A",
+      "Bennett JC",
+      "Bird C",
+      "Blom RE",
+      "Brennan C",
+      "Brusch D",
+      "Burke L",
+      "Campbell-Coker K",
+      "Carhart-Harris R",
+      "Cattell J",
+      "Daniel A",
+      "DeBattista C",
+      "Dunlop BW",
+      "Eisen K",
+      "Feifel D",
+      "Forbes M",
+      "Haumann HM",
+      "Hellerstein DJ",
+      "Hoppe AI",
+      "Husain MI",
+      "Jelen LA",
+      "Kamphuis J",
+      "Kawasaki J",
+      "Kelly JR",
+      "Key RE",
+      "Kishon R",
+      "Knatz Peck S",
+      "Knight G",
+      "Koolen MHB",
+      "Lean M",
+      "Licht RW",
+      "Maples-Keller JL",
+      "Mars J",
+      "Marwood L",
+      "McElhiney MC",
+      "Miller TL",
+      "Mirow A",
+      "Mistry S",
+      "Mletzko-Crowe T",
+      "Modlin LN",
+      "Nielsen RE",
+      "Nielson EM",
+      "Offerhaus SR",
+      "O'Keane V",
+      "Páleníček T",
+      "Printz D",
+      "Rademaker MC",
+      "van Reemst A",
+      "Reinholdt F",
+      "Repantis D",
+      "Rucker J",
+      "Rudow S",
+      "Ruffell S",
+      "Rush AJ",
+      "Schoevers RA",
+      "Seynaeve M",
+      "Shao S",
+      "Soares JC",
+      "Somers M",
+      "Stansfield SC",
+      "Sterling D",
+      "Strockis A",
+      "Tsai J",
+      "Visser L",
+      "Wahba M",
+      "Williams S",
+      "Young AH",
+      "Ywema P",
+      "Zisook S",
+      "Malievskaia E"
+    ],
+    "title": "Single-Dose Psilocybin for a Treatment-Resistant Episode of Major Depression",
+    "journal": "N Engl J Med",
+    "year": 2022,
+    "volume": "387",
+    "issue": "18",
+    "pages": "1637-1648",
+    "pmid": "36322843",
+    "doi": "10.1056/NEJMoa2206443",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36322843/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Phase 2 double-blind RCT, TRD, n=233 (25 mg 79, 10 mg 75, 1 mg 79) single dose + psychological support. MADRS change wk 3: -12.0, -7.9, -5.4; 25 vs 1 mg -6.6 (95% CI -10.2 to -2.9), P<0.001; 10 vs 1 mg not significant. Sustained response at 12 wk not supportive. AEs in 77% (headache, nausea, dizziness); suicidal ideation/behaviour/self-injury in all groups. Funded by COMPASS Pathfinder. NCT03775200."
+    }
+  },
+  {
+    "id": "davis-2021-mdd",
+    "kind": "article",
+    "authors": [
+      "Davis AK",
+      "Barrett FS",
+      "May DG",
+      "Cosimano MP",
+      "Sepeda ND",
+      "Johnson MW",
+      "Finan PH",
+      "Griffiths RR"
+    ],
+    "title": "Effects of Psilocybin-Assisted Therapy on Major Depressive Disorder: A Randomized Clinical Trial",
+    "journal": "JAMA Psychiatry",
+    "year": 2021,
+    "volume": "78",
+    "issue": "5",
+    "pages": "481-489",
+    "pmid": "33146667",
+    "pmcid": "PMC7643046",
+    "doi": "10.1001/jamapsychiatry.2020.3285",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33146667/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "RCT with waiting-list control, MDD, n=27 randomised (24 completed). Two sessions (20 and 30 mg/70 kg) + ~11 h supportive psychotherapy. GRID-HAMD lower vs delayed group at wk 5 and 8; Cohen d 2.5 and 2.6. Response 71% and remission 54% at wk 4 (overall sample). Evaluable-population analysis; no antidepressants; excluded psychosis history and serious suicide attempts. NCT03181529."
+    }
+  },
+  {
+    "id": "raison-2023-mdd",
+    "kind": "article",
+    "authors": [
+      "Raison CL",
+      "Sanacora G",
+      "Woolley J",
+      "Heinzerling K",
+      "Dunlop BW",
+      "Brown RT",
+      "Kakar R",
+      "Hassman M",
+      "Trivedi RP",
+      "Robison R",
+      "Gukasyan N",
+      "Nayak SM",
+      "Hu X",
+      "O'Donnell KC",
+      "Kelmendi B",
+      "Sloshower J",
+      "Penn AD",
+      "Bradley E",
+      "Kelly DF",
+      "Mletzko T",
+      "Nicholas CR",
+      "Hutson PR",
+      "Tarpley G",
+      "Utzinger M",
+      "Lenoch K",
+      "Warchol K",
+      "Gapasin T",
+      "Davis MC",
+      "Nelson-Douthit C",
+      "Wilson S",
+      "Brown C",
+      "Linton W",
+      "Ross S",
+      "Griffiths RR"
+    ],
+    "title": "Single-Dose Psilocybin Treatment for Major Depressive Disorder: A Randomized Clinical Trial",
+    "journal": "JAMA",
+    "year": 2023,
+    "volume": "330",
+    "issue": "9",
+    "pages": "843-853",
+    "pmid": "37651119",
+    "pmcid": "PMC10472268",
+    "doi": "10.1001/jama.2023.14530",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37651119/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Phase 2 RCT, 11 US sites, MDD, n=104, single 25 mg psilocybin vs 100 mg niacin (active placebo) with psychological support. MADRS difference -12.3 (95% CI -17.5 to -7.2) at day 43 and -12.0 at day 8. More sustained response but not remission. No serious treatment-emergent AEs; more overall and severe AEs with psilocybin. NCT03866174."
+    }
+  },
+  {
+    "id": "von-rotz-2023-mdd",
+    "kind": "article",
+    "authors": [
+      "von Rotz R",
+      "Schindowski EM",
+      "Jungwirth J",
+      "Schuldt A",
+      "Rieser NM",
+      "Zahoranszky K",
+      "Seifritz E",
+      "Nowak A",
+      "Nowak P",
+      "Jäncke L",
+      "Preller KH",
+      "Vollenweider FX"
+    ],
+    "title": "Single-dose psilocybin-assisted therapy in major depressive disorder: A placebo-controlled, double-blind, randomised clinical trial",
+    "journal": "EClinicalMedicine",
+    "year": 2023,
+    "volume": "56",
+    "pages": "101809",
+    "pmid": "36636296",
+    "pmcid": "PMC9830149",
+    "doi": "10.1016/j.eclinm.2022.101809",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36636296/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind RCT, Zurich, MDD, n=52, single 0.215 mg/kg psilocybin vs placebo with psychological support. MADRS change at 14 days larger with psilocybin (Cohen d 0.97, P=0.0011); BDI d 0.67. 54% MADRS remission in psilocybin arm. No serious AEs. Funded by Swiss National Science Foundation, crowdfunding, Swiss Neuromatrix Foundation, Heffter. NCT03715127. Two-week primary endpoint."
+    }
+  },
+  {
+    "id": "mertens-2026-episode",
+    "kind": "article",
+    "authors": [
+      "Mertens LJ",
+      "Koslowski M",
+      "Betzler F",
+      "Brand M",
+      "Evens R",
+      "Kärtner L",
+      "Jungaberle A",
+      "Jungaberle H",
+      "Majic T",
+      "Schmitz CN",
+      "Ströhle A",
+      "Scharf D",
+      "Spangemacher M",
+      "Wolff M",
+      "Assadi Z",
+      "Bahri S",
+      "Becher L",
+      "Färber LV",
+      "Kirchen N",
+      "Kulakova E",
+      "Kunz L",
+      "Meijer A",
+      "Rohrmoser B",
+      "Wellek S",
+      "Berger MM",
+      "Gründer G"
+    ],
+    "title": "Efficacy and Safety of Psilocybin in Treatment-Resistant Major Depression: The EPISODE Randomized Clinical Trial",
+    "journal": "JAMA Psychiatry",
+    "year": 2026,
+    "volume": "83",
+    "issue": "5",
+    "pages": "448-460",
+    "pmid": "41848690",
+    "pmcid": "PMC13000742",
+    "doi": "10.1001/jamapsychiatry.2026.0132",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41848690/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "EPISODE phase 2b triple-blind active-placebo RCT, Germany, TRD, n=144 (142 analysed). Primary HAMD17 response at wk 6: 17.0% (25 mg) vs 12.5% (5 mg) vs 10.6% (nicotinamide); 25 mg vs nicotinamide OR 1.73 (95% CI 0.53-6.23), P=0.19, not significant. Secondary mean changes exploratory. Suicidal ideation on dosing days 4% vs 1-2%; 2 serious adverse reactions incl. 1 HPPD. Authors call it inconclusive. NCT04670081."
+    }
+  },
+  {
+    "id": "metaxa-2024-meta",
+    "kind": "article",
+    "authors": [
+      "Metaxa AM",
+      "Clarke M"
+    ],
+    "title": "Efficacy of psilocybin for treating symptoms of depression: systematic review and meta-analysis",
+    "journal": "BMJ",
+    "year": 2024,
+    "volume": "385",
+    "pages": "e078084",
+    "pmid": "38692686",
+    "pmcid": "PMC11062320",
+    "doi": "10.1136/bmj-2023-078084",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38692686/",
+    "evidenceDesign": "meta-analysis",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "SR/MA of RCTs of psilocybin vs placebo/non-psychoactive comparator for depression: 7 of 9 studies, 436 participants, Hedges g 0.66 (0.46-0.86) as published; larger effects with secondary depression, self-report scales, prior psychedelic use; all studies moderate risk of bias; GRADE moderate. Calls for work on expectancy effects. Later corrected (see correction notice)."
+    }
+  },
+  {
+    "id": "metaxa-2025-correction",
+    "kind": "article",
+    "authors": [],
+    "title": "CORRECTION: Efficacy of psilocybin for treating symptoms of depression: systematic review and meta-analysis",
+    "journal": "BMJ",
+    "year": 2025,
+    "volume": "388",
+    "pages": "r111",
+    "pmid": "39929528",
+    "pmcid": "PMC11808532",
+    "doi": "10.1136/bmj.r111",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39929528/",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "BMJ correction notice: errors found in data extraction, SD/SE handling, type of SMD and double-counting of studies; estimates corrected and checked by BMJ statistical editors; main messages unchanged; evidence preliminary with no clinical implications. Expression of concern issued 4 May 2024 is concluded by this correction."
+    }
+  },
+  {
+    "id": "williams-2026-unblinding",
+    "kind": "article",
+    "authors": [
+      "Williams ZJ",
+      "Barnett H",
+      "Szigeti B"
+    ],
+    "title": "Psychedelic Therapy vs Antidepressants for the Treatment of Depression Under Equal Unblinding Conditions: A Systematic Review and Meta-Analysis",
+    "journal": "JAMA Psychiatry",
+    "year": 2026,
+    "volume": "83",
+    "issue": "5",
+    "pages": "461-468",
+    "pmid": "41848744",
+    "pmcid": "PMC13000746",
+    "doi": "10.1001/jamapsychiatry.2025.4809",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41848744/",
+    "evidenceDesign": "meta-analysis",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "SR/MA: psychedelic-assisted therapy (8 trials, 249 patients) was no more effective than open-label traditional antidepressants (16 trials, 7921 patients): HAM-D17 difference 0.3 favouring open-label antidepressants (95% CI -1.39 to 1.98). Blinding changed results for antidepressants but not psychedelic therapy, consistent with psychedelic trials being effectively open label."
+    }
+  },
+  {
+    "id": "orsini-2026-blinding",
+    "kind": "article",
+    "authors": [
+      "Orsini DK",
+      "Wong S",
+      "Di Luch S",
+      "Chan B",
+      "Vasudeva S",
+      "Lovell GFM",
+      "Le GH",
+      "Jones BDM",
+      "Chisamore N",
+      "Mollica A",
+      "Johnson DE",
+      "Kaczmarek ES",
+      "Goel A",
+      "Burke MJ",
+      "Mansur R",
+      "McIntyre RS",
+      "Husain MI",
+      "Rosenblat JD"
+    ],
+    "title": "Blinding Integrity in Psychedelic Randomized Clinical Trials: A Systematic Review",
+    "journal": "JAMA Psychiatry",
+    "year": 2026,
+    "volume": "83",
+    "issue": "7",
+    "pages": "755-769",
+    "pmid": "41984443",
+    "doi": "10.1001/jamapsychiatry.2026.0255",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41984443/",
+    "evidenceDesign": "systematic-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "SR of 112 psychedelic psychiatric RCTs (11 psilocybin, 17 LSD, 2 DMT, 2 ayahuasca): only 29.5% assessed blinding integrity; psilocybin, LSD and ayahuasca studies often reported >90% correct guessing among participants and raters; no control strategy consistently achieved blinding."
+    }
+  },
+  {
+    "id": "hieronymus-2025-control-arms",
+    "kind": "article",
+    "authors": [
+      "Hieronymus F",
+      "López E",
+      "Werin Sjögren H",
+      "Lundberg J"
+    ],
+    "title": "Control Group Outcomes in Trials of Psilocybin, SSRIs, or Esketamine for Depression: A Meta-Analysis",
+    "journal": "JAMA Netw Open",
+    "year": 2025,
+    "volume": "8",
+    "issue": "7",
+    "pages": "e2524119",
+    "pmid": "40736734",
+    "pmcid": "PMC12311713",
+    "doi": "10.1001/jamanetworkopen.2025.24119",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40736734/",
+    "evidenceDesign": "meta-analysis",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "MA of 17 double-blind trials (4 psilocybin n=373, 2 esketamine, 11 SSRI): within-group improvement on active drug similar (SMC psilocybin 1.21, SSRI 1.28, esketamine 1.43) but control arms improved far less in psilocybin trials (0.50 vs 1.00 and 1.12); control response rates 14 and 23 points lower than in SSRI and esketamine trials. Suggests psilocybin efficacy may be overestimated relative to SSRIs and esketamine."
+    }
+  },
+  {
+    "id": "schipper-2024-cochrane",
+    "kind": "article",
+    "authors": [
+      "Schipper S",
+      "Nigam K",
+      "Schmid Y",
+      "Piechotta V",
+      "Ljuslin M",
+      "Beaussant Y",
+      "Schwarzer G",
+      "Boehlke C"
+    ],
+    "title": "Psychedelic-assisted therapy for treating anxiety, depression, and existential distress in people with life-threatening diseases",
+    "journal": "Cochrane Database Syst Rev",
+    "year": 2024,
+    "volume": "9",
+    "issue": "9",
+    "pages": "CD015383",
+    "pmid": "39260823",
+    "pmcid": "PMC11390284",
+    "doi": "10.1002/14651858.CD015383.pub2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39260823/",
+    "evidenceDesign": "systematic-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Cochrane review: 6 RCTs, 149 randomised people with life-threatening disease. Classic psychedelics (psilocybin, LSD) vs active placebo may reduce anxiety (STAI-T MD -8.41) and depression (BDI MD -4.92; SMD -0.43) at 1-12 weeks; low-certainty evidence; existential distress very uncertain; no treatment-emergent serious AEs; unblinding risk of bias; funders promote psychedelic therapy."
+    }
+  },
+  {
+    "id": "griffiths-2016-cancer",
+    "kind": "article",
+    "authors": [
+      "Griffiths RR",
+      "Johnson MW",
+      "Carducci MA",
+      "Umbricht A",
+      "Richards WA",
+      "Richards BD",
+      "Cosimano MP",
+      "Klinedinst MA"
+    ],
+    "title": "Psilocybin produces substantial and sustained decreases in depression and anxiety in patients with life-threatening cancer: A randomized double-blind trial",
+    "journal": "J Psychopharmacol",
+    "year": 2016,
+    "volume": "30",
+    "issue": "12",
+    "pages": "1181-1197",
+    "pmid": "27909165",
+    "pmcid": "PMC5367557",
+    "doi": "10.1177/0269881116675513",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27909165/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind crossover RCT, 51 cancer patients with depression/anxiety: high dose (22 or 30 mg/70 kg) vs very low dose (1 or 3 mg/70 kg), 5 weeks apart. Large decreases in clinician- and self-rated depression and anxiety; ~80% sustained clinically significant decreases at 6 months; mystical-type experience mediated effect. NCT00465595."
+    }
+  },
+  {
+    "id": "ross-2016-cancer",
+    "kind": "article",
+    "authors": [
+      "Ross S",
+      "Bossis A",
+      "Guss J",
+      "Agin-Liebes G",
+      "Malone T",
+      "Cohen B",
+      "Mennenga SE",
+      "Belser A",
+      "Kalliontzi K",
+      "Babb J",
+      "Su Z",
+      "Corby P",
+      "Schmidt BL"
+    ],
+    "title": "Rapid and sustained symptom reduction following psilocybin treatment for anxiety and depression in patients with life-threatening cancer: a randomized controlled trial",
+    "journal": "J Psychopharmacol",
+    "year": 2016,
+    "volume": "30",
+    "issue": "12",
+    "pages": "1165-1180",
+    "pmid": "27909164",
+    "pmcid": "PMC5367551",
+    "doi": "10.1177/0269881116675512",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27909164/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind placebo-controlled crossover RCT, 29 cancer patients: single 0.3 mg/kg psilocybin vs niacin with psychotherapy. Improvements in anxiety and depression before crossover at 7 weeks; 60-80% sustained reductions at 6.5 months; mystical experience mediated effect. Crossover limits long-term comparison. NCT00957359."
+    }
+  },
+  {
+    "id": "bogenschutz-2022-aud",
+    "kind": "article",
+    "authors": [
+      "Bogenschutz MP",
+      "Ross S",
+      "Bhatt S",
+      "Baron T",
+      "Forcehimes AA",
+      "Laska E",
+      "Mennenga SE",
+      "O'Donnell K",
+      "Owens LT",
+      "Podrebarac S",
+      "Rotrosen J",
+      "Tonigan JS",
+      "Worth L"
+    ],
+    "title": "Percentage of Heavy Drinking Days Following Psilocybin-Assisted Psychotherapy vs Placebo in the Treatment of Adult Patients With Alcohol Use Disorder: A Randomized Clinical Trial",
+    "journal": "JAMA Psychiatry",
+    "year": 2022,
+    "volume": "79",
+    "issue": "10",
+    "pages": "953-962",
+    "pmid": "36001306",
+    "pmcid": "PMC9403854",
+    "doi": "10.1001/jamapsychiatry.2022.2096",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36001306/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind RCT, 2 US centres, AUD, n=95 (93 analysed): 2 sessions psilocybin (25 then 25-40 mg/70 kg) vs diphenhydramine active placebo with 12 weeks psychotherapy. Heavy drinking days over 32 wk: 9.7% vs 23.6%, difference 13.9% (95% CI 3.0-24.7), P=.01. No serious AEs with psilocybin. Excluded major psychiatric disorders and hallucinogen use. NCT02061293."
+    }
+  },
+  {
+    "id": "rieser-2025-aud-relapse",
+    "kind": "article",
+    "authors": [
+      "Rieser NM",
+      "Bitar R",
+      "Halm S",
+      "Rossgoderer C",
+      "Gubser LP",
+      "Thévenaz M",
+      "Kreis Y",
+      "von Rotz R",
+      "Nordt C",
+      "Visentini M",
+      "Moujaes F",
+      "Engeli EJE",
+      "Ort A",
+      "Seifritz E",
+      "Vollenweider FX",
+      "Herdener M",
+      "Preller KH"
+    ],
+    "title": "Psilocybin-assisted therapy for relapse prevention in alcohol use disorder: a phase 2 randomized clinical trial",
+    "journal": "EClinicalMedicine",
+    "year": 2025,
+    "volume": "82",
+    "pages": "103149",
+    "pmid": "40144690",
+    "pmcid": "PMC11937691",
+    "doi": "10.1016/j.eclinm.2025.103149",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40144690/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Single-centre double-blind RCT, Switzerland, AUD after withdrawal treatment, 37 analysed: single 25 mg psilocybin vs mannitol placebo with brief psychotherapy. No significant difference in abstinence duration (p=0.55) or alcohol use (p=0.51) at 4 weeks or 6 months. Small sample. NCT04141501."
+    }
+  },
+  {
+    "id": "luquiens-2026-aud-depression",
+    "kind": "article",
+    "authors": [
+      "Luquiens A",
+      "Belahda D",
+      "Graux C",
+      "Igounenc N",
+      "Serrand C",
+      "Rochefort P",
+      "Mura T",
+      "Sergent F"
+    ],
+    "title": "Psilocybin in alcohol use disorder and comorbid depressive symptoms: Results from a feasibility randomized clinical trial",
+    "journal": "Addiction",
+    "year": 2026,
+    "volume": "121 Suppl 2",
+    "issue": "Suppl 2",
+    "pages": "S31-S46",
+    "pmid": "40702912",
+    "pmcid": "PMC13847720",
+    "doi": "10.1111/add.70152",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40702912/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Feasibility double-blind RCT, France, severe AUD with depressive symptoms, n=30: 25 mg x2 (n=20) vs 1 mg x2 (n=10). Feasibility primary; abstinence at 12 wk 55% vs 11% (p=0.043) exploratory. Blinding failed: correct guesses by 93.3% of patients and 86.7% of investigators; 4 controls refused second dose after guessing allocation."
+    }
+  },
+  {
+    "id": "johnson-2014-tobacco",
+    "kind": "article",
+    "authors": [
+      "Johnson MW",
+      "Garcia-Romeu A",
+      "Cosimano MP",
+      "Griffiths RR"
+    ],
+    "title": "Pilot study of the 5-HT2AR agonist psilocybin in the treatment of tobacco addiction",
+    "journal": "J Psychopharmacol",
+    "year": 2014,
+    "volume": "28",
+    "issue": "11",
+    "pages": "983-92",
+    "pmid": "25213996",
+    "pmcid": "PMC4286320",
+    "doi": "10.1177/0269881114548296",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25213996/",
+    "evidenceDesign": "non-randomised-trial",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Open-label pilot, 15 smokers, 20 and 30 mg/70 kg psilocybin within 15-week cessation programme: 80% (12/15) biologically confirmed 7-day abstinence at 6 months. Authors state open-label design does not allow conclusions on efficacy."
+    }
+  },
+  {
+    "id": "johnson-2026-tobacco-rct",
+    "kind": "article",
+    "authors": [
+      "Johnson MW",
+      "Naudé GP",
+      "Hendricks PS",
+      "Garcia-Romeu A"
+    ],
+    "title": "Psilocybin or Nicotine Patch for Smoking Cessation: A Pilot Randomized Clinical Trial",
+    "journal": "JAMA Netw Open",
+    "year": 2026,
+    "volume": "9",
+    "issue": "3",
+    "pages": "e260972",
+    "pmid": "41805956",
+    "pmcid": "PMC12976795",
+    "doi": "10.1001/jamanetworkopen.2026.0972",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41805956/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Pilot open-label RCT (participants and investigators unblinded), Johns Hopkins, 82 healthy smokers: one 30 mg/70 kg psilocybin dose vs nicotine patch, both with 13-week CBT. Biochemically verified prolonged abstinence at 6 months 40.5% vs 10.0% (OR 6.12, 95% CI 1.99-23.26). No serious AEs. NCT01943994."
+    }
+  },
+  {
+    "id": "douglass-2026-anorexia",
+    "kind": "article",
+    "authors": [
+      "Douglass HM",
+      "Spriggs MJ",
+      "Godfrey K",
+      "Danby JL",
+      "de Magalhaes FJC",
+      "Macdonald L",
+      "Alderton KL",
+      "Archer S",
+      "Ahmad K",
+      "Martell J",
+      "Frias JT",
+      "Sawicka G",
+      "Read T",
+      "Blemings A",
+      "Lafrance A",
+      "Nicholls D",
+      "Erritzoe D",
+      "Park RJ",
+      "Nutt DJ",
+      "Carhart-Harris RL"
+    ],
+    "title": "Psilocybin therapy for adult females with anorexia nervosa: pilot study",
+    "journal": "Br J Psychiatry",
+    "year": 2026,
+    "pages": "1-9",
+    "pmid": "42414058",
+    "doi": "10.1192/bjp.2026.10687",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42414058/",
+    "evidenceDesign": "non-randomised-trial",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Single-blind within-individual pilot, 21 adult females with anorexia nervosa, COMP360 1 mg then 25 mg then 25 mg over 6 weeks with talk therapy. EDE improved vs baseline (d=0.98 at 6 months); large variation in response and maintenance. Two serious AEs (suicide attempts) in one participant in the 6-12 month period. No control group."
+    }
+  },
+  {
+    "id": "moreno-2026-ocd",
+    "kind": "article",
+    "authors": [
+      "Moreno FA",
+      "Allen KE",
+      "Wiegand CB",
+      "Dunne R",
+      "Prickett JI",
+      "Bayze B",
+      "Allen JJB"
+    ],
+    "title": "A randomized clinical trial of repeated doses of psilocybin for the treatment of obsessive-compulsive disorder",
+    "journal": "J Psychopharmacol",
+    "year": 2026,
+    "volume": "40",
+    "issue": "5",
+    "pages": "837-849",
+    "pmid": "41825921",
+    "pmcid": "PMC13310279",
+    "doi": "10.1177/02698811261424214",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41825921/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Phase 1 RCT, OCD, n=15 (5 per arm): 4 weekly sessions high-dose 300 ug/kg, low-dose 100 ug/kg psilocybin or lorazepam active placebo, then 4 single-blind high-dose sessions. No serious AEs or psychosis. 73.3% responders and 40% remission after 8 weeks; effects diminished by 6 months. NCT03300947."
+    }
+  },
+  {
+    "id": "erdogan-2026-ocd-meta",
+    "kind": "article",
+    "authors": [
+      "Erdogan NO",
+      "Tumkaya S",
+      "Yucens B",
+      "Erritzoe D",
+      "Godfrey K"
+    ],
+    "title": "Psilocybin for obsessive-compulsive disorder: a systematic review and exploratory meta-analysis",
+    "journal": "Eur Neuropsychopharmacol",
+    "year": 2026,
+    "volume": "116",
+    "pages": "113929",
+    "pmid": "43181125",
+    "doi": "10.1016/j.euroneuro.2026.113929",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181125/",
+    "evidenceDesign": "meta-analysis",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "SR/MA, 4 studies, 71 participants with OCD. Two RCTs pooled: Y-BOCS MD 10.23 favouring psilocybin (95% CI 5.65-14.80) but not significant with Hartung-Knapp correction (95% CI -19.44 to 39.89, p=0.143). Long-term data limited; one serious AE (suicidal ideation)."
+    }
+  },
+  {
+    "id": "schindler-2026-migraine",
+    "kind": "article",
+    "authors": [
+      "Schindler EAD",
+      "Gottschalk CH",
+      "Pittman BP",
+      "D'Souza DC"
+    ],
+    "title": "Comparing single- and repeat-dose psilocybin with active placebo for migraine prevention in an exploratory randomized controlled clinical trial",
+    "journal": "Headache",
+    "year": 2026,
+    "volume": "66",
+    "issue": "4",
+    "pages": "885-895",
+    "pmid": "41459830",
+    "doi": "10.1111/head.70024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41459830/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Exploratory double-blind RCT, migraine, n=18: zero, one or two 10 mg psilocybin doses vs diphenhydramine. Change in migraine days/week not significantly different among groups (p=0.102); similar ~50% reductions in all groups over 8 weeks; diphenhydramine partly mimicked psilocybin's acute effects."
+    }
+  },
+  {
+    "id": "schindler-2022-cluster",
+    "kind": "article",
+    "authors": [
+      "Schindler EAD",
+      "Sewell RA",
+      "Gottschalk CH",
+      "Luddy C",
+      "Flynn LT",
+      "Zhu Y",
+      "Lindsey H",
+      "Pittman BP",
+      "Cozzi NV",
+      "D'Souza DC"
+    ],
+    "title": "Exploratory investigation of a patient-informed low-dose psilocybin pulse regimen in the suppression of cluster headache: Results from a randomized, double-blind, placebo-controlled trial",
+    "journal": "Headache",
+    "year": 2022,
+    "volume": "62",
+    "issue": "10",
+    "pages": "1383-1394",
+    "pmid": "36416492",
+    "doi": "10.1111/head.14420",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36416492/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Exploratory double-blind RCT, cluster headache, 16 randomised (14 analysed): pulse of 3 doses 0.143 mg/kg psilocybin vs placebo. Attack frequency change not significant (p=0.251), moderate effect size d=0.69; authors state efficacy outcomes were negative, partly due to small sample. No serious AEs."
+    }
+  },
+  {
+    "id": "peck-2023-anorexia",
+    "kind": "article",
+    "authors": [
+      "Peck SK",
+      "Shao S",
+      "Gruen T",
+      "Yang K",
+      "Babakanian A",
+      "Trim J",
+      "Finn DM",
+      "Kaye WH"
+    ],
+    "title": "Psilocybin therapy for females with anorexia nervosa: a phase 1, open-label feasibility study",
+    "journal": "Nat Med",
+    "year": 2023,
+    "volume": "29",
+    "issue": "8",
+    "pages": "1947-1953",
+    "pmid": "37488291",
+    "pmcid": "PMC10427429",
+    "doi": "10.1038/s41591-023-02455-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37488291/",
+    "evidenceDesign": "non-randomised-trial",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Phase 1 open-label feasibility, 10 adult females with anorexia nervosa, single 25 mg psilocybin with psychological support. No clinically significant changes in ECG, vital signs or suicidality; 2 had asymptomatic hypoglycaemia resolving within 24 h; AEs mild and transient. Safety and feasibility study, not efficacy. NCT04661514."
+    }
+  },
+  {
+    "id": "otto-2025-psilocin-pk",
+    "kind": "article",
+    "authors": [
+      "Otto ME",
+      "van der Heijden KV",
+      "Schoones JW",
+      "van Esdonk MJ",
+      "Borghans LGJM",
+      "Jacobs GE",
+      "van Hasselt JGC"
+    ],
+    "title": "Clinical Pharmacokinetics of Psilocin After Psilocybin Administration: A Systematic Review and Post-Hoc Analysis",
+    "journal": "Clin Pharmacokinet",
+    "year": 2025,
+    "volume": "64",
+    "issue": "1",
+    "pages": "53-66",
+    "pmid": "39812743",
+    "pmcid": "PMC11762572",
+    "doi": "10.1007/s40262-024-01454-4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39812743/",
+    "evidenceDesign": "systematic-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "SR of 19 publications (12 datasets): psilocybin is a prodrug rapidly absorbed and converted to psilocin after oral dosing; psilocin Vd 505-1267 L, terminal half-life 1.23-4.72 h; 1.5-3.4% excreted unchanged in urine; mainly metabolised to 4-hydroxyindole-3-acetic acid and conjugated (glucuronidated) psilocin; absolute bioavailability ~55% in one study; no food effects reported."
+    }
+  },
+  {
+    "id": "madsen-2019-occupancy",
+    "kind": "article",
+    "authors": [
+      "Madsen MK",
+      "Fisher PM",
+      "Burmester D",
+      "Dyssegaard A",
+      "Stenbæk DS",
+      "Kristiansen S",
+      "Johansen SS",
+      "Lehel S",
+      "Linnet K",
+      "Svarer C",
+      "Erritzoe D",
+      "Ozenne B",
+      "Knudsen GM"
+    ],
+    "title": "Psychedelic effects of psilocybin correlate with serotonin 2A receptor occupancy and plasma psilocin levels",
+    "journal": "Neuropsychopharmacology",
+    "year": 2019,
+    "volume": "44",
+    "issue": "7",
+    "pages": "1328-1334",
+    "pmid": "30685771",
+    "pmcid": "PMC6785028",
+    "doi": "10.1038/s41386-019-0324-9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30685771/",
+    "evidenceDesign": "non-randomised-trial",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "PET with [11C]Cimbi-36 in 8 healthy volunteers after 3-30 mg oral psilocybin: dose-related 5-HT2A receptor occupancy up to 72%; subjective intensity correlated with occupancy and plasma psilocin levels."
+    }
+  },
+  {
+    "id": "kometer-2013-ketanserin",
+    "kind": "article",
+    "authors": [
+      "Kometer M",
+      "Schmidt A",
+      "Jäncke L",
+      "Vollenweider FX"
+    ],
+    "title": "Activation of serotonin 2A receptors underlies the psilocybin-induced effects on α oscillations, N170 visual-evoked potentials, and visual hallucinations",
+    "journal": "J Neurosci",
+    "year": 2013,
+    "volume": "33",
+    "issue": "25",
+    "pages": "10544-51",
+    "pmid": "23785166",
+    "pmcid": "PMC6618596",
+    "doi": "10.1523/JNEUROSCI.3007-12.2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23785166/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Placebo-controlled study in healthy volunteers: psilocybin 215 ug/kg reduced parieto-occipital alpha power and N170 visual-evoked potentials linked to visual hallucinations; all effects blocked by pretreatment with 5-HT2A antagonist ketanserin 50 mg."
+    }
+  },
+  {
+    "id": "straumann-2024-safety-pharm",
+    "kind": "article",
+    "authors": [
+      "Straumann I",
+      "Holze F",
+      "Becker AM",
+      "Ley L",
+      "Halter N",
+      "Liechti ME"
+    ],
+    "title": "Safety pharmacology of acute psilocybin administration in healthy participants",
+    "journal": "Neurosci Appl",
+    "year": 2024,
+    "volume": "3",
+    "pages": "104060",
+    "pmid": "40656108",
+    "pmcid": "PMC12244205",
+    "doi": "10.1016/j.nsa.2024.104060",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40656108/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Pooled analysis of 3 randomised crossover studies: 85 healthy participants, 113 single doses (15-30 mg). Only 25 and 30 mg increased anxiety; moderate autonomic effects; tachycardia >100/min in 7% of administrations; temperature >38 C in 7-32% by dose; liver and kidney function unchanged; 6% reported transient flashback phenomena; no serious adverse reactions."
+    }
+  },
+  {
+    "id": "holze-2022-lsd-vs-psilocybin",
+    "kind": "article",
+    "authors": [
+      "Holze F",
+      "Ley L",
+      "Müller F",
+      "Becker AM",
+      "Straumann I",
+      "Vizeli P",
+      "Kuehne SS",
+      "Roder MA",
+      "Duthaler U",
+      "Kolaczynska KE",
+      "Varghese N",
+      "Eckert A",
+      "Liechti ME"
+    ],
+    "title": "Direct comparison of the acute effects of lysergic acid diethylamide and psilocybin in a double-blind placebo-controlled study in healthy subjects",
+    "journal": "Neuropsychopharmacology",
+    "year": 2022,
+    "volume": "47",
+    "issue": "6",
+    "pages": "1180-1187",
+    "pmid": "35217796",
+    "pmcid": "PMC9018810",
+    "doi": "10.1038/s41386-022-01297-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35217796/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Double-blind crossover RCT, 28 healthy subjects: LSD 100 and 200 ug and psilocybin 30 mg produced comparable subjective effects; psilocybin 15 mg weaker; LSD had clearly longer effect duration; psilocybin raised blood pressure more and LSD heart rate more; similar rate-pressure product; dose-proportional PK. NCT03604744. Full text (PK-PD table): psilocybin 30 mg onset 0.8 h, peak 2.3 h, effect duration 6.5 +/- 2.4 h (15 mg 5.6 h); LSD 100/200 ug 9.3 and 11 h. Psilocin elimination half-life ~2.5 h vs LSD ~4 h. Authors estimate 20 mg psilocybin ~ 100 ug LSD. Discussion: subjective effects of both drugs can robustly be blocked by 5-HT2A antagonists in humans."
+    }
+  },
+  {
+    "id": "becker-2022-escitalopram",
+    "kind": "article",
+    "authors": [
+      "Becker AM",
+      "Holze F",
+      "Grandinetti T",
+      "Klaiber A",
+      "Toedtli VE",
+      "Kolaczynska KE",
+      "Duthaler U",
+      "Varghese N",
+      "Eckert A",
+      "Grünblatt E",
+      "Liechti ME"
+    ],
+    "title": "Acute Effects of Psilocybin After Escitalopram or Placebo Pretreatment in a Randomized, Double-Blind, Placebo-Controlled, Crossover Study in Healthy Subjects",
+    "journal": "Clin Pharmacol Ther",
+    "year": 2022,
+    "volume": "111",
+    "issue": "4",
+    "pages": "886-895",
+    "pmid": "34743319",
+    "pmcid": "PMC9299061",
+    "doi": "10.1002/cpt.2487",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34743319/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind crossover RCT in healthy subjects: 14 days escitalopram (10 then 20 mg) before 25 mg psilocybin did not change positive mood effects but reduced bad drug effects, anxiety and cardiovascular effects; did not alter psilocin PK; free psilocin half-life 1.8 h (1.1-2.2); no change in QTc. Authors call for longer pretreatment studies in patients."
+    }
+  },
+  {
+    "id": "hirschfeld-2021-dose-response",
+    "kind": "article",
+    "authors": [
+      "Hirschfeld T",
+      "Schmidt TT"
+    ],
+    "title": "Dose-response relationships of psilocybin-induced subjective experiences in humans",
+    "journal": "J Psychopharmacol",
+    "year": 2021,
+    "volume": "35",
+    "issue": "4",
+    "pages": "384-397",
+    "pmid": "33663259",
+    "pmcid": "PMC8058832",
+    "doi": "10.1177/0269881121992676",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33663259/",
+    "evidenceDesign": "meta-analysis",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Meta-regression of questionnaire data from healthy volunteers: psilocybin dose correlated positively with most altered-state ratings, mainly perceptual alterations and positive ego dissolution; challenging-experience measures had small effects barely modulated by dose; results may not apply outside controlled settings."
+    }
+  },
+  {
+    "id": "studerus-2011-pooled",
+    "kind": "article",
+    "authors": [
+      "Studerus E",
+      "Kometer M",
+      "Hasler F",
+      "Vollenweider FX"
+    ],
+    "title": "Acute, subacute and long-term subjective effects of psilocybin in healthy humans: a pooled analysis of experimental studies",
+    "journal": "J Psychopharmacol",
+    "year": 2011,
+    "volume": "25",
+    "issue": "11",
+    "pages": "1434-52",
+    "pmid": "20855349",
+    "doi": "10.1177/0269881110382466",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20855349/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Pooled raw data from 8 double-blind placebo-controlled studies 1999-2008, 110 healthy subjects, 45-315 ug/kg: dose-dependent changes in mood, perception, thought and self-experience; acute adverse reactions (strong dysphoria, anxiety/panic) only at the two highest doses in a small proportion, all managed with interpersonal support; no later drug abuse, persisting perception disorder or prolonged psychosis at follow-up."
+    }
+  },
+  {
+    "id": "carhart-harris-2012-fmri",
+    "kind": "article",
+    "authors": [
+      "Carhart-Harris RL",
+      "Erritzoe D",
+      "Williams T",
+      "Stone JM",
+      "Reed LJ",
+      "Colasanti A",
+      "Tyacke RJ",
+      "Leech R",
+      "Malizia AL",
+      "Murphy K",
+      "Hobden P",
+      "Evans J",
+      "Feilding A",
+      "Wise RG",
+      "Nutt DJ"
+    ],
+    "title": "Neural correlates of the psychedelic state as determined by fMRI studies with psilocybin",
+    "journal": "Proc Natl Acad Sci U S A",
+    "year": 2012,
+    "volume": "109",
+    "issue": "6",
+    "pages": "2138-43",
+    "pmid": "22308440",
+    "pmcid": "PMC3277566",
+    "doi": "10.1073/pnas.1119598109",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22308440/",
+    "evidenceDesign": "non-randomised-trial",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Placebo-controlled fMRI in healthy volunteers (15 ASL, 15 BOLD), IV psilocybin: only decreases in cerebral blood flow and BOLD signal, maximal in hubs (thalamus, ACC, PCC); mPFC decrease predicted intensity of subjective effects; decreased mPFC-PCC coupling."
+    }
+  },
+  {
+    "id": "daws-2022-integration",
+    "kind": "article",
+    "authors": [
+      "Daws RE",
+      "Timmermann C",
+      "Giribaldi B",
+      "Sexton JD",
+      "Wall MB",
+      "Erritzoe D",
+      "Roseman L",
+      "Nutt D",
+      "Carhart-Harris R"
+    ],
+    "title": "Increased global integration in the brain after psilocybin therapy for depression",
+    "journal": "Nat Med",
+    "year": 2022,
+    "volume": "28",
+    "issue": "4",
+    "pages": "844-851",
+    "pmid": "35411074",
+    "doi": "10.1038/s41591-022-01744-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35411074/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Two trials in depression (open-label TRD; RCT vs escitalopram): antidepressant response to psilocybin correlated with decreased fMRI brain network modularity (greater global integration); no such change with escitalopram. Correlational imaging analysis."
+    }
+  },
+  {
+    "id": "siegel-2024-desynchronizes",
+    "kind": "article",
+    "authors": [
+      "Siegel JS",
+      "Subramanian S",
+      "Perry D",
+      "Kay BP",
+      "Gordon EM",
+      "Laumann TO",
+      "Reneau TR",
+      "Metcalf NV",
+      "Chacko RV",
+      "Gratton C",
+      "Horan C",
+      "Krimmel SR",
+      "Shimony JS",
+      "Schweiger JA",
+      "Wong DF",
+      "Bender DA",
+      "Scheidter KM",
+      "Whiting FI",
+      "Padawer-Curry JA",
+      "Shinohara RT",
+      "Chen Y",
+      "Moser J",
+      "Yacoub E",
+      "Nelson SM",
+      "Vizioli L",
+      "Fair DA",
+      "Lenze EJ",
+      "Carhart-Harris R",
+      "Raison CL",
+      "Raichle ME",
+      "Snyder AZ",
+      "Nicol GE",
+      "Dosenbach NUF"
+    ],
+    "title": "Psilocybin desynchronizes the human brain",
+    "journal": "Nature",
+    "year": 2024,
+    "volume": "632",
+    "issue": "8023",
+    "pages": "131-138",
+    "pmid": "39020167",
+    "pmcid": "PMC11291293",
+    "doi": "10.1038/s41586-024-07624-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39020167/",
+    "evidenceDesign": "non-randomised-trial",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Precision functional mapping in healthy adults (~18 MRI visits each), 25 mg psilocybin vs 40 mg methylphenidate: psilocybin acutely changed functional connectivity >3-fold more, via desynchronisation, strongest in default mode network; changes tracked subjective experience; persistent reduction in anterior hippocampus-DMN connectivity for weeks. Small sample of healthy adults."
+    }
+  },
+  {
+    "id": "shao-2021-spines",
+    "kind": "article",
+    "authors": [
+      "Shao LX",
+      "Liao C",
+      "Gregg I",
+      "Davoudian PA",
+      "Savalia NK",
+      "Delagarza K",
+      "Kwan AC"
+    ],
+    "title": "Psilocybin induces rapid and persistent growth of dendritic spines in frontal cortex in vivo",
+    "journal": "Neuron",
+    "year": 2021,
+    "volume": "109",
+    "issue": "16",
+    "pages": "2535-2544.e4",
+    "pmid": "34228959",
+    "pmcid": "PMC8376772",
+    "doi": "10.1016/j.neuron.2021.06.008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34228959/",
+    "evidenceDesign": "preclinical",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Mouse study (two-photon imaging): single psilocybin dose increased apical dendritic spine size and density in layer 5 pyramidal neurons of medial frontal cortex by ~10% within 24 h, persisting 1 month; ameliorated stress-related behavioural deficit."
+    }
+  },
+  {
+    "id": "moliner-2023-trkb",
+    "kind": "article",
+    "authors": [
+      "Moliner R",
+      "Girych M",
+      "Brunello CA",
+      "Kovaleva V",
+      "Biojone C",
+      "Enkavi G",
+      "Antenucci L",
+      "Kot EF",
+      "Goncharuk SA",
+      "Kaurinkoski K",
+      "Kuutti M",
+      "Fred SM",
+      "Elsilä LV",
+      "Sakson S",
+      "Cannarozzo C",
+      "Diniz CRAF",
+      "Seiffert N",
+      "Rubiolo A",
+      "Haapaniemi H",
+      "Meshi E",
+      "Nagaeva E",
+      "Öhman T",
+      "Róg T",
+      "Kankuri E",
+      "Vilar M",
+      "Varjosalo M",
+      "Korpi ER",
+      "Permi P",
+      "Mineev KS",
+      "Saarma M",
+      "Vattulainen I",
+      "Casarotto PC",
+      "Castrén E"
+    ],
+    "title": "Psychedelics promote plasticity by directly binding to BDNF receptor TrkB",
+    "journal": "Nat Neurosci",
+    "year": 2023,
+    "volume": "26",
+    "issue": "6",
+    "pages": "1032-1041",
+    "pmid": "37280397",
+    "pmcid": "PMC10244169",
+    "doi": "10.1038/s41593-023-01316-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37280397/",
+    "evidenceDesign": "preclinical",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Cell and mouse work: LSD and psilocin bind TrkB (BDNF receptor) with ~1000-fold higher affinity than other antidepressants; plasticity and antidepressant-like behaviour in mice depended on TrkB binding and were independent of 5-HT2A activation, whereas head twitch needed 5-HT2A."
+    }
+  },
+  {
+    "id": "sabe-2025-psychosis",
+    "kind": "article",
+    "authors": [
+      "Sabé M",
+      "Sulstarova A",
+      "Glangetas A",
+      "De Pieri M",
+      "Mallet L",
+      "Curtis L",
+      "Richard-Lepouriel H",
+      "Penzenstadler L",
+      "Seragnoli F",
+      "Thorens G",
+      "Zullino D",
+      "Preller K",
+      "Böge K",
+      "Leucht S",
+      "Correll CU",
+      "Solmi M",
+      "Kaiser S",
+      "Kirschner M"
+    ],
+    "title": "Reconsidering evidence for psychedelic-induced psychosis: an overview of reviews, a systematic review, and meta-analysis of human studies",
+    "journal": "Mol Psychiatry",
+    "year": 2025,
+    "volume": "30",
+    "issue": "3",
+    "pages": "1223-1255",
+    "pmid": "39592825",
+    "pmcid": "PMC11835720",
+    "doi": "10.1038/s41380-024-02800-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39592825/",
+    "evidenceDesign": "meta-analysis",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "SR/MA of psychedelic-induced psychosis (LSD, psilocybin, mescaline, DMT, MDMA): incidence 0.002% in population studies, 0.2% in uncontrolled trials, 0.6% in RCTs; 3.8% long-lasting psychotic symptoms in uncontrolled trials including people with schizophrenia; 13.1% of those with psychedelic-induced psychosis later developed schizophrenia; most studies low quality."
+    }
+  },
+  {
+    "id": "reis-2026-psychosis",
+    "kind": "article",
+    "authors": [
+      "Reis JAS",
+      "Ueta LZ",
+      "Bouso JC",
+      "Hallak JEC",
+      "Dos Santos RG"
+    ],
+    "title": "Psychedelics and psychosis: A systematic review of recent-era studies (1984-2025)",
+    "journal": "J Psychopharmacol",
+    "year": 2026,
+    "volume": "40",
+    "issue": "11",
+    "pages": "1732-1759",
+    "pmid": "42937077",
+    "doi": "10.1177/02698811261488575",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42937077/",
+    "evidenceDesign": "systematic-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "SR of 52 papers (1984-2025): population data show no consistent correlation between lifetime psychedelic use and psychosis; minimal risk in controlled trials (one transient delusion case); emergency data show higher rates; 58% of case reports had personal or family psychiatric history; first-episode psychosis documented rarely in otherwise healthy people."
+    }
+  },
+  {
+    "id": "johnson-2018-abuse",
+    "kind": "article",
+    "authors": [
+      "Johnson MW",
+      "Griffiths RR",
+      "Hendricks PS",
+      "Henningfield JE"
+    ],
+    "title": "The abuse potential of medical psilocybin according to the 8 factors of the Controlled Substances Act",
+    "journal": "Neuropharmacology",
+    "year": 2018,
+    "volume": "142",
+    "pages": "143-166",
+    "pmid": "29753748",
+    "pmcid": "PMC6791528",
+    "doi": "10.1016/j.neuropharm.2018.05.012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29753748/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Review using the 8 factors of the US Controlled Substances Act: psilocybin has limited reinforcing effects with marginal, transient self-administration in animals; harms include dangerous behaviour in unprepared, unsupervised users and worsening of mental illness in those predisposed to psychosis; suggests Schedule IV if approved as medicine."
+    }
+  },
+  {
+    "id": "martinotti-2018-hppd",
+    "kind": "article",
+    "authors": [
+      "Martinotti G",
+      "Santacroce R",
+      "Pettorruso M",
+      "Montemitro C",
+      "Spano MC",
+      "Lorusso M",
+      "di Giannantonio M",
+      "Lerner AG"
+    ],
+    "title": "Hallucinogen Persisting Perception Disorder: Etiology, Clinical Features, and Therapeutic Perspectives",
+    "journal": "Brain Sci",
+    "year": 2018,
+    "volume": "8",
+    "issue": "3",
+    "pages": "47",
+    "pmid": "29547576",
+    "pmcid": "PMC5870365",
+    "doi": "10.3390/brainsci8030047",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29547576/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Review of 45 papers on HPPD: rare and poorly understood; more often diagnosed in people with previous psychological issues or substance misuse but can occur after a single exposure."
+    }
+  },
+  {
+    "id": "nayak-2021-lithium",
+    "kind": "article",
+    "authors": [
+      "Nayak SM",
+      "Gukasyan N",
+      "Barrett FS",
+      "Erowid E",
+      "Erowid F",
+      "Griffiths RR"
+    ],
+    "title": "Classic Psychedelic Coadministration with Lithium, but Not Lamotrigine, is Associated with Seizures: An Analysis of Online Psychedelic Experience Reports",
+    "journal": "Pharmacopsychiatry",
+    "year": 2021,
+    "volume": "54",
+    "issue": "5",
+    "pages": "240-245",
+    "pmid": "34348413",
+    "doi": "10.1055/a-1524-2794",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34348413/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Analysis of anecdotal online experience reports (Erowid, Shroomery, Reddit): 47% of 62 reports of classic psychedelics with lithium involved seizures and 39% medical attention; none of 34 lamotrigine reports involved seizures. Authors' provisional conclusion: possible significant seizure risk with lithium."
+    }
+  },
+  {
+    "id": "tagen-2023-valve",
+    "kind": "article",
+    "authors": [
+      "Tagen M",
+      "Mantuani D",
+      "van Heerden L",
+      "Holstein A",
+      "Klumpers LE",
+      "Knowles R"
+    ],
+    "title": "The risk of chronic psychedelic and MDMA microdosing for valvular heart disease",
+    "journal": "J Psychopharmacol",
+    "year": 2023,
+    "volume": "37",
+    "issue": "9",
+    "pages": "876-890",
+    "pmid": "37572027",
+    "doi": "10.1177/02698811231190865",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37572027/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Review of in vitro, animal and clinical data: LSD, psilocybin (and metabolites), DMT and MDMA bind 5-HT2B receptors and are partial agonists; no appropriately designed studies of valvular heart disease risk for the psychedelics; VHD is a potential, uncharacterised risk of chronic microdosing."
+    }
+  },
+  {
+    "id": "kopra-2022-mushroom-emergency",
+    "kind": "article",
+    "authors": [
+      "Kopra EI",
+      "Ferris JA",
+      "Winstock AR",
+      "Young AH",
+      "Rucker JJ"
+    ],
+    "title": "Adverse experiences resulting in emergency medical treatment seeking following the use of magic mushrooms",
+    "journal": "J Psychopharmacol",
+    "year": 2022,
+    "volume": "36",
+    "issue": "8",
+    "pages": "965-973",
+    "pmid": "35388724",
+    "pmcid": "PMC9353971",
+    "doi": "10.1177/02698811221084063",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35388724/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Global Drug Survey 2017 (self-selected online sample): of 9233 past-year magic mushroom users, 19 (0.2%) sought emergency treatment, per-event risk 0.06%; younger age predicted risk; mostly anxiety/panic and paranoia; poor mindset, setting and mixing substances cited; all but one back to normal within 24 h."
+    }
+  },
+  {
+    "id": "nahlawi-2025-cardiovascular",
+    "kind": "article",
+    "authors": [
+      "Nahlawi A",
+      "Ptaszek LM",
+      "Ruskin JN"
+    ],
+    "title": "Cardiovascular effects and safety of classic psychedelics",
+    "journal": "Nat Cardiovasc Res",
+    "year": 2025,
+    "volume": "4",
+    "issue": "2",
+    "pages": "131-144",
+    "pmid": "39910289",
+    "doi": "10.1038/s44161-025-00608-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39910289/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Review of cardiovascular effects of classic psychedelics: arrhythmia, valvular and vascular (hypertension, ischaemia) risks; data are sparse, with key gaps including people with cardiovascular disease, drug-drug interactions and repeated or microdosing exposure."
+    }
+  },
+  {
+    "id": "tap-2025-antidepressants",
+    "kind": "article",
+    "authors": [
+      "Tap SC",
+      "Thomas K",
+      "Páleníček T",
+      "Stenbæk DS",
+      "Oliveira-Maia AJ",
+      "van Dalfsen JH",
+      "Schoevers RA"
+    ],
+    "title": "Concomitant use of antidepressants and classic psychedelics: A scoping review",
+    "journal": "J Psychopharmacol",
+    "year": 2025,
+    "volume": "39",
+    "issue": "10",
+    "pages": "1072-1088",
+    "pmid": "40937732",
+    "pmcid": "PMC12572353",
+    "doi": "10.1177/02698811251368360",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40937732/",
+    "evidenceDesign": "scoping-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Scoping review, 18 human studies: concomitant antidepressants and classic psychedelics generally safe and tolerable with no increased serotonin syndrome risk, especially for psilocybin; some studies show attenuation of acute subjective effects, not all; trial protocols often require stopping antidepressants >=2 weeks before; calls for RCTs."
+    }
+  },
+  {
+    "id": "skalski-2026-history",
+    "kind": "article",
+    "authors": [
+      "Skalski P",
+      "Pękacka-Falkowska K",
+      "Pluto-Prądzyńska A",
+      "Owecki MK"
+    ],
+    "title": "Psilocybin in Neuropsychiatric Disorders: Seeking Valuable Evidence in History, Pure Science, Clinical Trials and Real-World Data (RWD)",
+    "journal": "Brain Sci",
+    "year": 2026,
+    "volume": "16",
+    "issue": "4",
+    "pages": "358",
+    "pmid": "42041769",
+    "pmcid": "PMC13115139",
+    "doi": "10.3390/brainsci16040358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42041769/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Full text (Introduction/history): Wasson documented ceremonial mushroom use with Mazatec healer Maria Sabina in Oaxaca; his 1957 Life Magazine article brought wide Western attention; Albert Hofmann isolated psilocybin and psilocin from Psilocybe mexicana in 1958; 1960s surge in research incl. the Harvard Psilocybin Project. Abstract: highly cited trials limited by selection bias, blinding problems, small samples and under-representation of diverse populations."
+    }
+  },
+  {
+    "id": "calin-2025-trials-eu-us",
+    "kind": "article",
+    "authors": [
+      "Calin A",
+      "Burlec AF",
+      "Mircea C",
+      "Macovei I",
+      "Hancianu M",
+      "Corciova A"
+    ],
+    "title": "Evolution and Comparative Analysis of Clinical Trials on Psilocybin in the Treatment of Psychopathologies: Trends in the EU and the US",
+    "journal": "J Clin Med",
+    "year": 2025,
+    "volume": "14",
+    "issue": "18",
+    "pages": "6613",
+    "pmid": "41010814",
+    "pmcid": "PMC12470834",
+    "doi": "10.3390/jcm14186613",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41010814/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Full text: psilocybin used in experimental psychiatric research 1959-1965; US Controlled Substances Act 1971 placed psilocybin in Schedule I; UN 1971 Convention on Psychotropic Substances listed psilocybin and most European countries aligned their laws; FDA granted psilocybin Breakthrough Therapy status for treatment-resistant depression (review states 2019). Also states psilocybin was isolated and synthesised by Albert Hofmann in 1958 at Sandoz, the same researcher who synthesised LSD."
+    }
+  },
+  {
+    "id": "dinis-oliveira-2017-metabolism",
+    "kind": "article",
+    "authors": [
+      "Dinis-Oliveira RJ"
+    ],
+    "title": "Metabolism of psilocybin and psilocin: clinical and forensic toxicological relevance",
+    "journal": "Drug Metab Rev",
+    "year": 2017,
+    "volume": "49",
+    "issue": "1",
+    "pages": "84-91",
+    "pmid": "28074670",
+    "doi": "10.1080/03602532.2016.1278228",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28074670/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Abstract: psilocybin and psilocin act as agonists or partial agonists at 5-HT2A receptors; psilocybin is primarily a prodrug dephosphorylated by alkaline phosphatase to psilocin; psilocin-O-glucuronide is the main urinary metabolite; considerable inter-individual physiological variability."
+    }
+  },
+  {
+    "id": "passie-2002-pharmacology",
+    "kind": "article",
+    "authors": [
+      "Passie T",
+      "Seifert J",
+      "Schneider U",
+      "Emrich HM"
+    ],
+    "title": "The pharmacology of psilocybin",
+    "journal": "Addict Biol",
+    "year": 2002,
+    "volume": "7",
+    "issue": "4",
+    "pages": "357-64",
+    "pmid": "14578010",
+    "doi": "10.1080/1355621021000005937",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14578010/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Abstract: psilocybin (4-phosphoryloxy-N,N-dimethyltryptamine) is the major psychoactive alkaloid of some mushroom species distributed worldwide; used experimentally in medicine in the 1960s."
+    }
+  },
+  {
+    "id": "uk-mda-1971-sch2",
+    "kind": "legislation",
+    "authors": [],
+    "corporateAuthor": "UK Parliament",
+    "title": "Misuse of Drugs Act 1971, c. 38, Schedule 2: Controlled drugs (as amended)",
+    "journal": "legislation.gov.uk",
+    "year": 1971,
+    "url": "https://www.legislation.gov.uk/ukpga/1971/38/schedule/2",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "legal",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "official-page",
+      "supports": "Part I (Class A) lists Psilocin, 'Fungus (of any kind) which contains psilocin or an ester of psilocin' (inserted 18.7.2005 by Drugs Act 2005 s.21), Lysergide and other N-alkyl derivatives of lysergamide, and N,N-Dimethyltryptamine; para 3 covers any ester or ether of a listed substance; para 5 any preparation containing them. Psilocin and the ester provision carry no insertion marker in Part I para 1/3 (original 1971 text); the fungus entry carries F16 (Drugs Act 2005 s.21). Para 5 wording: \"Any preparation or other product containing a substance or product for the time being specified in any of paragraphs 1 to 4 above\"."
+    }
+  },
+  {
+    "id": "uk-mdr-2001-sch1",
+    "kind": "legislation",
+    "authors": [],
+    "corporateAuthor": "UK Government",
+    "title": "The Misuse of Drugs Regulations 2001, SI 2001/3998, Schedule 1 (as amended)",
+    "journal": "legislation.gov.uk",
+    "year": 2001,
+    "url": "https://www.legislation.gov.uk/uksi/2001/3998/schedule/1",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "legal",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "official-page",
+      "supports": "Schedule 1 lists Psilocin, 'Fungus (of any kind) which contains psilocin or an ester of psilocin', Lysergide and other N-alkyl derivatives of lysergamide, and N,N-Dimethyltryptamine."
+    }
+  },
+  {
+    "id": "homeoffice-domestic-licences",
+    "kind": "official-page",
+    "authors": [],
+    "corporateAuthor": "Home Office",
+    "title": "Controlled drugs: domestic licences",
+    "journal": "GOV.UK",
+    "year": 2026,
+    "url": "https://www.gov.uk/guidance/controlled-drugs-domestic-licences",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "guidance",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "official-page",
+      "supports": "Guidance (updated 9 April 2026): a Home Office licence is needed to produce, possess or supply controlled drugs listed in Schedule 1 of the Misuse of Drugs Regulations 2001."
+    }
+  },
+  {
+    "id": "acmd-2023-barriers",
+    "kind": "official-page",
+    "authors": [],
+    "corporateAuthor": "Advisory Council on the Misuse of Drugs",
+    "title": "Consideration of barriers to research part 2: Schedule 1 controlled drugs",
+    "journal": "GOV.UK",
+    "year": 2023,
+    "url": "https://www.gov.uk/government/publications/consideration-of-barriers-to-research-part-2",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "guidance",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "official-page",
+      "supports": "Published 22 Dec 2023: licence costs, DBS checks, safe-storage requirements and site-specific licences reported as barriers (a quoted researcher estimated ~GBP 3000 application/inspection and GBP 1500 a year); recommends exempting university/hospital research, or clinical studies with HRA and MHRA approval, from the Schedule 1 domestic licence and treating them like Schedule 2 drugs."
+    }
+  },
+  {
+    "id": "nct05624268",
+    "kind": "trial-registration",
+    "authors": [],
+    "corporateAuthor": "COMPASS Pathways",
+    "title": "A Phase III, multicentre, randomised, double-blind, placebo-controlled study to investigate the efficacy, safety, and tolerability of COMP360 in participants with treatment-resistant depression",
+    "journal": "ClinicalTrials.gov",
+    "year": 2022,
+    "registryId": "NCT05624268",
+    "url": "https://clinicaltrials.gov/study/NCT05624268",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "registry",
+      "supports": "Registry (last updated 10 Aug 2026): status completed; 258 enrolled; 25 mg COMP360 vs matched placebo; primary outcome MADRS change at week 6; primary completion 28 May 2025; no results posted on the registry when checked."
+    }
+  },
+  {
+    "id": "nct05711940",
+    "kind": "trial-registration",
+    "authors": [],
+    "corporateAuthor": "COMPASS Pathways",
+    "title": "A Phase III, multicentre, randomised, double-blind, controlled study to investigate the efficacy, safety, and tolerability of two administrations of COMP360 in participants with treatment-resistant depression",
+    "journal": "ClinicalTrials.gov",
+    "year": 2023,
+    "registryId": "NCT05711940",
+    "url": "https://clinicaltrials.gov/study/NCT05711940",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "registry",
+      "supports": "Registry (last updated 10 Aug 2026): active, not recruiting; 572 enrolled; 25 mg vs 10 mg vs 1 mg COMP360; primary outcome 25 mg vs 1 mg MADRS change at week 6; no results posted when checked."
+    }
+  },
+  {
+    "id": "nct06308653",
+    "kind": "trial-registration",
+    "authors": [],
+    "corporateAuthor": "Usona Institute",
+    "title": "A Phase 3, randomized, double-blind, multicenter study to evaluate the efficacy, safety, and tolerability of psilocybin in adults with major depressive disorder (MDD)",
+    "journal": "ClinicalTrials.gov",
+    "year": 2024,
+    "registryId": "NCT06308653",
+    "url": "https://clinicaltrials.gov/study/NCT06308653",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "registry",
+      "supports": "Registry (last updated 24 Nov 2026): active, not recruiting; 238 enrolled; single 25 mg vs 5 mg psilocybin vs inactive placebo; primary outcome central-rater MADRS change to day 43; no results posted when checked."
+    }
+  },
+  {
+    "id": "mertens-2026-followup",
+    "kind": "article",
+    "authors": [
+      "Mertens LJ",
+      "Betzler F",
+      "Brand M",
+      "Evens R",
+      "Jungaberle A",
+      "Jungaberle H",
+      "Kärtner L",
+      "Majić T",
+      "Schmitz CN",
+      "Ströhle A",
+      "Scharf D",
+      "Spangemacher M",
+      "Wolff M",
+      "Assadi Z",
+      "Bahri S",
+      "Becher L",
+      "Färber LV",
+      "Harder H",
+      "Kirchen N",
+      "Kulakova E",
+      "Kunz LC",
+      "Meijer A",
+      "Rohrmoser B",
+      "Wellek S",
+      "Berger MM",
+      "Koslowski M",
+      "Gründer G"
+    ],
+    "title": "Long-Term Efficacy of Psilocybin with Adjunct Psychotherapy in Treatment-Resistant Major Depression: 6- and 12-Month Naturalistic Follow-Up of a Phase 2b Trial",
+    "journal": "Psychother Psychosom",
+    "year": 2026,
+    "pages": "1-18",
+    "pmid": "42201843",
+    "pmcid": "PMC13412222",
+    "doi": "10.1159/000552272",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42201843/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Naturalistic 6- and 12-month follow-up of EPISODE phase 2b TRD trial (126/144 attended >=1 follow-up; controlled phase ended at 12 weeks, then other treatments allowed): HAMD17 change from baseline -7.93 at 6 months and -7.74 at 12 months, no significant group differences; restarting antidepressants associated with higher scores."
+    }
+  },
+  {
+    "id": "goodwin-2025-comp004",
+    "kind": "article",
+    "authors": [
+      "Goodwin GM",
+      "Nowakowska A",
+      "Atli M",
+      "Dunlop BW",
+      "Feifel D",
+      "Hellerstein DJ",
+      "Marwood L",
+      "Shabir Z",
+      "Mistry S",
+      "Stansfield SC",
+      "Teoh E",
+      "Tsai J",
+      "Young MB",
+      "Malievskaia E"
+    ],
+    "title": "Results From a Long-Term Observational Follow-Up Study of a Single Dose of Psilocybin for a Treatment-Resistant Episode of Major Depressive Disorder",
+    "journal": "J Clin Psychiatry",
+    "year": 2025,
+    "volume": "86",
+    "issue": "1",
+    "pages": "24m15449",
+    "pmid": "40047545",
+    "doi": "10.4088/JCP.24m15449",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40047545/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "COMP 004, 52-week observational follow-up of COMP 001 (n=58 entered) and COMP 003 (n=8): across all 233 COMP 001 patients, median time to depressive event 92 days (25 mg) vs 83 (10 mg) vs 62 (1 mg); most had a depressive event by week 12 (25 mg 37/75, 10 mg 38/79, 1 mg 44/75). Authors call for larger long-term studies."
+    }
+  },
+  {
+    "id": "prochazkova-2026-microdosing",
+    "kind": "article",
+    "authors": [
+      "Prochazkova L",
+      "Marschall J",
+      "Lippelt DP",
+      "Schon NR",
+      "Kuchař M",
+      "Hommel B"
+    ],
+    "title": "Cognitive and subjective effects of psilocybin microdosing: Results from two double-blind placebo-controlled longitudinal trials",
+    "journal": "Neuropharmacology",
+    "year": 2026,
+    "volume": "283",
+    "pages": "110722",
+    "pmid": "41110634",
+    "doi": "10.1016/j.neuropharm.2025.110722",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41110634/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Two double-blind placebo-controlled longitudinal trials of microdosing psilocybin truffles in semi-naturalistic settings: no significant effect on behavioural or subjective measures vs placebo after correction for multiple comparisons; negative bodily feelings more common on active; participants stayed effectively blinded."
+    }
+  },
+  {
+    "id": "aaronson-2024-bipolar2",
+    "kind": "article",
+    "authors": [
+      "Aaronson ST",
+      "van der Vaart A",
+      "Miller T",
+      "LaPratt J",
+      "Swartz K",
+      "Shoultz A",
+      "Lauterbach M",
+      "Sackeim HA",
+      "Suppes T"
+    ],
+    "title": "Single-Dose Synthetic Psilocybin With Psychotherapy for Treatment-Resistant Bipolar Type II Major Depressive Episodes: A Nonrandomized Open-Label Trial",
+    "journal": "JAMA Psychiatry",
+    "year": 2024,
+    "volume": "81",
+    "issue": "6",
+    "pages": "555-562",
+    "pmid": "38055270",
+    "pmcid": "PMC10701666",
+    "doi": "10.1001/jamapsychiatry.2023.4685",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38055270/",
+    "evidenceDesign": "non-randomised-trial",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Open-label nonrandomised trial, bipolar II depression, 15 participants, single 25 mg with psychotherapy, psychotropics stopped >=2 weeks before: MADRS change -24.0 at week 3; 12 met response and remission at end point; YMRS (mania) and C-SSRS scores did not change significantly. No control group."
+    }
+  },
+  {
+    "id": "carhart-harris-2016-trd",
+    "kind": "article",
+    "authors": [
+      "Carhart-Harris RL",
+      "Bolstridge M",
+      "Rucker J",
+      "Day CM",
+      "Erritzoe D",
+      "Kaelen M",
+      "Bloomfield M",
+      "Rickard JA",
+      "Forbes B",
+      "Feilding A",
+      "Taylor D",
+      "Pilling S",
+      "Curran VH",
+      "Nutt DJ"
+    ],
+    "title": "Psilocybin with psychological support for treatment-resistant depression: an open-label feasibility study",
+    "journal": "Lancet Psychiatry",
+    "year": 2016,
+    "volume": "3",
+    "issue": "7",
+    "pages": "619-27",
+    "pmid": "27210031",
+    "doi": "10.1016/S2215-0366(16)30065-7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27210031/",
+    "evidenceDesign": "non-randomised-trial",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Open-label feasibility trial, no control group, 12 patients with TRD, 10 mg then 25 mg 7 days apart with psychological support: effects detectable 30-60 min after dosing, peaked 2-3 h, negligible by at least 6 h; transient anxiety at onset in all, transient confusion in 9, nausea 4, headache 4; no serious AEs; QIDS reduced vs baseline at 1 week and 3 months. MRC funded. ISRCTN14426797."
+    }
+  },
+  {
+    "id": "thomann-2024-psilocin-metabolism",
+    "kind": "article",
+    "authors": [
+      "Thomann J",
+      "Kolaczynska KE",
+      "Stoeckmann OV",
+      "Rudin D",
+      "Vizeli P",
+      "Hoener MC",
+      "Pryce CR",
+      "Vollenweider FX",
+      "Liechti ME",
+      "Duthaler U"
+    ],
+    "title": "In vitro and in vivo metabolism of psilocybin's active metabolite psilocin",
+    "journal": "Front Pharmacol",
+    "year": 2024,
+    "volume": "15",
+    "pages": "1391689",
+    "pmid": "38741590",
+    "pmcid": "PMC11089204",
+    "doi": "10.3389/fphar.2024.1391689",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38741590/",
+    "evidenceDesign": "preclinical",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "In vitro (human liver microsomes, recombinant enzymes) and mouse/human plasma: psilocin is mainly glucuronidated or converted to 4-HIAA; MAO-A, CYP2D6 and CYP3A4 involved; recombinant CYP2D6 metabolised nearly 100% and CYP3A4 40% of psilocin in vitro; 4-HIAA and 4-HTP showed no relevant 5-HT receptor interactions; CYP2D6 genotype did not influence psilocin plasma concentrations in the study population."
+    }
+  },
+  {
+    "id": "bergh-2026-psilocin-glucuronide",
+    "kind": "article",
+    "authors": [
+      "Bergh MS",
+      "Bogen IL",
+      "Vevelstad M",
+      "Øiestad ÅML"
+    ],
+    "title": "Psilocin glucuronide in whole blood: a stable and useful biomarker of psilocybin intake",
+    "journal": "J Anal Toxicol",
+    "year": 2026,
+    "volume": "50",
+    "issue": "4",
+    "pages": "bkag015",
+    "pmid": "41723823",
+    "pmcid": "PMC13197576",
+    "doi": "10.1093/jat/bkag015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41723823/",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Analytical/forensic study: psilocybin and psilocin are unstable in blood; psilocin degraded 46-66% at room temperature in one day; psilocin glucuronide stable for 14 days at room temperature and >=1 year frozen, making it a reliable biomarker of psilocybin intake."
+    }
+  },
+  {
+    "id": "kometer-2012-emotion",
+    "kind": "article",
+    "authors": [
+      "Kometer M",
+      "Schmidt A",
+      "Bachmann R",
+      "Studerus E",
+      "Seifritz E",
+      "Vollenweider FX"
+    ],
+    "title": "Psilocybin biases facial recognition, goal-directed behavior, and mood state toward positive relative to negative emotions through different serotonergic subreceptors",
+    "journal": "Biol Psychiatry",
+    "year": 2012,
+    "volume": "72",
+    "issue": "11",
+    "pages": "898-906",
+    "pmid": "22578254",
+    "doi": "10.1016/j.biopsych.2012.04.005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22578254/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind study, 17 healthy subjects: psilocybin 215 ug/kg enhanced positive mood and reduced recognition of negative facial expressions; ketanserin blocked mood enhancement and the reduced negative-face recognition. Background states 5-HT1A and 5-HT2A receptors predominantly mediate psilocybin's subjective and behavioural effects."
+    }
+  },
+  {
+    "id": "holze-2024-lsd-pk",
+    "kind": "article",
+    "authors": [
+      "Holze F",
+      "Erne L",
+      "Duthaler U",
+      "Liechti ME"
+    ],
+    "title": "Pharmacokinetics, pharmacodynamics and urinary recovery of oral lysergic acid diethylamide administration in healthy participants",
+    "journal": "Br J Clin Pharmacol",
+    "year": 2024,
+    "volume": "90",
+    "issue": "1",
+    "pages": "200-208",
+    "pmid": "37596682",
+    "doi": "10.1111/bcp.15887",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37596682/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "28 healthy participants, oral LSD 85 and 170 ug: Cmax 1.8 and 3.4 ng/mL, reached after 1.7 h on average; elimination half-life 3.7 and 4.0 h; 1% excreted unchanged in urine in 24 h, 16% as 2-oxo-3-hydroxy-LSD; effects lasted 9.3 and 11 h; dose-proportional PK, first-order elimination, extensive metabolism."
+    }
+  },
+  {
+    "id": "vizeli-2021-cyp2d6",
+    "kind": "article",
+    "authors": [
+      "Vizeli P",
+      "Straumann I",
+      "Holze F",
+      "Schmid Y",
+      "Dolder PC",
+      "Liechti ME"
+    ],
+    "title": "Genetic influence of CYP2D6 on pharmacokinetics and acute subjective effects of LSD in a pooled analysis",
+    "journal": "Sci Rep",
+    "year": 2021,
+    "volume": "11",
+    "issue": "1",
+    "pages": "10851",
+    "pmid": "34035391",
+    "pmcid": "PMC8149637",
+    "doi": "10.1038/s41598-021-90343-y",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34035391/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Pooled analysis of 81 healthy subjects from four phase 1 RCTs: CYP2D6 poor metabolisers had longer LSD half-lives, ~75% higher LSD and 2-oxo-3-hydroxy-LSD AUC, stronger and longer subjective effects; other CYPs (1A2, 2C9, 2C19, 2B6) had no effect."
+    }
+  },
+  {
+    "id": "luethi-2019-lsd-cyp",
+    "kind": "article",
+    "authors": [
+      "Luethi D",
+      "Hoener MC",
+      "Krähenbühl S",
+      "Liechti ME",
+      "Duthaler U"
+    ],
+    "title": "Cytochrome P450 enzymes contribute to the metabolism of LSD to nor-LSD and 2-oxo-3-hydroxy-LSD: Implications for clinical LSD use",
+    "journal": "Biochem Pharmacol",
+    "year": 2019,
+    "volume": "164",
+    "pages": "129-138",
+    "pmid": "30981875",
+    "doi": "10.1016/j.bcp.2019.04.013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30981875/",
+    "evidenceDesign": "preclinical",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "In vitro (human liver microsomes, recombinant CYPs): CYP2D6, 2E1 and 3A4 contributed to nor-LSD; CYP1A2, 2C9, 2E1 and 3A4 to 2-oxo-3-hydroxy-LSD; rifampicin induction increased metabolite formation."
+    }
+  },
+  {
+    "id": "becker-2023-ketanserin-rescue",
+    "kind": "article",
+    "authors": [
+      "Becker AM",
+      "Klaiber A",
+      "Holze F",
+      "Istampoulouoglou I",
+      "Duthaler U",
+      "Varghese N",
+      "Eckert A",
+      "Liechti ME"
+    ],
+    "title": "Ketanserin Reverses the Acute Response to LSD in a Randomized, Double-Blind, Placebo-Controlled, Crossover Study in Healthy Participants",
+    "journal": "Int J Neuropsychopharmacol",
+    "year": 2023,
+    "volume": "26",
+    "issue": "2",
+    "pages": "97-106",
+    "pmid": "36342343",
+    "pmcid": "PMC9926053",
+    "doi": "10.1093/ijnp/pyac075",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36342343/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind crossover RCT, 24 healthy participants, two 14-hour sessions, LSD 100 ug then ketanserin 40 mg or placebo 1 h later: ketanserin shortened subjective effects from 8.5 to 3.5 h, reversed visual alterations and ego dissolution, reduced cardiovascular effects and mydriasis, did not alter LSD PK. NCT04558294."
+    }
+  },
+  {
+    "id": "holze-2021-lsd-dose-response",
+    "kind": "article",
+    "authors": [
+      "Holze F",
+      "Vizeli P",
+      "Ley L",
+      "Müller F",
+      "Dolder P",
+      "Stocker M",
+      "Duthaler U",
+      "Varghese N",
+      "Eckert A",
+      "Borgwardt S",
+      "Liechti ME"
+    ],
+    "title": "Acute dose-dependent effects of lysergic acid diethylamide in a double-blind placebo-controlled study in healthy subjects",
+    "journal": "Neuropsychopharmacology",
+    "year": 2021,
+    "volume": "46",
+    "issue": "3",
+    "pages": "537-544",
+    "pmid": "33059356",
+    "pmcid": "PMC8027607",
+    "doi": "10.1038/s41386-020-00883-6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33059356/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind crossover RCT, 16 healthy subjects, LSD 25-200 ug and 200 ug after ketanserin: dose-proportional PK; subjective effects from 25 ug; ceiling for good effects at 100 ug; 200 ug gave more ego dissolution and significant anxiety; duration 6.7 to 11 h; moderate BP and HR rise; ketanserin prevented response to 200 ug."
+    }
+  },
+  {
+    "id": "wacker-2017-lsd-structure",
+    "kind": "article",
+    "authors": [
+      "Wacker D",
+      "Wang S",
+      "McCorvy JD",
+      "Betz RM",
+      "Venkatakrishnan AJ",
+      "Levit A",
+      "Lansu K",
+      "Schools ZL",
+      "Che T",
+      "Nichols DE",
+      "Shoichet BK",
+      "Dror RO",
+      "Roth BL"
+    ],
+    "title": "Crystal Structure of an LSD-Bound Human Serotonin Receptor",
+    "journal": "Cell",
+    "year": 2017,
+    "volume": "168",
+    "issue": "3",
+    "pages": "377-389.e12",
+    "pmid": "28129538",
+    "pmcid": "PMC5289311",
+    "doi": "10.1016/j.cell.2016.12.033",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28129538/",
+    "evidenceDesign": "preclinical",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Full text: crystal structure of LSD bound to human 5-HT2B receptor; LSD is a semi-synthetic ergoline; diethylamide essential for potency; LSD dissociates very slowly from 5-HT2B and 5-HT2A (residence time ~46 min at 37 C); extracellular loop 2 forms a 'lid' over the binding pocket; mutation reducing the lid shortened residence time ~10-fold and reduced beta-arrestin2 recruitment."
+    }
+  },
+  {
+    "id": "becker-2025-paroxetine-lsd",
+    "kind": "article",
+    "authors": [
+      "Becker AM",
+      "Humbert-Droz M",
+      "Mueller L",
+      "Jelušić A",
+      "Tolev A",
+      "Straumann I",
+      "Avedisian I",
+      "Erne L",
+      "Thomann J",
+      "Luethi D",
+      "Grünblatt E",
+      "Meyer Zu Schwabedissen H",
+      "Liechti ME"
+    ],
+    "title": "Acute Effects and Pharmacokinetics of LSD after Paroxetine or Placebo Pre-Administration in a Randomized, Double-Blind, Cross-Over Phase I Trial",
+    "journal": "Clin Pharmacol Ther",
+    "year": 2025,
+    "volume": "117",
+    "issue": "6",
+    "pages": "1784-1792",
+    "pmid": "40022427",
+    "pmcid": "PMC12087691",
+    "doi": "10.1002/cpt.3618",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40022427/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind crossover phase 1, 23 healthy participants, LSD 100 ug after 6 weeks paroxetine or placebo: paroxetine did not change pleasant effects but reduced bad drug effect, anxiety, nausea; no change in autonomic effects or QTc; LSD Cmax and AUC 1.4 and 1.5-fold higher (CYP2D6 inhibition)."
+    }
+  },
+  {
+    "id": "robison-2025-mm120-gad",
+    "kind": "article",
+    "authors": [
+      "Robison R",
+      "Barrow R",
+      "Conant C",
+      "Foster E",
+      "Freedman JM",
+      "Jacobsen PL",
+      "Jemison J",
+      "Karas SM",
+      "Karlin DR",
+      "Solomon TM",
+      "Halperin Wernli M",
+      "Fava M"
+    ],
+    "title": "Single Treatment With MM120 (Lysergide) in Generalized Anxiety Disorder: A Randomized Clinical Trial",
+    "journal": "JAMA",
+    "year": 2025,
+    "volume": "334",
+    "issue": "15",
+    "pages": "1358-1372",
+    "pmid": "40906494",
+    "pmcid": "PMC12412041",
+    "doi": "10.1001/jama.2025.13481",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40906494/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Phase 2b double-blind RCT, 198 adults with GAD, 22 US sites, single dose MM120 25/50/100/200 ug or placebo: HAM-A at 4 weeks significantly lower with 100 ug (-5.0, 95% CI -9.6 to -0.4) and 200 ug (-6.0, -9.8 to -2.0), not 25 or 50 ug; visual perceptual changes 92.5% (100 ug), 100% (200 ug) vs 10.3% placebo; nausea 40/60% vs 7.7%. Full text: funded by MindMed, which had a role in design, analysis, interpretation and the decision to publish; several authors are employees/shareholders. NCT05407064."
+    }
+  },
+  {
+    "id": "krebs-2012-lsd-alcohol",
+    "kind": "article",
+    "authors": [
+      "Krebs TS",
+      "Johansen PØ"
+    ],
+    "title": "Lysergic acid diethylamide (LSD) for alcoholism: meta-analysis of randomized controlled trials",
+    "journal": "J Psychopharmacol",
+    "year": 2012,
+    "volume": "26",
+    "issue": "7",
+    "pages": "994-1002",
+    "pmid": "22406913",
+    "doi": "10.1177/0269881112439253",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22406913/",
+    "evidenceDesign": "meta-analysis",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Meta-analysis of 6 RCTs (536 participants) of single-dose LSD for alcoholism: beneficial effect on alcohol misuse, OR 1.96 (95% CI 1.36-2.84), I2=0%."
+    }
+  },
+  {
+    "id": "muller-2025-lsd-mdd",
+    "kind": "article",
+    "authors": [
+      "Müller F",
+      "Zaczek H",
+      "Becker AM",
+      "Ley L",
+      "Borgwardt S",
+      "Santos de Jesus J",
+      "Loh N",
+      "Kohut J",
+      "Auernig M",
+      "Boehlke C",
+      "Liechti ME"
+    ],
+    "title": "Efficacy and safety of low- versus high-dose-LSD-assisted therapy in patients with major depression: A randomized trial",
+    "journal": "Med",
+    "year": 2025,
+    "volume": "6",
+    "issue": "9",
+    "pages": "100725",
+    "pmid": "40482648",
+    "doi": "10.1016/j.medj.2025.100725",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40482648/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind RCT, 61 patients with moderate-severe MDD, two sessions of 100+200 ug vs 25+25 ug LSD with supportive psychotherapy: IDS-SR difference -7.9 (95% CI -16.0 to 0.3, p=0.059); IDS-C difference -9.2 (p=0.023) but not significant after adjusting for baseline (p=0.086); exploratory; adverse events comparable. Funded by Gertrud Thalmann Fund. NCT03866252."
+    }
+  },
+  {
+    "id": "chiorean-2026-lsd-depression-meta",
+    "kind": "article",
+    "authors": [
+      "Chiorean A",
+      "Kim HK",
+      "Lustig A",
+      "Husain MI"
+    ],
+    "title": "Efficacy, safety, and tolerability of lysergic acid diethylamide for the treatment of depressive symptoms: A meta-analysis and systematic review",
+    "journal": "J Psychopharmacol",
+    "year": 2026,
+    "pages": "2698811261488460",
+    "pmid": "42960975",
+    "doi": "10.1177/02698811261488460",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42960975/",
+    "evidenceDesign": "meta-analysis",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "SR/MA of 5 RCTs (N=227) to Dec 2025: LSD reduced depression symptoms vs comparator, SMD -0.69 (95% CI -0.96 to -0.42); 3 of 5 studies low risk of bias; serious adverse events included 3 hospitalisations and 1 acute anxiety/delusions; limited by small sample size. PROSPERO CRD420251063539."
+    }
+  },
+  {
+    "id": "fernandes-2025-lsd-sr",
+    "kind": "article",
+    "authors": [
+      "Fernandes-Nascimento MH",
+      "Weber P",
+      "Negrão AB"
+    ],
+    "title": "Efficacy and Safety of LSD in the treatment of mental and substance use disorders: A systematic review of randomized controlled trials",
+    "journal": "Psychiatry Res",
+    "year": 2025,
+    "volume": "351",
+    "pages": "116622",
+    "pmid": "40669303",
+    "doi": "10.1016/j.psychres.2025.116622",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40669303/",
+    "evidenceDesign": "meta-analysis",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "SR/MA of 11 double-blind RCTs (682 participants; substance use, anxiety, depression): small significant effect for substance use disorders (SMD 0.19, 0.06-0.32, I2 0%); 45% of studies did not report adverse events; most trials from the 1960s-70s, only three recent; GRADE used; calls for high-quality contemporary research."
+    }
+  },
+  {
+    "id": "daldegan-2026-lsd-microdose-open",
+    "kind": "article",
+    "authors": [
+      "Daldegan-Bueno D",
+      "Donegan CJ",
+      "Sumner R",
+      "Forsyth A",
+      "Evans W",
+      "Alshakhouri M",
+      "Reynolds L",
+      "Ponton R",
+      "Smith T",
+      "Roop P",
+      "Hoeh N",
+      "Allen N",
+      "Sundram F",
+      "Menkes D",
+      "Muthukumaraswamy S"
+    ],
+    "title": "LSD microdosing in major depressive disorder: results from an open-label trial",
+    "journal": "Neuropharmacology",
+    "year": 2026,
+    "volume": "283",
+    "pages": "110762",
+    "pmid": "41202873",
+    "doi": "10.1016/j.neuropharm.2025.110762",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41202873/",
+    "evidenceDesign": "non-randomised-trial",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Open-label phase 2a, 19 participants with MDD (15 on antidepressants), 16 microdoses of LSD (6-20 ug) over 8 weeks: no serious adverse events, no echocardiographic changes; MADRS fell 59.5%, sustained 6 months; limited by open-label design and small sample. ANZCTR ACTRN12623000486628."
+    }
+  },
+  {
+    "id": "carhart-harris-2016-lsd-imaging",
+    "kind": "article",
+    "authors": [
+      "Carhart-Harris RL",
+      "Muthukumaraswamy S",
+      "Roseman L",
+      "Kaelen M",
+      "Droog W",
+      "Murphy K",
+      "Tagliazucchi E",
+      "Schenberg EE",
+      "Nest T",
+      "Orban C",
+      "Leech R",
+      "Williams LT",
+      "Williams TM",
+      "Bolstridge M",
+      "Sessa B",
+      "McGonigle J",
+      "Sereno MI",
+      "Nichols D",
+      "Hellyer PJ",
+      "Hobden P",
+      "Evans J",
+      "Singh KD",
+      "Wise RG",
+      "Curran HV",
+      "Feilding A",
+      "Nutt DJ"
+    ],
+    "title": "Neural correlates of the LSD experience revealed by multimodal neuroimaging",
+    "journal": "Proc Natl Acad Sci U S A",
+    "year": 2016,
+    "volume": "113",
+    "issue": "17",
+    "pages": "4853-8",
+    "pmid": "27071089",
+    "pmcid": "PMC4855588",
+    "doi": "10.1073/pnas.1518377113",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27071089/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Healthy volunteers, ASL, BOLD and MEG after LSD: increased visual cortex blood flow, decreased alpha power and expanded V1 connectivity correlated with visual hallucinations; decreased parahippocampus-retrosplenial cortex connectivity correlated with ego dissolution and altered meaning."
+    }
+  },
+  {
+    "id": "holze-2023-lsd-anxiety",
+    "kind": "article",
+    "authors": [
+      "Holze F",
+      "Gasser P",
+      "Müller F",
+      "Dolder PC",
+      "Liechti ME"
+    ],
+    "title": "Lysergic Acid Diethylamide-Assisted Therapy in Patients With Anxiety With and Without a Life-Threatening Illness: A Randomized, Double-Blind, Placebo-Controlled Phase II Study",
+    "journal": "Biol Psychiatry",
+    "year": 2023,
+    "volume": "93",
+    "issue": "3",
+    "pages": "215-223",
+    "pmid": "36266118",
+    "doi": "10.1016/j.biopsych.2022.08.025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36266118/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Two-centre double-blind placebo-controlled crossover phase 2, 42 patients with anxiety with or without life-threatening illness, two sessions of 200 ug LSD: STAI-Global reduced at 16 weeks (difference -16.2, 95% CI -27.8 to -4.5, d=-1.18); HAM-D21 -7.0; BDI -6.1; first-period between-subject analysis due to carryover; 19% transient mild acute effects; one serious adverse event (acute transient anxiety)."
+    }
+  },
+  {
+    "id": "gasser-2014-lsd-anxiety",
+    "kind": "article",
+    "authors": [
+      "Gasser P",
+      "Holstein D",
+      "Michel Y",
+      "Doblin R",
+      "Yazar-Klosinski B",
+      "Passie T",
+      "Brenneisen R"
+    ],
+    "title": "Safety and efficacy of lysergic acid diethylamide-assisted psychotherapy for anxiety associated with life-threatening diseases",
+    "journal": "J Nerv Ment Dis",
+    "year": 2014,
+    "volume": "202",
+    "issue": "7",
+    "pages": "513-20",
+    "pmid": "24594678",
+    "pmcid": "PMC4086777",
+    "doi": "10.1097/NMD.0000000000000113",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24594678/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Double-blind RCT pilot, 12 patients with anxiety associated with life-threatening disease, 200 ug vs 20 ug active placebo: STAI state anxiety reduced at 2 months (p=0.021, ES 1.2), sustained to 12 months; no lasting adverse effects. Full text (intro): LSD is semisynthetic, first synthesised 1938 by Albert Hofmann at Sandoz in Basel; psychoactive effects discovered 1943; distributed by Sandoz as Delysid for psychiatric research; LSD-assisted psychotherapy explored for alcoholism, neurosis and psychosomatic disorders; research halted when LSD was made illegal in the United States in 1966. Full text: first controlled study of LSD-assisted psychotherapy in more than 40 years; excluded current alcohol/drug dependence, primary psychotic, bipolar I or dissociative disorders, neurocognitive impairment, pregnancy or nursing."
+    }
+  },
+  {
+    "id": "holze-2022-lsd-safety",
+    "kind": "article",
+    "authors": [
+      "Holze F",
+      "Caluori TV",
+      "Vizeli P",
+      "Liechti ME"
+    ],
+    "title": "Safety pharmacology of acute LSD administration in healthy subjects",
+    "journal": "Psychopharmacology (Berl)",
+    "year": 2022,
+    "volume": "239",
+    "issue": "6",
+    "pages": "1893-1905",
+    "pmid": "34515824",
+    "pmcid": "PMC9166834",
+    "doi": "10.1007/s00213-021-05978-6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34515824/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Pooled analysis of 4 double-blind crossover RCTs: 83 healthy subjects, 131 LSD doses (25-200 ug): >50% bad drug effects in 0, 9, 27, 31%; peak HR >100 in 0, 6, 20, 25%; temperature >38 C in 0-34%; no systolic BP >180; liver and kidney unchanged; six subjects reported transient flashbacks. Full text: all studies conducted at University Hospital Basel; 83 psychiatrically screened healthy participants."
+    }
+  },
+  {
+    "id": "passie-2008-lsd-pharmacology",
+    "kind": "article",
+    "authors": [
+      "Passie T",
+      "Halpern JH",
+      "Stichtenoth DO",
+      "Emrich HM",
+      "Hintzen A"
+    ],
+    "title": "The pharmacology of lysergic acid diethylamide: a review",
+    "journal": "CNS Neurosci Ther",
+    "year": 2008,
+    "volume": "14",
+    "issue": "4",
+    "pages": "295-314",
+    "pmid": "19040555",
+    "pmcid": "PMC6494066",
+    "doi": "10.1111/j.1755-5949.2008.00059.x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19040555/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Abstract: LSD synthesised 1938, psychoactive effects discovered 1943; used in 1950s-60s psychiatric research ('experimental psychosis', psycholytic and psychedelic therapy); from mid-1960s illegal with widespread use; nearly 10,000 scientific papers; physiologically well tolerated, psychological reactions controllable in supervised settings but complications may result from uncontrolled use."
+    }
+  },
+  {
+    "id": "haden-2020-lsd-overdose",
+    "kind": "article",
+    "authors": [
+      "Haden M",
+      "Woods B"
+    ],
+    "title": "LSD Overdoses: Three Case Reports",
+    "journal": "J Stud Alcohol Drugs",
+    "year": 2020,
+    "volume": "81",
+    "issue": "1",
+    "pages": "115-118",
+    "pmid": "32048609",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32048609/",
+    "evidenceDesign": "case-report",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Three case reports of accidental LSD overdose, including intranasal ingestion of 550 times a usual recreational dose, which was not fatal."
+    }
+  },
+  {
+    "id": "polito-2024-microdosing-placebo",
+    "kind": "article",
+    "authors": [
+      "Polito V",
+      "Liknaitzky P"
+    ],
+    "title": "Is microdosing a placebo? A rapid review of low-dose LSD and psilocybin research",
+    "journal": "J Psychopharmacol",
+    "year": 2024,
+    "volume": "38",
+    "issue": "8",
+    "pages": "701-711",
+    "pmid": "38877715",
+    "pmcid": "PMC11311906",
+    "doi": "10.1177/02698811241254831",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38877715/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Rapid review of 19 placebo-controlled LSD/psilocybin microdosing studies: microdosing changed neurobiology, physiology, subjective experience, affect and cognition vs placebo; studies small, few doses, non-clinical populations, susceptible to selection bias; concludes it is not yet possible to determine whether microdosing is a placebo."
+    }
+  },
+  {
+    "id": "smith-2014-lsd-history",
+    "kind": "article",
+    "authors": [
+      "Smith DE",
+      "Raswyck GE",
+      "Davidson LD"
+    ],
+    "title": "From Hofmann to the Haight Ashbury, and into the future: the past and potential of lysergic acid diethlyamide",
+    "journal": "J Psychoactive Drugs",
+    "year": 2014,
+    "volume": "46",
+    "issue": "1",
+    "pages": "3-10",
+    "pmid": "24830180",
+    "doi": "10.1080/02791072.2014.873684",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24830180/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Abstract: psychedelic properties of LSD discovered 1943; explored by psychiatric researchers, military/intelligence agencies and the public; research halted by Schedule I placement in the early 1970s; US Army and CIA dropped research finding it unreliable."
+    }
+  },
+  {
+    "id": "nct05200936",
+    "kind": "trial-registration",
+    "authors": [],
+    "corporateAuthor": "Definium Therapeutics US, Inc.",
+    "title": "Safety and efficacy of low dose MM120 for ADHD proof of concept trial",
+    "journal": "ClinicalTrials.gov",
+    "year": 2022,
+    "registryId": "NCT05200936",
+    "url": "https://clinicaltrials.gov/study/NCT05200936",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "registry",
+      "supports": "Registry with posted results (last updated 27 Feb 2026): randomised, triple-masked, placebo-controlled; 53 enrolled; 20 ug MM120 or placebo orally twice weekly for 6 weeks; primary outcome AISRS change at 6 weeks: MM120 37.4 to 29.6, placebo 37.3 to 29.0 (23 per arm analysed); one-sided p=0.7145."
+    }
+  },
+  {
+    "id": "nct06741228",
+    "kind": "trial-registration",
+    "authors": [],
+    "corporateAuthor": "Definium Therapeutics US, Inc.",
+    "title": "A phase 3, multicenter, randomized, double-blind, placebo-controlled, 12-week study (Part A) with a 40-week open-label extension (Part B) evaluating the efficacy and safety of oral DT120 compared to placebo in the treatment of adults with generalized anxiety disorder - Voyage",
+    "journal": "ClinicalTrials.gov",
+    "year": 2024,
+    "registryId": "NCT06741228",
+    "url": "https://clinicaltrials.gov/study/NCT06741228",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "registry",
+      "supports": "Registry (last updated 25 Sep 2026): phase 3, triple-masked; 214 enrolled; 100 ug DT120 vs placebo; primary outcome HAM-A change at week 12; status active, not recruiting; primary completion 15 Jul 2026; no results posted."
+    }
+  },
+  {
+    "id": "nct06809595",
+    "kind": "trial-registration",
+    "authors": [],
+    "corporateAuthor": "Definium Therapeutics US, Inc.",
+    "title": "A phase 3, multicenter, randomized, double-blind, placebo-controlled, 12-week study (Part A) with a 40 week open-label extension (Part B) evaluating the efficacy and safety of oral MM120 compared to placebo in the treatment of adults with generalized anxiety disorder - Panorama",
+    "journal": "ClinicalTrials.gov",
+    "year": 2025,
+    "registryId": "NCT06809595",
+    "url": "https://clinicaltrials.gov/study/NCT06809595",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "registry",
+      "supports": "Registry (last updated 4 Sep 2026): phase 3, triple-masked; 245 enrolled; 50 or 100 ug DT120 vs placebo; primary outcome HAM-A change at week 12; status active, not recruiting; primary completion 13 Aug 2026; no results posted."
+    }
+  },
+  {
+    "id": "nct06941844",
+    "kind": "trial-registration",
+    "authors": [],
+    "corporateAuthor": "Definium Therapeutics US, Inc.",
+    "title": "A phase 3 multicenter, randomized, double-blind, placebo-controlled, 12-week study (Part A) with a 40-week open-label extension (Part B) evaluating the efficacy and safety of oral DT120 compared to placebo in the treatment of adults with major depressive disorder - Emerge",
+    "journal": "ClinicalTrials.gov",
+    "year": 2025,
+    "registryId": "NCT06941844",
+    "url": "https://clinicaltrials.gov/study/NCT06941844",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "registry",
+      "supports": "Registry (last updated 28 Aug 2026): phase 3, triple-masked; 149 enrolled; 100 ug DT120 vs placebo; primary outcome MADRS change at week 6; status active, not recruiting; primary completion 20 May 2026; no results posted."
+    }
+  },
+  {
+    "id": "egger-2024-dmt-maoi",
+    "kind": "article",
+    "authors": [
+      "Egger K",
+      "Aicher HD",
+      "Cumming P",
+      "Scheidegger M"
+    ],
+    "title": "Neurobiological research on N,N-dimethyltryptamine (DMT) and its potentiation by monoamine oxidase (MAO) inhibition: from ayahuasca to synthetic combinations of DMT and MAO inhibitors",
+    "journal": "Cell Mol Life Sci",
+    "year": 2024,
+    "volume": "81",
+    "issue": "1",
+    "pages": "395",
+    "pmid": "39254764",
+    "pmcid": "PMC11387584",
+    "doi": "10.1007/s00018-024-05353-6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39254764/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Full text: DMT nearly inactive orally due to first-pass MAO-A metabolism; beta-carbolines in ayahuasca (from Banisteriopsis caapi) block MAO-A in gut and other organs, increasing bioavailability and duration; DMT often from Psychotria viridis leaves; synthetic versions called 'pharmahuasca'; DMT presumably acts via 5-HT1A/2A/2C agonism plus other receptors (sigma-1 proposed, low affinity); Stephen Szara first studied psychological effects in the 1950s by self-administering intramuscularly; pineal DMT quantity seems insufficient to evoke near-death/mystical experiences; serotonin syndrome described as potentially fatal; observational studies have not raised major safety concerns for ayahuasca users taking SSRIs; rats died with serotonin-syndrome signs at 30-50x human doses; tyramine-rich foods might conceivably increase risk; LSD is an ergoline whereas DMT and 5-MeO-DMT resemble serotonin structurally."
+    }
+  },
+  {
+    "id": "vanderheijden-2025-dmt-pk-sr",
+    "kind": "article",
+    "authors": [
+      "van der Heijden KV",
+      "Otto ME",
+      "Schoones JW",
+      "van Esdonk MJ",
+      "Borghans LGJM",
+      "van Hasselt JGC",
+      "van Gerven JMA",
+      "Jacobs G"
+    ],
+    "title": "Clinical Pharmacokinetics of N,N-Dimethyltryptamine (DMT): A Systematic Review and Post-hoc Analysis",
+    "journal": "Clin Pharmacokinet",
+    "year": 2025,
+    "volume": "64",
+    "issue": "2",
+    "pages": "215-227",
+    "pmid": "39838235",
+    "pmcid": "PMC11782443",
+    "doi": "10.1007/s40262-024-01450-8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39838235/",
+    "evidenceDesign": "systematic-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "SR of human DMT PK, 13 publications/8 datasets, almost all IV: biphasic elimination, high terminal volume of distribution (123-1084 L), half-life 4.8-19.0 min, clearance 8.1-46.8 L/min; rapidly metabolised to indole-3-acetic acid; PK characterised only to a limited extent with high variability."
+    }
+  },
+  {
+    "id": "strassman-1994-dmt-i",
+    "kind": "article",
+    "authors": [
+      "Strassman RJ",
+      "Qualls CR"
+    ],
+    "title": "Dose-response study of N,N-dimethyltryptamine in humans. I. Neuroendocrine, autonomic, and cardiovascular effects",
+    "journal": "Arch Gen Psychiatry",
+    "year": 1994,
+    "volume": "51",
+    "issue": "2",
+    "pages": "85-97",
+    "pmid": "8297216",
+    "doi": "10.1001/archpsyc.1994.03950020009001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8297216/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind saline-controlled RCT, 11 experienced hallucinogen users, IV DMT 0.05-0.4 mg/kg: peak blood levels and subjective effects within 2 minutes, negligible at 30 minutes; dose-dependent rises in blood pressure, heart rate, pupil diameter, temperature, beta-endorphin, ACTH, cortisol, prolactin; hallucinogenic at 0.2 mg/kg and above."
+    }
+  },
+  {
+    "id": "strassman-1994-dmt-ii",
+    "kind": "article",
+    "authors": [
+      "Strassman RJ",
+      "Qualls CR",
+      "Uhlenhuth EH",
+      "Kellner R"
+    ],
+    "title": "Dose-response study of N,N-dimethyltryptamine in humans. II. Subjective effects and preliminary results of a new rating scale",
+    "journal": "Arch Gen Psychiatry",
+    "year": 1994,
+    "volume": "51",
+    "issue": "2",
+    "pages": "98-108",
+    "pmid": "8297217",
+    "doi": "10.1001/archpsyc.1994.03950020022002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8297217/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "IV DMT in 12 experienced volunteers: effects began almost immediately, peaked at 90-120 s, almost resolved by 30 min; rapidly moving brightly coloured visual images; overwhelming 'rush'; euphoria alternating or coexisting with anxiety; introduced the Hallucinogen Rating Scale."
+    }
+  },
+  {
+    "id": "erritzoe-2026-dmt-mdd",
+    "kind": "article",
+    "authors": [
+      "Erritzoe D",
+      "Barba T",
+      "Benway T",
+      "Joel Z",
+      "Good M",
+      "Layzell M",
+      "Jones MB",
+      "Campbell G",
+      "Murphy-Beiner A",
+      "Rands P",
+      "Boyce M",
+      "Topping H",
+      "Weiss B",
+      "Timmermann C",
+      "Nutt D",
+      "Carhart-Harris R",
+      "Routledge C",
+      "James E"
+    ],
+    "title": "A short-acting psychedelic intervention for major depressive disorder: a phase IIa randomized placebo-controlled trial",
+    "journal": "Nat Med",
+    "year": 2026,
+    "volume": "32",
+    "issue": "2",
+    "pages": "591-598",
+    "pmid": "41699126",
+    "pmcid": "PMC12920121",
+    "doi": "10.1038/s41591-025-04154-z",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41699126/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Phase 2a double-blind RCT, 34 adults with moderate-severe MDD, single IV 21.5 mg DMT fumarate (SPL026) vs placebo with psychotherapeutic support: MADRS at 2 weeks mean difference -7.35 (95% CI -13.62 to -1.08, p=0.023); open-label second dose phase, effects up to 3 months; no serious adverse events; infusion site pain, nausea, transient anxiety. Full text: IV DMT half-life ~5 min; did not assess blinding integrity or expectancy; sponsor Small Pharma (now Cybin UK) designed and supported the trial, had full oversight and did post hoc analyses. NCT04673383."
+    }
+  },
+  {
+    "id": "falchi-2025-vaporised-dmt-trd",
+    "kind": "article",
+    "authors": [
+      "Falchi-Carvalho M",
+      "Palhano-Fontes F",
+      "Wießner I",
+      "Barros H",
+      "Bolcont R",
+      "Laborde S",
+      "Ruschi B Silva S",
+      "Montanini D",
+      "C Barbosa D",
+      "Teixeira E",
+      "Florence-Vilela R",
+      "Almeida R",
+      "K A de Macedo R",
+      "Arichelle F",
+      "J Pantrigo É",
+      "V Costa-Macedo J",
+      "da Cruz Nunes JA",
+      "de Araújo Costa Neto LA",
+      "Nunes Ferreira LF",
+      "Dantas Corrêa L",
+      "da Costa Bezerra RB",
+      "Arcoverde E",
+      "Galvão-Coelho N",
+      "B Araujo D"
+    ],
+    "title": "Rapid and sustained antidepressant effects of vaporized N,N-dimethyltryptamine: a phase 2a clinical trial in treatment-resistant depression",
+    "journal": "Neuropsychopharmacology",
+    "year": 2025,
+    "volume": "50",
+    "issue": "6",
+    "pages": "895-903",
+    "pmid": "40258990",
+    "pmcid": "PMC12032144",
+    "doi": "10.1038/s41386-025-02091-6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40258990/",
+    "evidenceDesign": "non-randomised-trial",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Open-label fixed-order dose-escalation phase 2a, 14 patients with TRD, inhaled DMT 15 then 60 mg: no serious adverse events; MADRS fell 21.14 points by day 7; response 85.71%, remission 57.14% at day 7; effects lasting up to 3 months; DMT effect duration 10-20 min. NCT06094907."
+    }
+  },
+  {
+    "id": "wiessner-2025-vaporised-dmt-rct",
+    "kind": "article",
+    "authors": [
+      "Wießner I",
+      "Falchi-Carvalho M",
+      "Laborde S",
+      "Barros H",
+      "Bolcont R",
+      "Ruschi Silva S",
+      "Pantrigo É",
+      "Medina M",
+      "Arichelle F",
+      "Almeida R",
+      "Aires R",
+      "Nunes Ferreira LF",
+      "Dantas Corrêa L",
+      "Da Costa Bezerra RB",
+      "Thie K",
+      "Silva-Costa N",
+      "de Araújo Costa Neto LA",
+      "Jales Lima de Queiroz MV",
+      "Galvão-Coelho N",
+      "Araujo D",
+      "Palhano-Fontes F"
+    ],
+    "title": "Safety, tolerability and subjective effects of vaporized N,N-Dimethyltryptamine: A randomized double-blind clinical trial",
+    "journal": "Eur Neuropsychopharmacol",
+    "year": 2025,
+    "volume": "97",
+    "pages": "16-27",
+    "pmid": "40532423",
+    "doi": "10.1016/j.euroneuro.2025.06.002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40532423/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind crossover RCT, 25 healthy participants, inhaled DMT 60 mg vs 0.6 mg active placebo: increased intensity and most altered-state measures; transient physiological increases within safe limits; adverse events mostly mild and transient. NCT05901012."
+    }
+  },
+  {
+    "id": "swieczkowski-2025-dmt-safety-sr",
+    "kind": "article",
+    "authors": [
+      "Swieczkowski D",
+      "Kwaśny A",
+      "Cubała WJ"
+    ],
+    "title": "Safety and tolerability of NN-dimethyltryptamine (DMT) in healthy volunteers and Major Depressive Disorder (MDD) patients: A systematic review of early-phase clinical trials",
+    "journal": "Prog Neuropsychopharmacol Biol Psychiatry",
+    "year": 2025,
+    "volume": "140",
+    "pages": "111419",
+    "pmid": "40484114",
+    "doi": "10.1016/j.pnpbp.2025.111419",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40484114/",
+    "evidenceDesign": "systematic-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "SR of 5 early-phase DMT trials: IV trials raised systolic BP (up to 25.7%) and heart rate at higher doses, resolving quickly; inhalation caused mild throat/respiratory irritation; no serious adverse events; limitations: few trials, mostly healthy volunteers; non-randomised trials at serious risk of bias."
+    }
+  },
+  {
+    "id": "timmermann-2019-dmt-eeg",
+    "kind": "article",
+    "authors": [
+      "Timmermann C",
+      "Roseman L",
+      "Schartner M",
+      "Milliere R",
+      "Williams LTJ",
+      "Erritzoe D",
+      "Muthukumaraswamy S",
+      "Ashton M",
+      "Bendrioua A",
+      "Kaur O",
+      "Turton S",
+      "Nour MM",
+      "Day CM",
+      "Leech R",
+      "Nutt DJ",
+      "Carhart-Harris RL"
+    ],
+    "title": "Neural correlates of the DMT experience assessed with multivariate EEG",
+    "journal": "Sci Rep",
+    "year": 2019,
+    "volume": "9",
+    "issue": "1",
+    "pages": "16324",
+    "pmid": "31745107",
+    "pmcid": "PMC6864083",
+    "doi": "10.1038/s41598-019-51974-4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31745107/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Placebo-controlled study, 13 healthy volunteers, IV DMT with EEG: reduced alpha and beta power, increased signal diversity; delta and theta emergence correlated with the peak of the experience, especially eyes-closed visuals."
+    }
+  },
+  {
+    "id": "pasquini-2025-dmt-fmri",
+    "kind": "article",
+    "authors": [
+      "Pasquini L",
+      "Simon AJ",
+      "Gallen CL",
+      "Kettner H",
+      "Roseman L",
+      "Gazzaley A",
+      "Carhart-Harris RL",
+      "Timmermann C"
+    ],
+    "title": "Dynamic medial parietal and hippocampal deactivations under DMT relate to sympathetic output and altered sense of time, space, and the self",
+    "journal": "Imaging Neurosci (Camb)",
+    "year": 2025,
+    "volume": "3",
+    "pages": "imag_a_00541",
+    "pmid": "40800803",
+    "pmcid": "PMC12319971",
+    "doi": "10.1162/imag_a_00541",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40800803/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Simultaneous fMRI and ECG in 14 healthy volunteers given IV DMT and placebo: hippocampal and medial parietal deactivation correlated with altered sense of time, space and self; superior temporal activation correlated with hallucinations and 'entities'; heart rate correlated with these changes."
+    }
+  },
+  {
+    "id": "dean-2019-endogenous-dmt",
+    "kind": "article",
+    "authors": [
+      "Dean JG",
+      "Liu T",
+      "Huff S",
+      "Sheler B",
+      "Barker SA",
+      "Strassman RJ",
+      "Wang MM",
+      "Borjigin J"
+    ],
+    "title": "Biosynthesis and Extracellular Concentrations of N,N-dimethyltryptamine (DMT) in Mammalian Brain",
+    "journal": "Sci Rep",
+    "year": 2019,
+    "volume": "9",
+    "issue": "1",
+    "pages": "9333",
+    "pmid": "31249368",
+    "pmcid": "PMC6597727",
+    "doi": "10.1038/s41598-019-45812-w",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31249368/",
+    "evidenceDesign": "preclinical",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "INMT transcripts found in cerebral cortex, pineal gland and choroid plexus of rats and humans; extracellular DMT in rat cortex at levels similar to serotonin; DMT rose in rat visual cortex after experimental cardiac arrest, independent of the pineal gland; raises the possibility of similar processes in humans."
+    }
+  },
+  {
+    "id": "barker-2022-dmt-routes",
+    "kind": "article",
+    "authors": [
+      "Barker SA"
+    ],
+    "title": "Administration of N,N-dimethyltryptamine (DMT) in psychedelic therapeutics and research and the study of endogenous DMT",
+    "journal": "Psychopharmacology (Berl)",
+    "year": 2022,
+    "volume": "239",
+    "issue": "6",
+    "pages": "1749-1763",
+    "pmid": "35064294",
+    "pmcid": "PMC8782705",
+    "doi": "10.1007/s00213-022-06065-0",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35064294/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Full text: some 70 published studies detected/quantified DMT in human blood and urine; only a handful attempted detection in human brain, indirectly via CSF; reviews routes of administration (ayahuasca, pharmahuasca, IV, IM, inhalation)."
+    }
+  },
+  {
+    "id": "palhano-fontes-2019-ayahuasca-trd",
+    "kind": "article",
+    "authors": [
+      "Palhano-Fontes F",
+      "Barreto D",
+      "Onias H",
+      "Andrade KC",
+      "Novaes MM",
+      "Pessoa JA",
+      "Mota-Rolim SA",
+      "Osório FL",
+      "Sanches R",
+      "Dos Santos RG",
+      "Tófoli LF",
+      "de Oliveira Silveira G",
+      "Yonamine M",
+      "Riba J",
+      "Santos FR",
+      "Silva-Junior AA",
+      "Alchieri JC",
+      "Galvão-Coelho NL",
+      "Lobão-Soares B",
+      "Hallak JEC",
+      "Arcoverde E",
+      "Maia-de-Oliveira JP",
+      "Araújo DB"
+    ],
+    "title": "Rapid antidepressant effects of the psychedelic ayahuasca in treatment-resistant depression: a randomized placebo-controlled trial",
+    "journal": "Psychol Med",
+    "year": 2019,
+    "volume": "49",
+    "issue": "4",
+    "pages": "655-663",
+    "pmid": "29903051",
+    "pmcid": "PMC6378413",
+    "doi": "10.1017/S0033291718001356",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29903051/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Double-blind parallel RCT, 29 patients with TRD, single dose ayahuasca vs placebo: MADRS lower at days 1, 2 (p=0.04) and 7 (p<0.0001); d 0.84 to 1.49; response at day 7 64% vs 27%; remission 36% vs 7% (p=0.054). Full text: ayahuasca supplied by a branch of the Barquinha church; ~57% vomited on ayahuasca vs 0% placebo; psychiatrists' blindness not assessed; ritual use legal in Brazil since 1987; used in religious settings in Brazilian towns from the 1930s. NCT02914769."
+    }
+  },
+  {
+    "id": "riba-2003-ayahuasca-pk",
+    "kind": "article",
+    "authors": [
+      "Riba J",
+      "Valle M",
+      "Urbano G",
+      "Yritia M",
+      "Morte A",
+      "Barbanoj MJ"
+    ],
+    "title": "Human pharmacology of ayahuasca: subjective and cardiovascular effects, monoamine metabolite excretion, and pharmacokinetics",
+    "journal": "J Pharmacol Exp Ther",
+    "year": 2003,
+    "volume": "306",
+    "issue": "1",
+    "pages": "73-83",
+    "pmid": "12660312",
+    "doi": "10.1124/jpet.103.049882",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12660312/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind placebo-controlled, 18 experienced volunteers, freeze-dried ayahuasca 0.6 and 0.85 mg DMT/kg: subjective effects peaked 1.5-2 h; DMT Tmax 1.5 h coinciding with peak effects; diastolic BP +9 mmHg at high dose; negligible harmine plasma levels suggest mainly peripheral (gut and liver) MAO inhibition that prevents DMT first-pass metabolism."
+    }
+  },
+  {
+    "id": "valle-2016-ayahuasca-ketanserin",
+    "kind": "article",
+    "authors": [
+      "Valle M",
+      "Maqueda AE",
+      "Rabella M",
+      "Rodríguez-Pujadas A",
+      "Antonijoan RM",
+      "Romero S",
+      "Alonso JF",
+      "Mañanas MÀ",
+      "Barker S",
+      "Friedlander P",
+      "Feilding A",
+      "Riba J"
+    ],
+    "title": "Inhibition of alpha oscillations through serotonin-2A receptor activation underlies the visual effects of ayahuasca in humans",
+    "journal": "Eur Neuropsychopharmacol",
+    "year": 2016,
+    "volume": "26",
+    "issue": "7",
+    "pages": "1161-75",
+    "pmid": "27039035",
+    "doi": "10.1016/j.euroneuro.2016.03.012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27039035/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind crossover, 12 experienced users, ayahuasca (0.75 mg DMT/kg) with or without ketanserin 40 mg: ayahuasca reduced delta, theta, alpha EEG power; parietal/occipital alpha inversely correlated with visual imagery; ketanserin blocked the EEG changes and attenuated subjective intensity; abstract describes DMT as a 5-HT2A and sigma-1 agonist."
+    }
+  },
+  {
+    "id": "dos-santos-2024-ayahuasca-review",
+    "kind": "article",
+    "authors": [
+      "Dos Santos RG",
+      "Hallak JEC"
+    ],
+    "title": "Ayahuasca: pharmacology, safety, and therapeutic effects",
+    "journal": "CNS Spectr",
+    "year": 2024,
+    "volume": "30",
+    "issue": "1",
+    "pages": "e2",
+    "pmid": "39564645",
+    "pmcid": "PMC13064705",
+    "doi": "10.1017/S109285292400213X",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39564645/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Abstract: ayahuasca is a decoction of Psychotria viridis (DMT, a 5-HT1A/2A partial agonist) and Banisteriopsis caapi stalks (beta-carbolines such as harmine); traditional use in Brazil, Peru, Colombia, Ecuador; good safety and tolerability so far but few controlled studies, small samples, single doses and short follow-ups."
+    }
+  },
+  {
+    "id": "white-2024-ayahuasca-toxicity",
+    "kind": "article",
+    "authors": [
+      "White E",
+      "Kennedy T",
+      "Ruffell S",
+      "Perkins D",
+      "Sarris J"
+    ],
+    "title": "Ayahuasca and Dimethyltryptamine Adverse Events and Toxicity Analysis: A Systematic Thematic Review",
+    "journal": "Int J Toxicol",
+    "year": 2024,
+    "volume": "43",
+    "issue": "3",
+    "pages": "327-339",
+    "pmid": "38363085",
+    "pmcid": "PMC11088222",
+    "doi": "10.1177/10915818241230916",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38363085/",
+    "evidenceDesign": "systematic-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Systematic thematic review of 78 articles: ayahuasca/DMT generally safe but some adverse human events; higher-dose animal studies showed abortifacient and teratogenic effects; isolated harmala alkaloids potentially toxic at higher doses, possibly more with certain medications; harmaline showed most issues preclinically; serious adverse effects rarely reported in healthy populations."
+    }
+  },
+  {
+    "id": "bouso-2022-global-ayahuasca-survey",
+    "kind": "article",
+    "authors": [
+      "Bouso JC",
+      "Andión Ó",
+      "Sarris JJ",
+      "Scheidegger M",
+      "Tófoli LF",
+      "Opaleye ES",
+      "Schubert V",
+      "Perkins D"
+    ],
+    "title": "Adverse effects of ayahuasca: Results from the Global Ayahuasca Survey",
+    "journal": "PLOS Glob Public Health",
+    "year": 2022,
+    "volume": "2",
+    "issue": "11",
+    "pages": "e0000438",
+    "pmid": "36962494",
+    "pmcid": "PMC10021266",
+    "doi": "10.1371/journal.pgph.0000438",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36962494/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Global Ayahuasca Survey, n=10,836: acute physical adverse effects (mainly vomiting) 69.9%, 2.3% needed medical attention; adverse mental health effects in following weeks/months 55.9%, ~88% saw them as part of positive growth, ~12% sought professional support; physical effects linked to older age, physical illness, more use, prior substance use disorder, unsupervised settings; mental effects linked to anxiety disorders and strong spiritual experiences, less in religious settings."
+    }
+  },
+  {
+    "id": "hsu-2024-bmj-nma",
+    "kind": "article",
+    "authors": [
+      "Hsu TW",
+      "Tsai CK",
+      "Kao YC",
+      "Thompson T",
+      "Carvalho AF",
+      "Yang FC",
+      "Tseng PT",
+      "Hsu CW",
+      "Yu CL",
+      "Tu YK",
+      "Liang CS"
+    ],
+    "title": "Comparative oral monotherapy of psilocybin, lysergic acid diethylamide, 3,4-methylenedioxymethamphetamine, ayahuasca, and escitalopram for depressive symptoms: systematic review and Bayesian network meta-analysis",
+    "journal": "BMJ",
+    "year": 2024,
+    "volume": "386",
+    "pages": "e078607",
+    "pmid": "39168500",
+    "pmcid": "PMC11337322",
+    "doi": "10.1136/bmj-2023-078607",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39168500/",
+    "evidenceDesign": "meta-analysis",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Bayesian network MA (BMJ): placebo response lower in psychedelic than escitalopram trials (-3.90); only high-dose psilocybin beat the antidepressant-trial placebo; its SMD fell from 0.88 to 0.31 when the reference changed. Full text: in MDD, ayahuasca was associated with greater effectiveness than placebo response in antidepressant trials; the ayahuasca trial reported only that five of 10 participants misclassified placebo as ayahuasca."
+    }
+  },
+  {
+    "id": "van-der-heijden-2025-dmt-infusion",
+    "kind": "article",
+    "authors": [
+      "van der Heijden KV",
+      "Zuiker RGJA",
+      "Otto ME",
+      "Bryan CS",
+      "Stewart N",
+      "Stillwell C",
+      "De Kam ML",
+      "van Leuken MB",
+      "van Gerven JMA",
+      "Jacobs GE"
+    ],
+    "title": "Safety, Pharmacokinetics, and Pharmacodynamics of a 6-h N,N-Dimethyltryptamine (DMT) Infusion in Healthy Volunteers: A Randomized, Double-Blind, Placebo-Controlled Trial",
+    "journal": "Clin Transl Sci",
+    "year": 2025,
+    "volume": "18",
+    "issue": "5",
+    "pages": "e70234",
+    "pmid": "40356576",
+    "pmcid": "PMC12070030",
+    "doi": "10.1111/cts.70234",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40356576/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Randomised double-blind placebo-controlled single ascending dose study, 29 healthy participants: IV DMT 30-s bolus then 6-h infusion; no serious adverse events, all adverse events mild; mild psychedelic effects; reached ~35 ng/mL; proposed for stroke neuroplasticity research. NCT05559931."
+    }
+  },
+  {
+    "id": "ctgov-search-dmt-phase3",
+    "kind": "official-page",
+    "authors": [],
+    "corporateAuthor": "ClinicalTrials.gov",
+    "title": "Search results: intervention \"dimethyltryptamine\" or \"ayahuasca\", phase 3",
+    "journal": "ClinicalTrials.gov",
+    "year": 2026,
+    "url": "https://clinicaltrials.gov/search?intr=dimethyltryptamine&aggFilters=phase:3",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "registry",
+      "supports": "ClinicalTrials.gov API v2 search on 17 Dec 2026: intervention \"dimethyltryptamine\" with phase 3 filter returned 0 studies; \"ayahuasca\" with phase 3 filter returned 0 studies. (\"DMT\" matched only multiple-sclerosis disease-modifying-therapy trials.)"
+    }
+  },
+  {
+    "id": "caporuscio-2025-ethics-scoping",
+    "kind": "article",
+    "authors": [
+      "Caporuscio C",
+      "Poppe C",
+      "Gieselmann A",
+      "Repantis D"
+    ],
+    "title": "Ethical issues with psychedelic-assisted treatments in psychiatry: A systematic scoping review",
+    "journal": "Psychol Med",
+    "year": 2025,
+    "volume": "55",
+    "pages": "e284",
+    "pmid": "41017267",
+    "pmcid": "PMC12527517",
+    "doi": "10.1017/S0033291725101761",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41017267/",
+    "evidenceDesign": "scoping-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Systematic scoping review (search to June 2025) of ethical issues in psychedelic-assisted treatments; seven themes: safety and patient well-being, therapeutic relationships, informed consent, equity and access, research ethics, special contexts, societal and cultural implications."
+    }
+  },
+  {
+    "id": "cheung-2025-consent-documents",
+    "kind": "article",
+    "authors": [
+      "Cheung K",
+      "Propes C",
+      "Graziosi M",
+      "Patch K",
+      "Yaden DB"
+    ],
+    "title": "Informed Consent Documents from Psychedelic Clinical Trials: A Descriptive Ethical Analysis",
+    "journal": "AJOB Empir Bioeth",
+    "year": 2025,
+    "volume": "16",
+    "issue": "4",
+    "pages": "247-266",
+    "pmid": "40668936",
+    "doi": "10.1080/23294515.2025.2526339",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40668936/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Content analysis of informed consent documents from 28 US psilocybin trials (13 sites): emphasised mental and physical health risks; psychedelic-specific issues such as ineffability of the experience and therapeutic touch appeared less often than bioethicists recommend."
+    }
+  },
+  {
+    "id": "mcherron-2025-touch",
+    "kind": "article",
+    "authors": [
+      "McHerron D",
+      "Barber M",
+      "Ham R",
+      "Liknaitzky P",
+      "Carter A",
+      "Gardner J"
+    ],
+    "title": "The ethical use of therapeutic touch in psychedelic-assisted therapy: a qualitative study of researcher perspectives and experiences",
+    "journal": "Ther Adv Psychopharmacol",
+    "year": 2025,
+    "volume": "15",
+    "pages": "20451253251377191",
+    "pmid": "41244962",
+    "pmcid": "PMC12618852",
+    "doi": "10.1177/20451253251377191",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41244962/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Qualitative interviews with 16 psychedelic-assisted therapy researchers: participants under psychedelics have reduced capacity to consent and are more suggestible; consent to touch should be set before dosing and managed throughout; need for guidance when preferences change during sessions and limits on expanding consent after dosing; clear guidelines and boundary-transgression training seen as essential."
+    }
+  },
+  {
+    "id": "magar-2026-indigenous",
+    "kind": "article",
+    "authors": [
+      "Magar V",
+      "Robbins M",
+      "Fernández Lobo Blanco ÓML",
+      "Ali IL",
+      "Anderson B",
+      "Grob C",
+      "Henningfield JE",
+      "Kryskow P",
+      "Kuiper H",
+      "Loizaga-Velder A",
+      "Rush B",
+      "Volat M",
+      "Iron Rope S"
+    ],
+    "title": "Indigenous Knowledge Systems & Psychedelic Science: Towards Ethical and Reciprocal Collaboration",
+    "journal": "J Psychopharmacol",
+    "year": 2026,
+    "volume": "40",
+    "issue": "1",
+    "pages": "179-188",
+    "pmid": "41618525",
+    "pmcid": "PMC13198619",
+    "doi": "10.1177/02698811251387104",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41618525/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Commentary: Indigenous Peoples' contributions to psychoactive medicines (ayahuasca, psilocybin, peyote, iboga) often marginalised through extractive research, commercialisation and policy exclusion; argues for free, prior and informed consent, equitable benefit-sharing and Indigenous leadership."
+    }
+  },
+  {
+    "id": "nhs-when-to-call-999",
+    "kind": "official-page",
+    "authors": [],
+    "corporateAuthor": "NHS",
+    "title": "When to call 999",
+    "journal": "nhs.uk",
+    "year": 2023,
+    "url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "guidance",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "official-page",
+      "supports": "999 is for life-threatening emergencies; use NHS 111 (online or call 111) if unsure; stay with the person until help arrives; call 999 again if their condition changes; collect any medicines they take. Page last reviewed 3 Feb 2023."
+    }
+  },
+  {
+    "id": "nhs-urgent-mental-health",
+    "kind": "official-page",
+    "authors": [],
+    "corporateAuthor": "NHS",
+    "title": "Where to get urgent help for mental health",
+    "journal": "nhs.uk",
+    "year": 2026,
+    "url": "https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "guidance",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "official-page",
+      "supports": "For urgent mental health help use 111 online or call 111 and select the mental health option, or ask for an urgent GP appointment. Call 999 or go to A&E if someone's life is at risk (e.g. seriously injured themselves or taken an overdose) or you cannot keep yourself or someone else safe. Samaritans 116 123; Childline 0800 1111 for under-19s. Do not drive to A&E. Page last reviewed 23 Oct 2026."
+    }
+  },
+  {
+    "id": "frank-emergency",
+    "kind": "official-page",
+    "authors": [],
+    "corporateAuthor": "FRANK",
+    "title": "What to do in an emergency",
+    "journal": "talktofrank.com",
+    "year": 2026,
+    "url": "https://www.talktofrank.com/get-help/what-to-do-in-an-emergency",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "guidance",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "official-page",
+      "supports": "Call 999 if unconscious or won't wake, difficulty breathing or stopped, blue lips or fingertips, or a seizure. In most circumstances 999 won't tell the police. Stay with them; start CPR if not breathing (operator will guide); recovery position if unconscious but breathing; give leftover drugs to the crew. Panicking or hallucinating: quiet calm space, away from bright lights and noise, speak calmly, slow breaths, stay with them. Overheating: cool place, remove clothing, sip water slowly, call 999 if temperature does not drop."
+    }
+  },
+  {
+    "id": "frank-magic-mushrooms",
+    "kind": "official-page",
+    "authors": [],
+    "corporateAuthor": "FRANK",
+    "title": "Magic mushrooms",
+    "journal": "talktofrank.com",
+    "year": 2026,
+    "url": "https://www.talktofrank.com/drug/magic-mushrooms",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "guidance",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "official-page",
+      "supports": "Biggest physical danger is eating a poisonous mushroom by mistake; get medical help and keep an example of the mushroom. Can cause dizziness, sickness, diarrhoea, stomach pains; bad trips and frightening flashbacks; can worsen mental health problems. Strength varies and is hard to predict. Class A: possession up to 7 years, unlimited fine or both; supply up to life. FRANK 0300 123 6600, text 82111, confidential."
+    }
+  },
+  {
+    "id": "frank-lsd",
+    "kind": "official-page",
+    "authors": [],
+    "corporateAuthor": "FRANK",
+    "title": "LSD",
+    "journal": "talktofrank.com",
+    "year": 2026,
+    "url": "https://www.talktofrank.com/drug/lsd",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "guidance",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "official-page",
+      "supports": "People have harmed themselves during a bad trip; may worsen or set off mental health problems, especially with personal or family history; flashbacks/HPPD occasionally happen; no evidence of addiction but tolerance develops. Class A penalties as for other Class A drugs."
+    }
+  },
+  {
+    "id": "samaritans-contact",
+    "kind": "official-page",
+    "authors": [],
+    "corporateAuthor": "Samaritans",
+    "title": "Contact Samaritans",
+    "journal": "samaritans.org",
+    "year": 2026,
+    "url": "https://www.samaritans.org/how-we-can-help/contact-samaritan/",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "guidance",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "official-page",
+      "supports": "Call 116 123 any time, day or night, free from any phone including pay-as-you-go mobiles without credit; calls go to volunteers across the UK and Ireland."
+    }
+  },
+  {
+    "id": "fda-psychedelic-guidance",
+    "kind": "official-page",
+    "authors": [],
+    "corporateAuthor": "US Food and Drug Administration",
+    "title": "Psychedelic drugs: considerations for clinical investigations. Guidance for industry",
+    "journal": "FDA",
+    "year": 2026,
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/psychedelic-drugs-considerations-clinical-investigations",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "guidance",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "official-page",
+      "supports": "FDA final guidance (docket FDA-2023-D-1987; page content current as of 13 Jul 2026) giving general considerations for sponsors developing psychedelic drugs for medical conditions; finalises the draft of 26 Jun 2023; notes that designing psychedelic trials presents unique challenges."
+    }
+  },
+  {
+    "id": "oregon-psilocybin-program",
+    "kind": "official-page",
+    "authors": [],
+    "corporateAuthor": "Oregon Health Authority",
+    "title": "Psilocybin Program",
+    "journal": "oregon.gov",
+    "year": 2026,
+    "url": "https://www.oregon.gov/oha/ph/preventionwellness/pages/oregon-psilocybin-services.aspx",
+    "accessed": "2026-12-17",
+    "evidenceDesign": "guidance",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "official-page",
+      "supports": "Ballot Measure 109 (Nov 2020, codified as ORS 475A) directs the Oregon Health Authority to license and regulate manufacture, transport, delivery, sale and purchase of psilocybin products and provision of psilocybin services; licensed service centres and facilitators; on 1 Sep 2026 Oregon Psilocybin Services merged into the Medical Cannabis & Psilocybin Section."
+    }
+  },
+  {
+    "id": "griffiths-2006-mystical",
+    "kind": "article",
+    "authors": [
+      "Griffiths RR",
+      "Richards WA",
+      "McCann U",
+      "Jesse R"
+    ],
+    "title": "Psilocybin can occasion mystical-type experiences having substantial and sustained personal meaning and spiritual significance",
+    "journal": "Psychopharmacology (Berl)",
+    "year": 2006,
+    "volume": "187",
+    "issue": "3",
+    "pages": "268-83; discussion 284-92",
+    "pmid": "16826400",
+    "doi": "10.1007/s00213-006-0457-5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16826400/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Double-blind crossover, 36 hallucinogen-naive adults who regularly took part in religious or spiritual activities; psilocybin 30 mg/70 kg vs methylphenidate; psilocybin increased mystical experience measures; at 2 months rated as personally meaningful and spiritually significant; community observers rated changes; anxiety occurred."
+    }
+  },
+  {
+    "id": "griffiths-2008-mystical-14mo",
+    "kind": "article",
+    "authors": [
+      "Griffiths R",
+      "Richards W",
+      "Johnson M",
+      "McCann U",
+      "Jesse R"
+    ],
+    "title": "Mystical-type experiences occasioned by psilocybin mediate the attribution of personal meaning and spiritual significance 14 months later",
+    "journal": "J Psychopharmacol",
+    "year": 2008,
+    "volume": "22",
+    "issue": "6",
+    "pages": "621-32",
+    "pmid": "18593735",
+    "pmcid": "PMC3050654",
+    "doi": "10.1177/0269881108094300",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18593735/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "14-month follow-up of the 2006 trial (36 participants): 58% rated it among the five most personally meaningful and 67% among the five most spiritually significant experiences of their lives; 64% reported increased well-being; 58% had a 'complete' mystical experience; mystical experience on session day predicted these ratings."
+    }
+  },
+  {
+    "id": "griffiths-2019-god-encounter",
+    "kind": "article",
+    "authors": [
+      "Griffiths RR",
+      "Hurwitz ES",
+      "Davis AK",
+      "Johnson MW",
+      "Jesse R"
+    ],
+    "title": "Survey of subjective \"God encounter experiences\": Comparisons among naturally occurring experiences and those occasioned by the classic psychedelics psilocybin, LSD, ayahuasca, or DMT",
+    "journal": "PLoS One",
+    "year": 2019,
+    "volume": "14",
+    "issue": "4",
+    "pages": "e0214377",
+    "pmid": "31013281",
+    "pmcid": "PMC6478303",
+    "doi": "10.1371/journal.pone.0214377",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31013281/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Online survey of 'God encounter' experiences: 809 non-drug, 1184 psilocybin, 1251 LSD, 435 ayahuasca, 606 DMT. Non-drug group most often chose 'God', psychedelic groups 'Ultimate Reality'; similarities most striking; about half met complete mystical experience criteria; more than two-thirds of prior atheists no longer identified as atheist."
+    }
+  },
+  {
+    "id": "timmermann-2021-metaphysical",
+    "kind": "article",
+    "authors": [
+      "Timmermann C",
+      "Kettner H",
+      "Letheby C",
+      "Roseman L",
+      "Rosas FE",
+      "Carhart-Harris RL"
+    ],
+    "title": "Psychedelics alter metaphysical beliefs",
+    "journal": "Sci Rep",
+    "year": 2021,
+    "volume": "11",
+    "issue": "1",
+    "pages": "22166",
+    "pmid": "34815421",
+    "pmcid": "PMC8611059",
+    "doi": "10.1038/s41598-021-01209-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34815421/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Prospective online survey of people attending psychedelic ceremonies (866 respondents) at baseline, 4 weeks and 6 months: shifts away from physicalist/materialist views towards panpsychism and fatalism; most lasted 6 months; correlated with mental-health improvement; moderated by baseline impressionability. In the psilocybin vs escitalopram trial (30 vs 29), shifts away from hard physicalism seen with psilocybin only. Authors note beliefs of ceremony attendees and staff may have transferred to participants."
+    }
+  },
+  {
+    "id": "davis-2020-dmt-entity",
+    "kind": "article",
+    "authors": [
+      "Davis AK",
+      "Clifton JM",
+      "Weaver EG",
+      "Hurwitz ES",
+      "Johnson MW",
+      "Griffiths RR"
+    ],
+    "title": "Survey of entity encounter experiences occasioned by inhaled N,N-dimethyltryptamine: Phenomenology, interpretation, and enduring effects",
+    "journal": "J Psychopharmacol",
+    "year": 2020,
+    "volume": "34",
+    "issue": "9",
+    "pages": "1008-1020",
+    "pmid": "32345112",
+    "doi": "10.1177/0269881120916143",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32345112/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Online survey, 2561 people (77% male) on their most memorable entity encounter after inhaled DMT: entities described as being, guide, spirit, alien, helper; 41% reported fear; most endorsed entity as conscious, intelligent, benevolent and existing in a real but different dimension; 69% received a message; more than half of prior atheists no longer identified as atheist."
+    }
+  },
+  {
+    "id": "romeo-2025-intensity-meta",
+    "kind": "article",
+    "authors": [
+      "Romeo B",
+      "Kervadec E",
+      "Fauvel B",
+      "Strika-Bruneau L",
+      "Amirouche A",
+      "Bezo A",
+      "Piolino P",
+      "Benyamina A"
+    ],
+    "title": "The intensity of the psychedelic experience is reliably associated with clinical improvements: A systematic review and meta-analysis",
+    "journal": "Neurosci Biobehav Rev",
+    "year": 2025,
+    "volume": "172",
+    "pages": "106086",
+    "pmid": "40031999",
+    "doi": "10.1016/j.neubiorev.2025.106086",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40031999/",
+    "evidenceDesign": "meta-analysis",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Meta-analysis: intensity of mystical experience correlated with clinical improvement (r = 0.33); stronger for mood disorders (0.41) than addictions (0.19), in clinical protocols (0.50) than naturalistic use (0.14), and prospective (0.43) than retrospective designs (0.14)."
+    }
+  },
+  {
+    "id": "yaden-2021-subjective-necessary",
+    "kind": "article",
+    "authors": [
+      "Yaden DB",
+      "Griffiths RR"
+    ],
+    "title": "The Subjective Effects of Psychedelics Are Necessary for Their Enduring Therapeutic Effects",
+    "journal": "ACS Pharmacol Transl Sci",
+    "year": 2021,
+    "volume": "4",
+    "issue": "2",
+    "pages": "568-572",
+    "pmid": "33861219",
+    "pmcid": "PMC8033615",
+    "doi": "10.1021/acsptsci.0c00194",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33861219/",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Viewpoint: when overall drug intensity is controlled for, certain subjective effects predict therapeutic outcomes; the authors propose subjective effects are necessary and account for most of the benefit."
+    }
+  },
+  {
+    "id": "olson-2021-subjective-not-necessary",
+    "kind": "article",
+    "authors": [
+      "Olson DE"
+    ],
+    "title": "The Subjective Effects of Psychedelics May Not Be Necessary for Their Enduring Therapeutic Effects",
+    "journal": "ACS Pharmacol Transl Sci",
+    "year": 2021,
+    "volume": "4",
+    "issue": "2",
+    "pages": "563-567",
+    "pmid": "33861218",
+    "pmcid": "PMC8033607",
+    "doi": "10.1021/acsptsci.0c00192",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33861218/",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Viewpoint: evidence that mystical experiences are needed for therapeutic effect is largely correlational; presents data suggesting subjective effects may not be necessary for lasting changes in mood and behaviour."
+    }
+  },
+  {
+    "id": "sanders-2021-mysticism",
+    "kind": "article",
+    "authors": [
+      "Sanders JW",
+      "Zijlmans J"
+    ],
+    "title": "Moving Past Mysticism in Psychedelic Science",
+    "journal": "ACS Pharmacol Transl Sci",
+    "year": 2021,
+    "volume": "4",
+    "issue": "3",
+    "pages": "1253-1255",
+    "pmid": "34151217",
+    "pmcid": "PMC8205234",
+    "doi": "10.1021/acsptsci.1c00097",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34151217/",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Viewpoint: mysticism framework derives from Stace (1960); questionnaires invite participants to interpret experiences through mysticism and may bias data; mystical language may be misread as endorsing the supernatural and is used by retreat services beyond what the science supports; risks unrealistic expectations; calls for a demystified framework."
+    }
+  },
+  {
+    "id": "jylkka-2021-reply",
+    "kind": "article",
+    "authors": [
+      "Jylkkä J"
+    ],
+    "title": "Reconciling Mystical Experiences with Naturalistic Psychedelic Science: Reply to Sanders and Zijlmans",
+    "journal": "ACS Pharmacol Transl Sci",
+    "year": 2021,
+    "volume": "4",
+    "issue": "4",
+    "pages": "1468-1470",
+    "pmid": "34423278",
+    "pmcid": "PMC8369668",
+    "doi": "10.1021/acsptsci.1c00137",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34423278/",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Reply to Sanders and Zijlmans: mystical experiences feel real to the person and can give meaningful insights; whether they are true is a philosophical question."
+    }
+  },
+  {
+    "id": "griffiths-2018-meditation",
+    "kind": "article",
+    "authors": [
+      "Griffiths RR",
+      "Johnson MW",
+      "Richards WA",
+      "Richards BD",
+      "Jesse R",
+      "MacLean KA",
+      "Barrett FS",
+      "Cosimano MP",
+      "Klinedinst MA"
+    ],
+    "title": "Psilocybin-occasioned mystical-type experience in combination with meditation and other spiritual practices produces enduring positive changes in psychological functioning and in trait measures of prosocial attitudes and behaviors",
+    "journal": "J Psychopharmacol",
+    "year": 2018,
+    "volume": "32",
+    "issue": "1",
+    "pages": "49-69",
+    "pmid": "29020861",
+    "pmcid": "PMC5772431",
+    "doi": "10.1177/0269881117731279",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29020861/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "75 healthy participants in a meditation/spiritual practice programme randomised to very low-dose psilocybin or high-dose with standard or high support; at 6 months high-dose groups showed large increases in interpersonal closeness, gratitude, life meaning, forgiveness, death transcendence, daily spiritual experiences, religious faith and coping, and observer ratings; NCT00802282."
+    }
+  },
+  {
+    "id": "griffiths-2025-clergy",
+    "kind": "article",
+    "authors": [
+      "Griffiths RR",
+      "Jesse R",
+      "Richards WA",
+      "Johnson MW",
+      "Sepeda ND",
+      "Bossis AP",
+      "Ross S"
+    ],
+    "title": "Effects of Psilocybin on Religious and Spiritual Attitudes and Behaviors in Clergy from Various Major World Religions",
+    "journal": "Psychedelic Med (New Rochelle)",
+    "year": 2025,
+    "volume": "3",
+    "issue": "4",
+    "pages": "172-191",
+    "pmid": "41869007",
+    "pmcid": "PMC13000417",
+    "doi": "10.1089/psymed.2023.0044",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41869007/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Psychedelic-naive clergy from several world religions; randomised waitlist design (13 immediate vs 16 delayed); psilocybin group reported greater positive changes in religious practice and attitudes at 6 months; at 16 months 96% rated an experience among the top five most spiritually significant; 46% rated one among the five most psychologically challenging; no serious adverse events; limits: waitlist control, homogeneous sample, some unvalidated measures."
+    }
+  },
+  {
+    "id": "timmermann-2018-dmt-nde",
+    "kind": "article",
+    "authors": [
+      "Timmermann C",
+      "Roseman L",
+      "Williams L",
+      "Erritzoe D",
+      "Martial C",
+      "Cassol H",
+      "Laureys S",
+      "Nutt D",
+      "Carhart-Harris R"
+    ],
+    "title": "DMT Models the Near-Death Experience",
+    "journal": "Front Psychol",
+    "year": 2018,
+    "volume": "9",
+    "pages": "1424",
+    "pmid": "30174629",
+    "pmcid": "PMC6107838",
+    "doi": "10.3389/fpsyg.2018.01424",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30174629/",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Within-subject placebo-controlled study of 13 healthy volunteers given IV DMT: increased scores on a near-death experience scale versus placebo; overlap with a matched group of actual near-death experiencers in nearly all features."
+    }
+  },
+  {
+    "id": "martial-2024-nde-psychedelic",
+    "kind": "article",
+    "authors": [
+      "Martial C",
+      "Carhart-Harris R",
+      "Timmermann C"
+    ],
+    "title": "Within-subject comparison of near-death and psychedelic experiences: acute and enduring effects",
+    "journal": "Neurosci Conscious",
+    "year": 2024,
+    "volume": "2024",
+    "issue": "1",
+    "pages": "niae033",
+    "pmid": "39220326",
+    "pmcid": "PMC11363954",
+    "doi": "10.1093/nc/niae033",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39220326/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Online survey of 31 adults who had both a near-death experience and a psychedelic experience: overlap in mystical-like effects, attributed reality, insights and enduring effects; NDEs higher in disembodiment, psychedelics higher in visual imagery."
+    }
+  },
+  {
+    "id": "nour-2016-edi",
+    "kind": "article",
+    "authors": [
+      "Nour MM",
+      "Evans L",
+      "Nutt D",
+      "Carhart-Harris RL"
+    ],
+    "title": "Ego-Dissolution and Psychedelics: Validation of the Ego-Dissolution Inventory (EDI)",
+    "journal": "Front Hum Neurosci",
+    "year": 2016,
+    "volume": "10",
+    "pages": "269",
+    "pmid": "27378878",
+    "pmcid": "PMC4906025",
+    "doi": "10.3389/fnhum.2016.00269",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27378878/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Online validation of the 8-item Ego-Dissolution Inventory (691 participants, 1828 drug experiences); ego dissolution specific to psychedelics versus cocaine or alcohol; correlated with unitive mystical experience (rho 0.735)."
+    }
+  },
+  {
+    "id": "tagliazucchi-2016-lsd-ego",
+    "kind": "article",
+    "authors": [
+      "Tagliazucchi E",
+      "Roseman L",
+      "Kaelen M",
+      "Orban C",
+      "Muthukumaraswamy SD",
+      "Murphy K",
+      "Laufs H",
+      "Leech R",
+      "McGonigle J",
+      "Crossley N",
+      "Bullmore E",
+      "Williams T",
+      "Bolstridge M",
+      "Feilding A",
+      "Nutt DJ",
+      "Carhart-Harris R"
+    ],
+    "title": "Increased Global Functional Connectivity Correlates with LSD-Induced Ego Dissolution",
+    "journal": "Curr Biol",
+    "year": 2016,
+    "volume": "26",
+    "issue": "8",
+    "pages": "1043-50",
+    "pmid": "27085214",
+    "doi": "10.1016/j.cub.2016.02.010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27085214/",
+    "evidenceDesign": "rct",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "fMRI in healthy volunteers: LSD increased global functional connectivity in high-level association cortex and thalamus, overlapping 5-HT2A receptor density; this increase correlated with ratings of ego dissolution."
+    }
+  },
+  {
+    "id": "barrett-2015-meq30",
+    "kind": "article",
+    "authors": [
+      "Barrett FS",
+      "Johnson MW",
+      "Griffiths RR"
+    ],
+    "title": "Validation of the revised Mystical Experience Questionnaire in experimental sessions with psilocybin",
+    "journal": "J Psychopharmacol",
+    "year": 2015,
+    "volume": "29",
+    "issue": "11",
+    "pages": "1182-90",
+    "pmid": "26442957",
+    "pmcid": "PMC5203697",
+    "doi": "10.1177/0269881115609019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26442957/",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Validation of the 30-item Mystical Experience Questionnaire (MEQ30) using pooled data from 5 psilocybin experiments (n=184); supports reliability and validity and a 'complete mystical experience' scoring method."
+    }
+  },
+  {
+    "id": "ko-2022-mystical-sr",
+    "kind": "article",
+    "authors": [
+      "Ko K",
+      "Knight G",
+      "Rucker JJ",
+      "Cleare AJ"
+    ],
+    "title": "Psychedelics, Mystical Experience, and Therapeutic Efficacy: A Systematic Review",
+    "journal": "Front Psychiatry",
+    "year": 2022,
+    "volume": "13",
+    "pages": "917199",
+    "pmid": "35923458",
+    "pmcid": "PMC9340494",
+    "doi": "10.3389/fpsyt.2022.917199",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35923458/",
+    "evidenceDesign": "systematic-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Systematic review of 12 psychedelic therapy studies (psilocybin, ayahuasca, ketamine): 10 found an association between mystical experience and symptom reduction; small samples, little diversity, and 6 of 12 open-label."
+    }
+  },
+  {
+    "id": "agin-liebes-2020-followup",
+    "kind": "article",
+    "authors": [
+      "Agin-Liebes GI",
+      "Malone T",
+      "Yalch MM",
+      "Mennenga SE",
+      "Ponté KL",
+      "Guss J",
+      "Bossis AP",
+      "Grigsby J",
+      "Fischer S",
+      "Ross S"
+    ],
+    "title": "Long-term follow-up of psilocybin-assisted psychotherapy for psychiatric and existential distress in patients with life-threatening cancer",
+    "journal": "J Psychopharmacol",
+    "year": 2020,
+    "volume": "34",
+    "issue": "2",
+    "pages": "155-166",
+    "pmid": "31916890",
+    "doi": "10.1177/0269881119897615",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31916890/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Follow-up of 15 participants from a psilocybin cancer distress trial at 3.2 and 4.5 years: reductions sustained; 71-100% attributed positive changes to the experience and rated it among the most personally meaningful and spiritually significant; crossover design limits conclusions on efficacy."
+    }
+  },
+  {
+    "id": "maclean-2011-openness",
+    "kind": "article",
+    "authors": [
+      "MacLean KA",
+      "Johnson MW",
+      "Griffiths RR"
+    ],
+    "title": "Mystical experiences occasioned by the hallucinogen psilocybin lead to increases in the personality domain of openness",
+    "journal": "J Psychopharmacol",
+    "year": 2011,
+    "volume": "25",
+    "issue": "11",
+    "pages": "1453-61",
+    "pmid": "21956378",
+    "pmcid": "PMC3537171",
+    "doi": "10.1177/0269881111420188",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21956378/",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Analysis of psilocybin study data: openness increased after a high-dose session; in participants who had mystical experiences it remained above baseline more than 1 year later."
+    }
+  },
+  {
+    "id": "carbonaro-2016-challenging",
+    "kind": "article",
+    "authors": [
+      "Carbonaro TM",
+      "Bradstreet MP",
+      "Barrett FS",
+      "MacLean KA",
+      "Jesse R",
+      "Johnson MW",
+      "Griffiths RR"
+    ],
+    "title": "Survey study of challenging experiences after ingesting psilocybin mushrooms: Acute and enduring positive and negative consequences",
+    "journal": "J Psychopharmacol",
+    "year": 2016,
+    "volume": "30",
+    "issue": "12",
+    "pages": "1268-1278",
+    "pmid": "27578767",
+    "pmcid": "PMC5551678",
+    "doi": "10.1177/0269881116662634",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27578767/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Online survey, 1993 people on their most challenging psilocybin mushroom experience: 39% rated it among the five most challenging of their lives; 11% put self or others at risk of harm; 2.7% received medical help; 7.6% sought treatment for enduring psychological symptoms; 84% said they benefited."
+    }
+  },
+  {
+    "id": "schmid-2018-lsd-lasting",
+    "kind": "article",
+    "authors": [
+      "Schmid Y",
+      "Liechti ME"
+    ],
+    "title": "Long-lasting subjective effects of LSD in normal subjects",
+    "journal": "Psychopharmacology (Berl)",
+    "year": 2018,
+    "volume": "235",
+    "issue": "2",
+    "pages": "535-545",
+    "pmid": "28918441",
+    "pmcid": "PMC5813062",
+    "doi": "10.1007/s00213-017-4733-3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28918441/",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "16 healthy participants given LSD 200 micrograms in a laboratory: at 12 months 10 of 14 rated it among the top 10 most meaningful experiences of their lives, 5 among the five most spiritually meaningful; mystical experience scores correlated with well-being changes; no relevant personality change."
+    }
+  },
+  {
+    "id": "lawrence-2022-dmt-reddit",
+    "kind": "article",
+    "authors": [
+      "Lawrence DW",
+      "Carhart-Harris R",
+      "Griffiths R",
+      "Timmermann C"
+    ],
+    "title": "Phenomenology and content of the inhaled N, N-dimethyltryptamine (N, N-DMT) experience",
+    "journal": "Sci Rep",
+    "year": 2022,
+    "volume": "12",
+    "issue": "1",
+    "pages": "8562",
+    "pmid": "35610230",
+    "pmcid": "PMC9130218",
+    "doi": "10.1038/s41598-022-11999-8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35610230/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Qualitative analysis of 3778 inhaled DMT reports on Reddit (2009-2018): entity encounters in 45.5%; entities included feminine figures, deities, aliens, creatures, mythological beings; alternate dimensions, rooms and tunnels; mystical and ego-dissolution features common."
+    }
+  },
+  {
+    "id": "michael-2021-dmt-field",
+    "kind": "article",
+    "authors": [
+      "Michael P",
+      "Luke D",
+      "Robinson O"
+    ],
+    "title": "An Encounter With the Other: A Thematic and Content Analysis of DMT Experiences From a Naturalistic Field Study",
+    "journal": "Front Psychol",
+    "year": 2021,
+    "volume": "12",
+    "pages": "720717",
+    "pmid": "34975614",
+    "pmcid": "PMC8716686",
+    "doi": "10.3389/fpsyg.2021.720717",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34975614/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Naturalistic field study: 36 interviews with experienced users after inhaled DMT at home; encounters with other beings in 94% of reports and other worlds in 100%; mostly white men."
+    }
+  },
+  {
+    "id": "forstmann-2023-nature",
+    "kind": "article",
+    "authors": [
+      "Forstmann M",
+      "Kettner HS",
+      "Sagioglou C",
+      "Irvine A",
+      "Gandy S",
+      "Carhart-Harris RL",
+      "Luke D"
+    ],
+    "title": "Among psychedelic-experienced users, only past use of psilocybin reliably predicts nature relatedness",
+    "journal": "J Psychopharmacol",
+    "year": 2023,
+    "volume": "37",
+    "issue": "1",
+    "pages": "93-106",
+    "pmid": "36601974",
+    "pmcid": "PMC9834326",
+    "doi": "10.1177/02698811221146356",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36601974/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Reanalysis of 5 datasets (N = 3817): among psychedelic users, only past psilocybin use reliably predicted nature relatedness; weaker results for DMT; unclear whether pharmacology or expectations and settings are responsible."
+    }
+  },
+  {
+    "id": "xin-2026-ayahuasca-entity",
+    "kind": "article",
+    "authors": [
+      "Xin Y",
+      "Griffiths RR",
+      "Davis AK"
+    ],
+    "title": "Sex Differences in Religious Beliefs Before and After an Entity Encounter During an Ayahuasca Experience",
+    "journal": "J Psychoactive Drugs",
+    "year": 2026,
+    "volume": "58",
+    "issue": "3",
+    "pages": "246-253",
+    "pmid": "39943916",
+    "doi": "10.1080/02791072.2025.2462008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39943916/",
+    "evidenceDesign": "observational",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Online survey of 415 ayahuasca users reporting an entity encounter: decreases in atheism and agnosticism and increases in religious belief afterwards, larger in men."
+    }
+  },
+  {
+    "id": "barrett-2018-mystical-review",
+    "kind": "article",
+    "authors": [
+      "Barrett FS",
+      "Griffiths RR"
+    ],
+    "title": "Classic Hallucinogens and Mystical Experiences: Phenomenology and Neural Correlates",
+    "journal": "Curr Top Behav Neurosci",
+    "year": 2018,
+    "volume": "36",
+    "pages": "393-430",
+    "pmid": "28401522",
+    "pmcid": "PMC6707356",
+    "doi": "10.1007/7854_2017_474",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28401522/",
+    "evidenceDesign": "narrative-review",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pmc-fulltext",
+      "supports": "Review: 1962 Good Friday experiment (Pahnke) gave 30 mg psilocybin or 200 mg nicotinic acid to 10 vs 10 seminary students in a chapel; Doblin's 25-year follow-up reached 16 of 20; limitations: selective sample, group setting, participants told some would get psilocybin (expectancy), half of researchers also took psilocybin."
+    }
+  },
+  {
+    "id": "wiessner-2026-dmt-vs-lsd",
+    "kind": "article",
+    "authors": [
+      "Wießner I",
+      "Falchi-Carvalho M",
+      "Palhano-Fontes F",
+      "Ribeiro S",
+      "Tófoli LF",
+      "Araujo DB"
+    ],
+    "title": "DMT vs. LSD: Short- and long-acting psychedelics share a core phenomenology but differ in meaning, insight, and joy",
+    "journal": "Psychiatry Res",
+    "year": 2026,
+    "volume": "368",
+    "pages": "117692",
+    "pmid": "43181209",
+    "doi": "10.1016/j.psychres.2026.117692",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181209/",
+    "evidenceDesign": "other",
+    "verified": {
+      "date": "2026-12-17",
+      "method": "pubmed-abstract",
+      "supports": "Cross-study comparison of two placebo-controlled crossover studies in healthy volunteers (inhaled DMT 60 mg n=25; oral LSD 50 micrograms n=24): comparable intensity and mystical scores; LSD higher meaning, insight, joy and bliss; findings preliminary."
+    }
+  }
+]

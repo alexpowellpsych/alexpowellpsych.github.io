@@ -1,0 +1,119 @@
+---
+import "@fontsource-variable/atkinson-hyperlegible-next";
+import "@fontsource-variable/atkinson-hyperlegible-mono";
+import "../styles/global.css";
+import ThemeToggle from "../components/ThemeToggle.astro";
+import { PAGE_NAV, SITE, SUBSTANCE_NAV } from "../lib/site";
+
+interface Props { title: string; description?: string; accent?: string; wide?: boolean }
+const { title, description = SITE.description, accent = "", wide = false } = Astro.props;
+const path = Astro.url.pathname;
+const here = (href: string) => (path === href || path.startsWith(href) ? "page" : undefined);
+const fullTitle = title === SITE.title ? title : `${title} | ${SITE.title}`;
+---
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Applies a saved theme before first paint. Without JS the OS setting is used. -->
+    <script is:inline>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.classList.add("theme-"+t)}catch(e){}</script>
+  </head>
+  <body class={`min-h-screen flex flex-col ${accent}`}>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header class="sticky top-0 z-40 border-b border-border bg-bg/95 backdrop-blur supports-[backdrop-filter]:bg-bg/85">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center gap-4 h-16">
+        <a href="/" class="font-bold text-text no-underline whitespace-nowrap mr-auto lg:mr-4">{SITE.title}</a>
+        <nav aria-label="Substances" class="hidden lg:flex items-center gap-0.5 mr-auto whitespace-nowrap">
+          {SUBSTANCE_NAV.map((n) => (
+            <a href={n.href} aria-current={here(n.href)} class={`${n.accent} px-2.5 py-2 rounded-md text-sm font-bold no-underline text-accent-text hover:bg-accent-subtle aria-[current=page]:bg-accent-subtle`}>{n.label}</a>
+          ))}
+        </nav>
+        <a href="/search/" class="btn !min-h-10 !px-3 !font-normal text-muted" aria-label="Search the site">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+          <span class="hidden sm:inline">Search</span>
+        </a>
+        <div class="hidden md:block shrink-0"><ThemeToggle /></div>
+        <details class="lg:hidden relative" id="menu">
+          <summary class="btn !min-h-10 list-none cursor-pointer [&::-webkit-details-marker]:hidden">Menu</summary>
+          <nav aria-label="Main" id="menu-panel" class="absolute right-0 top-12 w-64 max-h-[calc(100dvh-5.5rem)] overflow-y-auto overscroll-contain rounded-lg border border-border bg-surface shadow-xl p-2 flex flex-col">
+            {SUBSTANCE_NAV.map((n) => (
+              <a href={n.href} aria-current={here(n.href)} class={`${n.accent} shrink-0 px-3 py-2.5 rounded-md font-bold no-underline text-accent-text hover:bg-accent-subtle`}>{n.label}</a>
+            ))}
+            <hr class="my-1.5 border-border" />
+            {PAGE_NAV.map((n) => (
+              <a href={n.href} aria-current={here(n.href)} class="shrink-0 px-3 py-2.5 rounded-md no-underline text-text hover:bg-raised aria-[current=page]:font-bold">{n.label}</a>
+            ))}
+            <div class="md:hidden shrink-0 border-t border-border mt-1.5 pt-1.5"><ThemeToggle /></div>
+          </nav>
+        </details>
+      </div>
+      <nav aria-label="Pages" class="hidden lg:block border-t border-border">
+        <div class="page-nav mx-auto max-w-7xl px-4 sm:px-6 flex items-center gap-1 h-11 overflow-x-auto whitespace-nowrap">
+          {PAGE_NAV.map((n) => (
+            <a href={n.href} aria-current={here(n.href)} class="shrink-0 px-2.5 py-1.5 rounded-md text-sm no-underline text-muted hover:text-text hover:bg-raised aria-[current=page]:text-text aria-[current=page]:font-bold aria-[current=page]:bg-raised">{n.label}</a>
+          ))}
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1" class={`flex-1 w-full mx-auto px-4 sm:px-6 py-8 sm:py-10 ${wide ? "max-w-7xl" : "max-w-7xl"}`} data-pagefind-body>
+      <slot />
+    </main>
+
+    <footer class="border-t border-border bg-surface mt-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 py-8 grid gap-6 md:grid-cols-[2fr_1fr] text-sm text-muted">
+        <div class="space-y-2 max-w-[68ch]">
+          <p><strong class="text-text">Not medical advice.</strong> This is an educational summary of published research for a medical student's own study. It does not tell anyone how to use any drug, and it is not a substitute for advice from a doctor or pharmacist. In an emergency call 999.</p>
+          <p>Psilocybin, LSD and DMT are Class A, Schedule 1 drugs in the UK. Nothing here covers making, extracting, growing, buying or dosing them.</p>
+        </div>
+        <ul class="space-y-1.5 md:justify-self-end">
+          <li><a href="/methods/">How sources were checked</a></li>
+          <li><a href="/safety/">Safety and UK support services</a></li>
+          <li><a href="/references/">All references</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script>
+      // Glossary popovers: hover opens on devices with a mouse; position next to the term.
+      const place = (btn: HTMLElement, pop: HTMLElement) => {
+        const r = btn.getBoundingClientRect();
+        const w = Math.min(352, window.innerWidth - 24);
+        const left = Math.max(12, Math.min(r.left, window.innerWidth - w - 12));
+        pop.style.left = `${left}px`;
+        pop.style.width = `${w}px`;
+        pop.dataset.placed = "";
+        const below = r.bottom + 8;
+        pop.style.top = `${below}px`;
+        const h = pop.offsetHeight;
+        if (below + h > window.innerHeight - 8 && r.top - h - 8 > 8) pop.style.top = `${r.top - h - 8}px`;
+      };
+      document.querySelectorAll<HTMLButtonElement>("[data-term]").forEach((btn) => {
+        const pop = document.getElementById(btn.getAttribute("popovertarget")!) as HTMLElement | null;
+        if (!pop || !("showPopover" in pop)) return;
+        pop.addEventListener("toggle", (e) => { if ((e as ToggleEvent).newState === "open") place(btn, pop); });
+        let timer: number | undefined;
+        const open = () => { clearTimeout(timer); if (!pop.matches(":popover-open")) pop.showPopover(); };
+        const close = () => { timer = window.setTimeout(() => { if (pop.matches(":popover-open") && !pop.matches(":hover")) pop.hidePopover(); }, 220); };
+        if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
+          btn.addEventListener("mouseenter", open);
+          btn.addEventListener("mouseleave", close);
+          pop.addEventListener("mouseenter", () => clearTimeout(timer));
+          pop.addEventListener("mouseleave", close);
+        }
+      });
+      window.addEventListener("scroll", () => document.querySelectorAll<HTMLElement>(".term-pop:popover-open").forEach((p) => p.hidePopover()), { passive: true });
+      const menu = document.querySelector<HTMLDetailsElement>("#menu");
+      const panel = document.querySelector<HTMLElement>("#menu-panel");
+      menu?.addEventListener("keydown", (e) => { if ((e as KeyboardEvent).key === "Escape") { menu.removeAttribute("open"); menu.querySelector("summary")?.focus(); } });
+      // While the pointer is over the open menu, the wheel scrolls the menu, never the page behind it.
+      panel?.addEventListener("wheel", (e) => { panel.scrollTop += e.deltaY; e.preventDefault(); }, { passive: false });
+      document.addEventListener("click", (e) => { if (menu?.open && !menu.contains(e.target as Node)) menu.removeAttribute("open"); });
+    </script>
+  </body>
+</html>
