@@ -10,6 +10,7 @@
     "themes": "node scripts/build-themes.mjs",
     "check": "node scripts/build-themes.mjs && node scripts/check-citations.mjs && node scripts/pubmed.mjs verify",
     "build": "npm run check && astro build && pagefind --site dist && node scripts/check-links.mjs",
+    "deploy": "npm run build && node scripts/deploy.mjs",
     "links": "node scripts/check-links.mjs --external",
     "preview": "astro preview",
     "pubmed": "node scripts/pubmed.mjs",

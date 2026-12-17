@@ -112,13 +112,18 @@ node scripts/ui-check.mjs           # sideways overflow on phone, tablet and des
 
 ## Deploy it
 
-The site is plain static files in `dist/` after `npm run build`. Any static host works. With any of these, use build command `npm run build` and output folder `dist`:
+The site is live at **https://alexpowellpsych.github.io**, served by GitHub Pages from the `gh-pages` branch of the `alexpowellpsych.github.io` repository.
 
-- **Netlify** or **Cloudflare Pages**: connect the Git repository in their dashboard and enter the build command and output folder above. Set the Node version to 22 or newer (environment variable `NODE_VERSION=22`).
-- **GitHub Pages**: use the official Astro GitHub Action (`withastro/action`).
-- **Any web server**: copy the contents of `dist/` to the server.
+To publish changes:
 
-If the build server has no internet access, set the environment variable `SKIP_PUBMED=1`.
+```sh
+npm run deploy      # builds the site, then uploads dist/ to the gh-pages branch
+git add -A && git commit -m "What changed" && git push   # optional: back up the source to the main branch
+```
+
+GitHub takes a minute or two to update the live site. `npm run deploy` needs you to be logged in to GitHub (`gh auth login`).
+
+The site is plain static files, so any other static host also works (Netlify, Cloudflare Pages, or any web server): run `npm run build` and upload the contents of `dist/`.
 
 ## Gaps
 
